@@ -1,102 +1,5 @@
 {
  "offers": {
-  "ibw-23631": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1150-00202-0059-0401.html",
-   "title": "Mehr Platz als erwartet: Geräumige 1-Zimmer-Wohnung in Berlin-Schmargendorf",
-   "address": "Landecker Straße 5, 14199 Berlin",
-   "bezirk": "Charlottenburg-Wilmersdorf",
-   "images": [
-    "img/b9ba8e0d6793/01.jpg",
-    "img/b9ba8e0d6793/02.jpg",
-    "img/b9ba8e0d6793/03.jpg",
-    "img/b9ba8e0d6793/04.jpg",
-    "img/b9ba8e0d6793/05.jpg",
-    "img/b9ba8e0d6793/06.jpg",
-    "img/b9ba8e0d6793/07.jpg",
-    "img/b9ba8e0d6793/08.jpg",
-    "img/b9ba8e0d6793/09.jpg",
-    "img/b9ba8e0d6793/10.jpg",
-    "img/b9ba8e0d6793/11.jpg",
-    "img/b9ba8e0d6793/12.jpg",
-    "img/b9ba8e0d6793/13.jpg",
-    "img/b9ba8e0d6793/14.jpg",
-    "img/b9ba8e0d6793/15.jpg"
-   ],
-   "photos_checked": 6,
-   "rooms": 1,
-   "price": 626.93,
-   "cold": 447.72,
-   "size": 48.57,
-   "floor": 4,
-   "levels": 4,
-   "year": 1953,
-   "stars": 2,
-   "why": "48.57 m², ~8.1 km zur Arbeit (Luftlinie), Kiez wenig los (17 Lokale/Läden), Park nah, Ringbahn nah, 4. Etage, Baujahr 1953",
-   "points": 49,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.7,
-     16
-    ],
-    "Lage": [
-     0.0,
-     10
-    ],
-    "Ringbahn": [
-     6.0,
-     6
-    ],
-    "ÖPNV": [
-     1.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     3.6,
-     9
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     3.9,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     6
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-10-30T12:49:07Z",
-   "requested": "gesendet",
-   "requested_at": "2026-10-30T13:46:28Z",
-   "confirm": "formular",
-   "photo_tries": 0,
-   "reply": "absage",
-   "reply_at": "2026-11-13T13:24:31Z",
-   "photos_kept": true,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/d/csm_5805-degewo_93e846f1-43b9-447a-9b95-0e393637e084_ed4ea9a15a.jpg"
-   ]
-  },
   "ibw-23797": {
    "source": "ibw",
    "company": "gewobag",
@@ -4742,7 +4645,7 @@
    ]
   }
  },
- "updated": "2026-11-29T12:48:27Z",
+ "updated": "2026-11-29T12:50:23Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -4807,7 +4710,7 @@
    "chars": 1916
   }
  ],
- "last_auto": "2026-11-29T12:48:27Z",
+ "last_auto": "2026-11-29T12:50:23Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
