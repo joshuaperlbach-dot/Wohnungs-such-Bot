@@ -4643,9 +4643,100 @@
     52.53825463,
     13.50420492
    ]
+  },
+  "ibw-24956": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10506-158.html?t=ibw",
+   "title": "Willkommen in der Genslerstraße  in 13055 Berlin.",
+   "address": "Genslerstraße 39, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1795973104-ee6rqk0BHK.webp?q=80&w=900&fm=jpg",
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/b/6/csm_552c242b27fd5190a2bf58388baed0d2_b584caf41c.webp",
+    "https://www.howoge.de/fileadmin/_processed_/3/0/csm_c9e8654a74843b1f30adcdc4a05792e6_ea6665048c.webp",
+    "https://www.howoge.de/fileadmin/_processed_/6/3/csm_e21e9af786e9fad6742878f515491d19_a300dc461a.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/2/7/csm_46b240b20ab0ccc5d64fb6792171f7c4_25b816ea9f.webp",
+    "https://www.howoge.de/fileadmin/_processed_/a/2/csm_f6541c94c20b9f26bcfa0f48cd8661d0_df2340c3aa.webp",
+    "https://www.howoge.de/fileadmin/_processed_/a/2/csm_2a3a280ea2ad739fe2b1523eaecc0810_e9b43bae32.webp",
+    "https://www.howoge.de/fileadmin/_processed_/1/a/csm_22cf9557070d14d563e45e90bddd6d1d_f06e9d49e0.webp",
+    "https://www.howoge.de/fileadmin/_processed_/1/f/csm_30b59a45dd2514bb7ede9945fe4c180b_c536ae182d.webp",
+    "https://www.howoge.de/fileadmin/_processed_/4/2/csm_b2312cec9e10724148929554caee7ece_7043c4fb91.webp"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/f/c/csm_1ccce009cae3f5b2bc12b729f6c59f86_ec72d6f98c.webp"
+   ],
+   "rooms": 1,
+   "price": 832.5,
+   "cold": 675.0,
+   "size": 45.0,
+   "floor": 4,
+   "levels": 3,
+   "year": 1940,
+   "stars": 3,
+   "why": "45 m², ~1.7 km zur Arbeit (Luftlinie), Kiez wenig los (42 Lokale/Läden), Park nah, 2,5 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1940",
+   "points": 61,
+   "parts": {
+    "Kosten": [
+     13.4,
+     20
+    ],
+    "Kiez": [
+     7.5,
+     16
+    ],
+    "Lage": [
+     8.0,
+     8
+    ],
+    "Zentrum": [
+     4.4,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     2.9,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-11-29T17:25:04Z",
+   "coord": [
+    52.53503291,
+    13.49773734
+   ]
   }
  },
- "updated": "2026-11-29T17:26:35Z",
+ "updated": "2026-11-29T17:28:36Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -4710,7 +4801,7 @@
    "chars": 1916
   }
  ],
- "last_auto": "2026-11-29T17:26:35Z",
+ "last_auto": "2026-11-29T17:28:36Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
