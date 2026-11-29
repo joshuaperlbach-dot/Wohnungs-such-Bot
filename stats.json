@@ -1,5 +1,5 @@
 {
- "day": "2026-11-29",
+ "day": "2026-11-30",
  "scanned": [
   "https://www.wbm.de/wohnungen-berlin/angebote/details/2-zimmer-wohnung-in-friedrichshain-1/",
   "https://www.wbm.de/wohnungen-berlin/angebote/details/2-zimmer-wohnung-in-friedrichshain/",
@@ -15,7 +15,5 @@
  ],
  "sent": 0,
  "unclear": 0,
- "summary_day": "2026-11-29",
- "mail_checked_at": "2026-11-29T22:48:29Z",
- "alert_day_mail": "2026-11-29"
+ "summary_day": "2026-11-29"
 }
