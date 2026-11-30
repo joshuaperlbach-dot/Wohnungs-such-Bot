@@ -4742,7 +4742,14 @@
    "address": "Igelsteig 5, 12557 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796040133-V6aCmqRHbZ.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796040133-V6aCmqRHbZ.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_df6e6085-cbc8-42a6-ad10-bb72593350ce.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/d/csm_6828-degewo_67fa3990-508c-4e24-9622-b04d4473a569_6d35343321.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_f9ba4ba7-4da3-42bf-8bc2-720b5825b967.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_1352f422-1646-4a7a-ab9b-bcfa039abfa1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_58944ec8-9100-4c06-8ecf-6d2e56512797.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_e2f6be44-c67a-4ee4-b841-d16020c5aa90.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_fc089796-72b5-4801-a6f1-4616f02444e0.jpg"
    ],
    "rooms": 2,
    "price": 615.87,
@@ -4809,10 +4816,14 @@
     52.4237815,
     13.58908804
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 6,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/6/csm_6828-degewo_51c15428-a16c-43fb-82d4-8a7005f5349a_222ba9fe67.jpg"
+   ]
   }
  },
- "updated": "2026-11-30T12:05:24Z",
+ "updated": "2026-11-30T12:07:29Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -4877,7 +4888,7 @@
    "chars": 2923
   }
  ],
- "last_auto": "2026-11-30T12:05:24Z",
+ "last_auto": "2026-11-30T12:07:29Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
