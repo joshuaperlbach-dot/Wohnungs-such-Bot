@@ -5011,9 +5011,9 @@
    "address": "Nordhauser Straße 38A, 10589 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796051948-VLvAftBnJo.webp?q=80&w=900&fm=jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6835-degewo_0c401973-e571-4a4d-9d35-d49b79749380.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/9/e/csm_6835-degewo_1ee6da41-0e36-4c1f-bcd9-4ebbec1848d4_f905e5cbd5.webp"
+    "img/bff3f5162950/01.jpg",
+    "img/bff3f5162950/02.jpg",
+    "img/bff3f5162950/03.webp"
    ],
    "photos_checked": 6,
    "rooms": 2,
@@ -5080,25 +5080,17 @@
    "coord": [
     52.52442673,
     13.31308173
-   ]
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-11-30T17:15:25Z",
+   "confirm": "formular",
+   "photos_kept": true
   }
  },
- "updated": "2026-11-30T17:15:06Z",
+ "updated": "2026-11-30T17:18:14Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-11-27T14:58:28Z",
-   "kind": "eingang",
-   "matched": false,
-   "chars": 1912
-  },
-  {
-   "at": "2026-11-28T11:59:55Z",
-   "kind": "bestaetigung",
-   "matched": false,
-   "chars": 3650
-  },
   {
    "at": "2026-11-28T11:59:55Z",
    "kind": "eingang",
@@ -5146,9 +5138,21 @@
    "kind": "eingang",
    "matched": true,
    "chars": 1907
+  },
+  {
+   "at": "2026-11-30T17:15:25Z",
+   "kind": "bestaetigung",
+   "matched": false,
+   "chars": 3650
+  },
+  {
+   "at": "2026-11-30T17:15:25Z",
+   "kind": "formular",
+   "matched": true,
+   "chars": 2751
   }
  ],
- "last_auto": "2026-11-30T17:15:06Z",
+ "last_auto": "2026-11-30T17:18:14Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
