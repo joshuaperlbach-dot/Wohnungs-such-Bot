@@ -4307,22 +4307,22 @@
    "address": "Genslerstraße 39, 13055 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1795973104-ee6rqk0BHK.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/b/6/csm_552c242b27fd5190a2bf58388baed0d2_b584caf41c.webp",
-    "https://www.howoge.de/fileadmin/_processed_/3/0/csm_c9e8654a74843b1f30adcdc4a05792e6_ea6665048c.webp",
-    "https://www.howoge.de/fileadmin/_processed_/6/3/csm_e21e9af786e9fad6742878f515491d19_a300dc461a.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/2/7/csm_46b240b20ab0ccc5d64fb6792171f7c4_25b816ea9f.webp",
-    "https://www.howoge.de/fileadmin/_processed_/a/2/csm_f6541c94c20b9f26bcfa0f48cd8661d0_df2340c3aa.webp",
-    "https://www.howoge.de/fileadmin/_processed_/a/2/csm_2a3a280ea2ad739fe2b1523eaecc0810_e9b43bae32.webp",
-    "https://www.howoge.de/fileadmin/_processed_/1/a/csm_22cf9557070d14d563e45e90bddd6d1d_f06e9d49e0.webp",
-    "https://www.howoge.de/fileadmin/_processed_/1/f/csm_30b59a45dd2514bb7ede9945fe4c180b_c536ae182d.webp",
-    "https://www.howoge.de/fileadmin/_processed_/4/2/csm_b2312cec9e10724148929554caee7ece_7043c4fb91.webp"
+    "img/374913646c88/01.jpg",
+    "img/374913646c88/02.jpg",
+    "img/374913646c88/03.webp",
+    "img/374913646c88/04.webp",
+    "img/374913646c88/05.webp",
+    "img/374913646c88/06.webp",
+    "img/374913646c88/07.webp",
+    "img/374913646c88/08.webp",
+    "img/374913646c88/09.webp",
+    "img/374913646c88/10.webp",
+    "img/374913646c88/11.webp",
+    "img/374913646c88/12.webp"
    ],
    "photos_checked": 6,
    "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/f/c/csm_1ccce009cae3f5b2bc12b729f6c59f86_ec72d6f98c.webp"
+    "img/374913646c88/grundriss-01.webp"
    ],
    "rooms": 1,
    "price": 832.5,
@@ -4388,7 +4388,11 @@
    "coord": [
     52.53503291,
     13.49773734
-   ]
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-11-30T17:26:39Z",
+   "via": "mail",
+   "photos_kept": true
   },
   "ibw-24961": {
    "source": "ibw",
@@ -5087,16 +5091,10 @@
    "photos_kept": true
   }
  },
- "updated": "2026-11-30T17:26:21Z",
+ "updated": "2026-11-30T17:28:19Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-11-28T11:59:55Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1932
-  },
   {
    "at": "2026-11-28T12:32:33Z",
    "kind": "eingang",
@@ -5150,9 +5148,15 @@
    "kind": "formular",
    "matched": true,
    "chars": 2751
+  },
+  {
+   "at": "2026-11-30T17:26:39Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1924
   }
  ],
- "last_auto": "2026-11-30T17:26:21Z",
+ "last_auto": "2026-11-30T17:28:19Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
