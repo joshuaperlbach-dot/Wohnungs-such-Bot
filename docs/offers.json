@@ -4821,18 +4821,101 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/6/csm_6828-degewo_51c15428-a16c-43fb-82d4-8a7005f5349a_222ba9fe67.jpg"
    ]
+  },
+  "ibw-25016": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20435-10.html?t=ibw",
+   "title": "2 Zimmer Wohnglück!",
+   "address": "Zachertstraße 6, 10315 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/1d11d78d94cc/01.jpg",
+    "img/1d11d78d94cc/02.jpg",
+    "img/1d11d78d94cc/03.webp",
+    "img/1d11d78d94cc/04.webp",
+    "img/1d11d78d94cc/05.webp",
+    "img/1d11d78d94cc/06.webp"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "img/1d11d78d94cc/grundriss-01.webp"
+   ],
+   "rooms": 2,
+   "price": 762.45,
+   "cold": 523.91,
+   "size": 54.0,
+   "floor": 4,
+   "levels": 4,
+   "year": 1960,
+   "stars": 3,
+   "why": "54 m², ~4.8 km zur Arbeit (Luftlinie), Kiez mittel (115 Lokale/Läden), 2,0 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1960",
+   "points": 67,
+   "parts": {
+    "Kosten": [
+     19.0,
+     20
+    ],
+    "Kiez": [
+     10.2,
+     16
+    ],
+    "Lage": [
+     4.3,
+     8
+    ],
+    "Zentrum": [
+     5.6,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-11-30T12:21:11Z",
+   "coord": [
+    52.506749,
+    13.50229599
+   ],
+   "requested": "gesendet",
+   "confirm": "bestaetigt",
+   "requested_at": "2026-11-30T12:22:27Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-11-30T12:22:10Z",
+ "updated": "2026-11-30T12:24:36Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-11-27T14:08:51Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1908
-  },
   {
    "at": "2026-11-27T14:35:51Z",
    "kind": "bestaetigung",
@@ -4886,9 +4969,15 @@
    "kind": "absage",
    "matched": false,
    "chars": 2923
+  },
+  {
+   "at": "2026-11-30T12:22:48Z",
+   "kind": "bestaetigung",
+   "matched": true,
+   "chars": 3650
   }
  ],
- "last_auto": "2026-11-30T12:22:10Z",
+ "last_auto": "2026-11-30T12:24:36Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
