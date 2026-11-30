@@ -4747,7 +4747,12 @@
    "address": "Marienwerderweg 14, 12587 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796029088-PBof0dXUBR.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796029088-PBof0dXUBR.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6814-degewo_c45bf568-5e4b-4be9-af60-188d0f15d61b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/2/4/csm_6814-degewo_8d230bdf-0a02-459f-8893-ffbba3873dd2_cd66f31882.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/0/csm_6814-degewo_531953e1-8720-4d69-bafa-ae2eb3e016e7_e3bd488b93.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/a/csm_6814-degewo_73e5b7ee-8a78-4a55-8e86-71ee4c6d5cf6_539ab7cd00.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6814-degewo_f99fa969-b61b-4ec4-b4cb-3d0b55b35e3f.jpg"
    ],
    "rooms": 2,
    "price": 779.59,
@@ -4814,10 +4819,11 @@
     52.45321935,
     13.60693092
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 6
   }
  },
- "updated": "2026-11-30T09:00:43Z",
+ "updated": "2026-11-30T09:02:46Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -4882,7 +4888,7 @@
    "chars": 398
   }
  ],
- "last_auto": "2026-11-30T09:00:43Z",
+ "last_auto": "2026-11-30T09:02:46Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
