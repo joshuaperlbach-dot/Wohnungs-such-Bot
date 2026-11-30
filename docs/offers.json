@@ -4923,7 +4923,14 @@
    "address": "Kirchnerpfad 7, 13627 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796049188-lwUnmkJ7Ji.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796049188-lwUnmkJ7Ji.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_8776958b-951a-46fa-98ac-ca468cec5f11.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_827e18e3-9661-4b34-9bd6-1a22e6c470ad.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_4783859c-dd92-4bc0-bf61-5e5edcc06fe6.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_d05a2fc7-cede-4556-ba12-2b2e3c386586.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_b6bbab34-8143-48c6-8df5-26b21ccad651.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_2bc59c03-bd7c-4eac-8526-a3c075029cb8.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_481d2273-2fb1-49b3-8a97-80f8ea34e28d.jpg"
    ],
    "rooms": 2,
    "price": 789.11,
@@ -4990,10 +4997,14 @@
     52.53750559,
     13.29849085
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 6,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_8a096f7b-bba2-48d6-aa87-2c92ac4b79ba.gif"
+   ]
   }
  },
- "updated": "2026-11-30T14:36:44Z",
+ "updated": "2026-11-30T14:38:45Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5058,7 +5069,7 @@
    "chars": 1907
   }
  ],
- "last_auto": "2026-11-30T14:36:44Z",
+ "last_auto": "2026-11-30T14:38:45Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
