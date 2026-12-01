@@ -5239,9 +5239,86 @@
     52.53612656,
     13.29742417
    ]
+  },
+  "ibw-25073": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01611-1702-0652",
+   "title": "2-Zimmer-Wohnung mit Balkon - Selbstrenovierer gesucht",
+   "address": "Leuningerpfad 4, 13627 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796129645-90EIOdTSsr.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 716.63,
+   "cold": 500.63,
+   "size": 55.98,
+   "floor": 1,
+   "levels": 5,
+   "year": 1964,
+   "stars": 3,
+   "why": "55.98 m², ~13.4 km zur Arbeit (Luftlinie), Kiez wenig los (10 Lokale/Läden), Park nah, 0,6 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1964",
+   "points": 63,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     8.7,
+     10
+    ],
+    "ÖPNV": [
+     2.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-01T12:54:05Z",
+   "coord": [
+    52.53623308,
+    13.30355733
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-01T12:53:58Z",
+ "updated": "2026-12-01T12:55:58Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5306,7 +5383,7 @@
    "chars": 2352
   }
  ],
- "last_auto": "2026-12-01T12:53:58Z",
+ "last_auto": "2026-12-01T12:55:58Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
