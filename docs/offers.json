@@ -5154,9 +5154,94 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/7/csm_7067-degewo_677ae91b-cdbd-4919-98a4-3b3d4078de38_7ceeaba4fe.jpg"
    ]
+  },
+  "ibw-25071": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01609-1102-0400",
+   "title": "2-Zimmer-Wohnung mit Balkon - Handwerkerobjekt",
+   "address": "Strünckweg 1, 13627 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796129346-wqiHZvuetz.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_76a80dd6-e2fc-47bb-80a2-66706d6a299b.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_96bca3fb-65bc-4037-acc9-c91731911b22.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_21649e9d-3236-41a9-98e1-3de6cd0b5af7.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_11546830-309a-4700-b144-258c80664ba8.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_9b331cd1-0ec5-43dc-92bd-8b768ce85eac.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_730a3407-ecbd-493d-a9ef-ad96360f257c.gif"
+   ],
+   "rooms": 2,
+   "price": 624.11,
+   "cold": 449.11,
+   "size": 61.58,
+   "floor": 2,
+   "levels": 5,
+   "year": 1963,
+   "stars": 3,
+   "why": "61.58 m², ~13.8 km zur Arbeit (Luftlinie), Kiez wenig los (12 Lokale/Läden), Park nah, 0,7 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1963",
+   "points": 65,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     8.5,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     7.6,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-01T12:49:06Z",
+   "coord": [
+    52.53612656,
+    13.29742417
+   ]
   }
  },
- "updated": "2026-12-01T12:49:46Z",
+ "updated": "2026-12-01T12:52:02Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5221,7 +5306,7 @@
    "chars": 2352
   }
  ],
- "last_auto": "2026-12-01T12:49:46Z",
+ "last_auto": "2026-12-01T12:52:02Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
