@@ -5421,16 +5421,10 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-01T15:40:20Z",
+ "updated": "2026-12-01T15:42:18Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-11-30T12:33:05Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1907
-  },
   {
    "at": "2026-11-30T17:15:25Z",
    "kind": "bestaetigung",
@@ -5484,9 +5478,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 1923
+  },
+  {
+   "at": "2026-12-01T15:40:38Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1907
   }
  ],
- "last_auto": "2026-12-01T15:40:20Z",
+ "last_auto": "2026-12-01T15:42:18Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
