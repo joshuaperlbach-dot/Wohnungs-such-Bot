@@ -5065,9 +5065,86 @@
     52.55285681,
     13.41790506
    ]
+  },
+  "ibw-25066": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-60305-0038-0102.html",
+   "title": "Nachmieter gesucht!",
+   "address": "Am Kietzer Feld 16, 12557 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796127427-DyUcKZt4w0.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 600.83,
+   "cold": 402.96,
+   "size": 40.3,
+   "floor": 1,
+   "levels": 4,
+   "year": 1960,
+   "stars": 2,
+   "why": "40.3 m², ~15.4 km zur Arbeit (Luftlinie), Kiez wenig los (7 Lokale/Läden), 10,6 km außerhalb S-Bahn-Ring (weit draußen), 1. Etage, Baujahr 1960",
+   "points": 43,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     1.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     1.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-01T12:17:07Z",
+   "coord": [
+    52.42311794,
+    13.5895916
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-01T12:16:46Z",
+ "updated": "2026-12-01T12:18:58Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5132,7 +5209,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-01T12:16:46Z",
+ "last_auto": "2026-12-01T12:18:58Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
