@@ -4987,18 +4987,18 @@
    "address": "Wisbyer Straße 10A, 10439 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796114105-WfJC6Q6jZ2.webp?q=80&w=900&fm=jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00101-0106-0109/gewobag_e14f4f2f-18e9-471f-8bc3-d8de22651bfa.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00101-0106-0109/gewobag_b6881fda-86e8-4592-9895-6d992f9d9118.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00101-0106-0109/gewobag_068ad9d2-72d5-4099-bb95-3373f886dd3a.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00101-0106-0109/gewobag_de45c721-ceb9-4b25-ba83-0a62cc2fab1f.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00101-0106-0109/gewobag_51d2f580-2cf1-43b8-9998-a8c8f126be55.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00101-0106-0109/gewobag_0e026b09-2c20-4a69-8956-8177d24ecb71.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00101-0106-0109/gewobag_3bb70dbf-8d2f-4bcb-9dec-0ded688aa4e6.jpg"
+    "img/df743396d4a4/01.jpg",
+    "img/df743396d4a4/02.jpg",
+    "img/df743396d4a4/03.jpg",
+    "img/df743396d4a4/04.jpg",
+    "img/df743396d4a4/05.jpg",
+    "img/df743396d4a4/06.jpg",
+    "img/df743396d4a4/07.jpg",
+    "img/df743396d4a4/08.jpg"
    ],
    "photos_checked": 6,
    "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00101-0106-0109/gewobag_6aa2c002-a9ae-4437-ab0c-3e1fa8f3d2ad.gif"
+    "img/df743396d4a4/grundriss-01.gif"
    ],
    "rooms": 2,
    "price": 929.87,
@@ -5064,7 +5064,11 @@
    "coord": [
     52.55285681,
     13.41790506
-   ]
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-01T12:39:50Z",
+   "via": "mail",
+   "photos_kept": true
   },
   "ibw-25066": {
    "source": "ibw",
@@ -5152,16 +5156,10 @@
    ]
   }
  },
- "updated": "2026-12-01T12:39:31Z",
+ "updated": "2026-12-01T12:41:31Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-11-30T00:40:40Z",
-   "kind": "absage",
-   "matched": true,
-   "chars": 398
-  },
   {
    "at": "2026-11-30T09:03:08Z",
    "kind": "absage",
@@ -5215,9 +5213,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 1908
+  },
+  {
+   "at": "2026-12-01T12:39:50Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 2352
   }
  ],
- "last_auto": "2026-12-01T12:39:31Z",
+ "last_auto": "2026-12-01T12:41:31Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
