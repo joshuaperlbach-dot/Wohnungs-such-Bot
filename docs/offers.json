@@ -5074,7 +5074,11 @@
    "address": "Am Kietzer Feld 16, 12557 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796127427-DyUcKZt4w0.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796127427-DyUcKZt4w0.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7067-degewo_96720b14-c635-438e-8b1d-8b0475e43a2d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7067-degewo_db1dcbe1-e4d7-4702-b14e-8323bea803ef.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7067-degewo_1fdb8f52-f400-4d14-9187-c088d972eb8d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/7/9/csm_7067-degewo_6c52f0a4-8ac0-44bf-9eee-c14bdf163c63_afa592ee0b.webp"
    ],
    "rooms": 2,
    "price": 600.83,
@@ -5141,10 +5145,14 @@
     52.42311794,
     13.5895916
    ],
-   "photo_tries": 2
+   "photo_tries": 0,
+   "photos_checked": 6,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/7/csm_7067-degewo_677ae91b-cdbd-4919-98a4-3b3d4078de38_7ceeaba4fe.jpg"
+   ]
   }
  },
- "updated": "2026-12-01T12:21:08Z",
+ "updated": "2026-12-01T12:23:10Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5209,7 +5217,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-01T12:21:08Z",
+ "last_auto": "2026-12-01T12:23:10Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
