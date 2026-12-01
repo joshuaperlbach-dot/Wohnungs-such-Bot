@@ -5248,7 +5248,14 @@
    "address": "Leuningerpfad 4, 13627 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796129645-90EIOdTSsr.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796129645-90EIOdTSsr.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_import_2019-07-02_01_0100-01611-bild1-hausansicht.jpg.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_483512ba-812e-4cef-a7dc-a9fd722cb21b.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_9c1c580f-2543-471d-bc0a-336d1c37c008.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_dab487ca-b9d8-463c-8d31-ec5d64901b87.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_c351d41e-78bb-4553-878e-f54291333d13.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_9d456fc1-9f88-41d6-a6cb-16e6d2088bf9.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_07b59a0a-4071-431b-befe-5d40e2e32712.jpg"
    ],
    "rooms": 2,
    "price": 716.63,
@@ -5315,10 +5322,14 @@
     52.53623308,
     13.30355733
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 6,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_be267947-c473-4dc0-b92e-95c63103b46c.gif"
+   ]
   }
  },
- "updated": "2026-12-01T12:55:58Z",
+ "updated": "2026-12-01T12:58:02Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5383,7 +5394,7 @@
    "chars": 2352
   }
  ],
- "last_auto": "2026-12-01T12:55:58Z",
+ "last_auto": "2026-12-01T12:58:02Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
