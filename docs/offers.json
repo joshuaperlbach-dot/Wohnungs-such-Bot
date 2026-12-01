@@ -5327,9 +5327,97 @@
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_be267947-c473-4dc0-b92e-95c63103b46c.gif"
    ]
+  },
+  "ibw-25076": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01602-2103-0765",
+   "title": "3-Zimmer-Wohnung mit Balkon - Selbstrenovierer gesucht",
+   "address": "Heilmannring 10B, 13627 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796129944-cTDSZiJajO.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_import_2019-07-02_01_0100-01602-2103-bild1-hausansicht.jpg.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_2e5fd8d9-4fd2-42e9-82ea-15f8b8b65cbf.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_a0ae9566-0c67-4cda-8aab-95dbc6a5f5c6.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_a37cf744-5302-4b98-baf7-1667e93b2eec.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_f8936653-c9d8-4c0b-ad68-6cf66a8e0342.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_5ffceb54-7f09-468a-a73c-30d279116718.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_206c5cd8-37ec-4486-89a2-3f1c92d67380.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_daeb3244-afd1-4cfd-9e75-313ba7bef1f9.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_14a93d57-1630-46c1-b00a-da174c9d5346.gif"
+   ],
+   "rooms": 3,
+   "price": 783.29,
+   "cold": 587.29,
+   "size": 74.36,
+   "floor": 2,
+   "levels": 4,
+   "year": 1958,
+   "stars": 3,
+   "why": "74.36 m², ~14.2 km zur Arbeit (Luftlinie), Kiez wenig los (8 Lokale/Läden), Park nah, 1,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1958",
+   "points": 66,
+   "parts": {
+    "Kosten": [
+     17.3,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     7.4,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-01T12:59:04Z",
+   "coord": [
+    52.53935378,
+    13.29003719
+   ]
   }
  },
- "updated": "2026-12-01T13:00:01Z",
+ "updated": "2026-12-01T13:02:06Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5394,7 +5482,7 @@
    "chars": 2352
   }
  ],
- "last_auto": "2026-12-01T13:00:01Z",
+ "last_auto": "2026-12-01T13:02:06Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
