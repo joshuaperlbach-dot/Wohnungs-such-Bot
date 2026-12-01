@@ -5252,19 +5252,19 @@
    "address": "Heilmannring 10B, 13627 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796129944-cTDSZiJajO.webp?q=80&w=900&fm=jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_import_2019-07-02_01_0100-01602-2103-bild1-hausansicht.jpg.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_2e5fd8d9-4fd2-42e9-82ea-15f8b8b65cbf.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_a0ae9566-0c67-4cda-8aab-95dbc6a5f5c6.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_a37cf744-5302-4b98-baf7-1667e93b2eec.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_f8936653-c9d8-4c0b-ad68-6cf66a8e0342.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_5ffceb54-7f09-468a-a73c-30d279116718.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_206c5cd8-37ec-4486-89a2-3f1c92d67380.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_daeb3244-afd1-4cfd-9e75-313ba7bef1f9.jpg"
+    "img/a72e2579de2c/01.jpg",
+    "img/a72e2579de2c/02.jpg",
+    "img/a72e2579de2c/03.jpg",
+    "img/a72e2579de2c/04.jpg",
+    "img/a72e2579de2c/05.jpg",
+    "img/a72e2579de2c/06.jpg",
+    "img/a72e2579de2c/07.jpg",
+    "img/a72e2579de2c/08.jpg",
+    "img/a72e2579de2c/09.jpg"
    ],
    "photos_checked": 6,
    "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2103-0765/gewobag_14a93d57-1630-46c1-b00a-da174c9d5346.gif"
+    "img/a72e2579de2c/grundriss-01.gif"
    ],
    "rooms": 3,
    "price": 783.29,
@@ -5330,7 +5330,11 @@
    "coord": [
     52.53935378,
     13.29003719
-   ]
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-01T14:03:40Z",
+   "via": "mail",
+   "photos_kept": true
   },
   "ibw-25082": {
    "source": "ibw",
@@ -5416,16 +5420,10 @@
    ]
   }
  },
- "updated": "2026-12-01T14:03:20Z",
+ "updated": "2026-12-01T14:05:21Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-11-30T09:03:08Z",
-   "kind": "absage",
-   "matched": true,
-   "chars": 2935
-  },
   {
    "at": "2026-11-30T11:31:38Z",
    "kind": "absage",
@@ -5479,9 +5477,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 2352
+  },
+  {
+   "at": "2026-12-01T14:03:40Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 2367
   }
  ],
- "last_auto": "2026-12-01T14:03:20Z",
+ "last_auto": "2026-12-01T14:05:21Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
