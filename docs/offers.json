@@ -5421,7 +5421,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-01T16:21:15Z",
+ "updated": "2026-12-01T16:23:28Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5486,7 +5486,7 @@
    "chars": 1907
   }
  ],
- "last_auto": "2026-12-01T16:21:15Z",
+ "last_auto": "2026-12-01T16:23:28Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -6534,6 +6534,96 @@
    "dream": 72,
    "why_not": [
     "1275 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25109": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14563-120.html?t=ibw",
+   "title": "Perfekt für die kleine Familie und Singles!",
+   "address": "Frankfurter Allee 218, 10365 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796142067-gpmdc8qqSg.webp?q=80&w=900&fm=jpg",
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/a/a/csm_46c3f8bf6eb33cdf1724d1ab53e9bde9_e0920735ac.webp",
+    "https://www.howoge.de/fileadmin/_processed_/3/3/csm_c5b1eb7f946d2c71705839a23e9f2e63_eb161efbb4.webp",
+    "https://www.howoge.de/fileadmin/_processed_/c/6/csm_931c0d54901dd6348145bc8b0a683274_4a6e0732aa.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/c/3/csm_f962a7bb5da6d617cd80f80f6895e14e_c1af5a8a0f.webp"
+   ],
+   "rooms": 2,
+   "price": 1255.41,
+   "cold": 915.0,
+   "size": 61.0,
+   "floor": 8,
+   "levels": 22,
+   "year": 2022,
+   "stars": 3,
+   "why": "61 m², ~4.3 km zur Arbeit (Luftlinie), Kiez mittel (159 Lokale/Läden), 1,4 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 8. Etage, Baujahr 2022, Hochhaus (22 Etagen)",
+   "points": 57,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     11.6,
+     16
+    ],
+    "Lage": [
+     4.9,
+     8
+    ],
+    "Zentrum": [
+     6.9,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     7.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-01T16:21:07.000000Z",
+   "coord": [
+    52.51124625,
+    13.49553618
+   ],
+   "dream": 72,
+   "why_not": [
+    "1255 € warm"
    ],
    "dream_checked": true
   },
