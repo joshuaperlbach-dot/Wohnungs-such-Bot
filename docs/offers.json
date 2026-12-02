@@ -5502,9 +5502,106 @@
     52.57712116,
     13.51023936
    ]
+  },
+  "ibw-25121": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1150-00202-0071-0102.html",
+   "title": "Ihr neues kompaktes Zuhause am Eisstation",
+   "address": "Landecker Straße 5A, 14199 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796201402-p3BpjtxjuO.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_f46a5228-707c-4e94-924a-644680b63786.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_10b3a940-e84f-4d21-8a2c-c4dc47fe6155.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_94437ef8-fe05-4be1-ae5f-7c5ed5d3d31a.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_7dee5808-2227-4469-a68d-ef9436f356ec.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_ca892c99-7f6f-4bf3-ba8c-4bbe54755cc3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_27a00643-bde1-4111-959d-42ad67ed973b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_73324dcb-88a8-4ce2-8924-f0a5f2909318.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_a69c843d-9567-4708-ad02-e6d1e21658f3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_238d3adf-b7d1-4a19-98e8-b6a2a663d980.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_8ba596d6-f690-42c0-b35d-59c215b374ab.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_2061c492-579c-4157-8d51-bb0d6d0a15a7.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_408ac974-2fe3-414a-a7d5-917984773875.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_52184927-8252-4894-8539-85d87393569b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_f4317227-01dd-4a71-a276-7a001d9ec6c2.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_b79e9c8f-db3c-4423-9697-e074b26d8bec.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_3a580056-a0f8-4b6d-a2b0-be3caf4d261a.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_44edf662-7439-4528-a6ee-b4f8670b7a21.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/9/6/csm_7082-degewo_6ea9c810-8136-4a1a-aa40-49a4be3f8d01_581b301a4f.jpg"
+   ],
+   "rooms": 1,
+   "price": 422.34,
+   "cold": 314.57,
+   "size": 29.21,
+   "floor": 1,
+   "levels": 4,
+   "year": 1953,
+   "stars": 2,
+   "why": "29.21 m², ~15.7 km zur Arbeit (Luftlinie), Kiez wenig los (18 Lokale/Läden), Park nah, 0,6 km außerhalb S-Bahn-Ring, 1. Etage, Baujahr 1953",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.9,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     8.7,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T08:50:03Z",
+   "coord": [
+    52.48394722,
+    13.29564366
+   ]
   }
  },
- "updated": "2026-12-02T08:50:59Z",
+ "updated": "2026-12-02T08:53:06Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5569,7 +5666,7 @@
    "chars": 1907
   }
  ],
- "last_auto": "2026-12-02T08:50:59Z",
+ "last_auto": "2026-12-02T08:53:06Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
