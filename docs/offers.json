@@ -5523,9 +5523,185 @@
     52.48394722,
     13.29564366
    ]
+  },
+  "ibw-25133": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01704-0301-0044",
+   "title": "Wohnung im Erdgeschoss sucht Mieter ab dem 16.12.26",
+   "address": "Marienfelder Chaussee 46, 12349 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796207164-Txf51GoR6j.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_76ebff72-8391-45b0-bef2-0449a6e936f6.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_import_2019-07-02_01_0100-01704-bild2-hausansicht.jpg.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_0de1d105-424c-49e3-b61e-12b0927c59a5.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_7e060492-cc36-4440-880c-aa287fc0fa95.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_54d9cc55-473b-4615-8a5e-2fa7c59590f5.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_ed5b4167-00af-469f-b682-0f05f4dbdf47.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_6e331ce8-d96f-4fa5-9a40-b19987f41ee9.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_b2c9aca2-140c-4160-b50e-966d9bb443dc.gif"
+   ],
+   "rooms": 2,
+   "price": 764.18,
+   "cold": 532.18,
+   "size": 64.08,
+   "floor": 0,
+   "levels": 4,
+   "year": 1965,
+   "stars": 2,
+   "why": "64.08 m², ~15.5 km zur Arbeit (Luftlinie), Kiez wenig los (5 Lokale/Läden), 5,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, EG, Baujahr 1965",
+   "points": 54,
+   "parts": {
+    "Kosten": [
+     18.9,
+     20
+    ],
+    "Kiez": [
+     1.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     8.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T10:26:04Z",
+   "coord": [
+    52.41914762,
+    13.41943131
+   ]
+  },
+  "ibw-25131": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01704-0403-0077",
+   "title": "Handwerkliches Geschick erforderlich - Wohnen im Süden von Berlin",
+   "address": "Marienfelder Chaussee 44, 12349 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796206922-btYniEM6y4.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_import_2019-07-02_01_0100-01704-0403-0073-bild1-hausansicht.jpg.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_import_2019-07-02_01_0100-01704-bild2-hausansicht.jpg.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_4e172958-c96b-4f8e-a79a-fd1be93b8a96.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_b6aa8d1e-c933-4890-b910-b888402482ba.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_2ddbf74c-34f3-40c7-9147-391e5c2d0eac.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_c0f0161a-5581-4d6c-9796-2b296a16c5f0.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_03259c9c-ff99-49d8-bd85-9ebf033121eb.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_1af5b83a-8b1e-44c4-88fc-1a4e89c47f3b.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_8c7e1219-db80-4e37-af4a-c7ee625dccea.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_5231da6b-d298-4ffb-81b4-6a2e8feaab95.gif"
+   ],
+   "rooms": 2.5,
+   "price": 840.6,
+   "cold": 499.6,
+   "size": 68.92,
+   "floor": 2,
+   "levels": 4,
+   "year": 1966,
+   "stars": 2,
+   "why": "68.92 m², ~15.5 km zur Arbeit (Luftlinie), Kiez wenig los (5 Lokale/Läden), 5,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 2. Etage, Baujahr 1966",
+   "points": 49,
+   "parts": {
+    "Kosten": [
+     12.8,
+     20
+    ],
+    "Kiez": [
+     1.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     9.7,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T10:22:02Z",
+   "coord": [
+    52.41940263,
+    13.41968362
+   ]
   }
  },
- "updated": "2026-12-02T10:25:58Z",
+ "updated": "2026-12-02T10:28:02Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5590,7 +5766,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T10:25:58Z",
+ "last_auto": "2026-12-02T10:28:02Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
