@@ -5699,9 +5699,176 @@
     52.41940263,
     13.41968362
    ]
+  },
+  "ibw-25137": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12703-27.html?t=ibw",
+   "title": "3- Zimmerwohnung ohne WBS ",
+   "address": "Egon-Erwin-Kisch-Straße 91, 13059 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796207405-UlnizssZJP.webp?q=80&w=900&fm=jpg",
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/5/0/csm_410b80e300597d59cf4159326e89abc2_d7254b5998.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/8/7/csm_dde6e5c77c3df223f5a13cc6e677fec5_c16f93392a.webp"
+   ],
+   "rooms": 3,
+   "price": 670.41,
+   "cold": 459.6,
+   "size": 57.79,
+   "floor": 4,
+   "levels": 5,
+   "year": 1987,
+   "stars": 2,
+   "why": "57.79 m², ~2.2 km zur Arbeit (Luftlinie), Kiez wenig los (34 Lokale/Läden), Park nah, 5,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 4. Etage, Baujahr 1987",
+   "points": 63,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     6.6,
+     16
+    ],
+    "Lage": [
+     7.7,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T10:30:05Z",
+   "coord": [
+    52.5687428,
+    13.5119092
+   ]
+  },
+  "ibw-25136": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-13283-76.html?t=ibw",
+   "title": "schöne 2- Zimmerwohnung ohne WBS",
+   "address": "Grevesmühlener Straße 18, 13059 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796207345-PTrgAm1nZs.webp?q=80&w=900&fm=jpg",
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/a/b/csm_ba68b84cec841121b1c3ea97d3e5147d_779baba567.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/1/f/csm_01834b4607f3c310e026c2bc1b762f39_f373d8a0b2.webp"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/e/2/csm_196979cb46863e125372df956a645927_fb0deaa1d9.webp"
+   ],
+   "rooms": 2,
+   "price": 642.41,
+   "cold": 446.03,
+   "size": 54.72,
+   "floor": 8,
+   "levels": 11,
+   "year": 1989,
+   "stars": 2,
+   "why": "54.72 m², ~2.4 km zur Arbeit (Luftlinie), Kiez wenig los (35 Lokale/Läden), Park nah, 6,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 8. Etage, Baujahr 1989, Hochhaus (11 Etagen)",
+   "points": 63,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     6.7,
+     16
+    ],
+    "Lage": [
+     7.5,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     5.6,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T10:29:06Z",
+   "coord": [
+    52.56888115,
+    13.51570292
+   ]
   }
  },
- "updated": "2026-12-02T10:30:07Z",
+ "updated": "2026-12-02T10:32:11Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5766,7 +5933,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T10:30:07Z",
+ "last_auto": "2026-12-02T10:32:11Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
