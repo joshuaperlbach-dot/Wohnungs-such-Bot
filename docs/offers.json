@@ -6490,9 +6490,86 @@
     52.46099895,
     13.53152069
    ]
+  },
+  "ibw-25176": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-20405-0011-0201.html",
+   "title": "Ruhige Wohnung - Tapezier-/Streich- und Fußbodenarbeiten erforderlich - Wir kommen Ihnen entgegen!",
+   "address": "Firlstraße 7B, 12459 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796230323-MPFk1PQG6I.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 3,
+   "price": 722.46,
+   "cold": 510.02,
+   "size": 58.69,
+   "floor": 2,
+   "levels": 4,
+   "year": 1967,
+   "stars": 2,
+   "why": "58.69 m², zur Arbeit (Luftlinie) Kreuzberg ~8.7 km, Hohenschönhausen ~9.7 km, Kiez wenig los (33 Lokale/Läden), Park nah, 4,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 2. Etage, Baujahr 1967",
+   "points": 57,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     6.5,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     0.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.8,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T16:52:04Z",
+   "coord": [
+    52.46378854,
+    13.52538536
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-02T16:52:19Z",
+ "updated": "2026-12-02T16:54:21Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6557,7 +6634,7 @@
    "chars": 1934
   }
  ],
- "last_auto": "2026-12-02T16:52:19Z",
+ "last_auto": "2026-12-02T16:54:21Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
