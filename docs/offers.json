@@ -6130,7 +6130,7 @@
    ]
   }
  },
- "updated": "2026-12-02T13:48:44Z",
+ "updated": "2026-12-02T13:50:47Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6195,7 +6195,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T13:48:44Z",
+ "last_auto": "2026-12-02T13:50:47Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8540,6 +8540,90 @@
    "dream": 66,
    "why_not": [
     "1145 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25161": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1500-00800-0041-0103.html",
+   "title": "Nahe Nordbahnhof Familienwohnung mit Gartenanteil",
+   "address": "Gartenstraße 49, 13355 Berlin",
+   "bezirk": "Mitte",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796219224-sUtdyhLY3c.webp?q=80&w=900&fm=jpg"
+   ],
+   "photos_checked": null,
+   "plans": null,
+   "rooms": 4,
+   "price": 1047.12,
+   "cold": 756.89,
+   "size": 98.72,
+   "floor": 1,
+   "levels": 9,
+   "year": 1968,
+   "stars": 2,
+   "why": "98.72 m², ~7.9 km zur Arbeit (Luftlinie), Kiez wenig los (47 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Garten, Aufzug, 1. Etage, Baujahr 1968, Hochhaus (9 Etagen)",
+   "points": 52,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     8.0,
+     16
+    ],
+    "Lage": [
+     0.1,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     2.1,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T13:47:04.000000Z",
+   "coord": [
+    52.53651465,
+    13.38463048
+   ],
+   "dream": 66,
+   "why_not": [
+    "1047 € warm",
+    "4 Zimmer"
    ],
    "dream_checked": true
   },
