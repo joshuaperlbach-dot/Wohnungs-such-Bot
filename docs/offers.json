@@ -5866,9 +5866,92 @@
     52.56888115,
     13.51570292
    ]
+  },
+  "ibw-25144": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01734-1204-0428",
+   "title": "Wohnung mit Essplatz und großem Balkon in ruhiger Lage",
+   "address": "Möwenweg 32, 12359 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796210705-BWHjwyVctK.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_ebc4bb8e-25e6-4aba-bdb8-5aed62bb6526.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_35b96539-ca8d-4138-9c4c-662188867ec1.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_cc07af3a-b39d-482e-8fd4-aa2581544211.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_d0c80505-e9d8-4a16-8272-e31d7ca98a60.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_9800e0bc-35ea-4bf0-ad43-e854b699965b.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_92f2864c-cd31-427b-9179-3efc51e53997.jpg"
+   ],
+   "photos_checked": 6,
+   "rooms": 2,
+   "price": 848.54,
+   "cold": 683.54,
+   "size": 75.78,
+   "floor": 1,
+   "levels": 3,
+   "year": 1976,
+   "stars": 2,
+   "why": "75.78 m², ~12.3 km zur Arbeit (Luftlinie), Kiez wenig los (39 Lokale/Läden), Park nah, 3,3 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1976",
+   "points": 57,
+   "parts": {
+    "Kosten": [
+     12.1,
+     20
+    ],
+    "Kiez": [
+     7.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     2.6,
+     10
+    ],
+    "ÖPNV": [
+     2.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T11:25:06Z",
+   "coord": [
+    52.44160159,
+    13.46097768
+   ]
   }
  },
- "updated": "2026-12-02T11:26:07Z",
+ "updated": "2026-12-02T11:28:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5933,7 +6016,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T11:26:07Z",
+ "last_auto": "2026-12-02T11:28:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
