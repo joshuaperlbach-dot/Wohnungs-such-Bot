@@ -1476,7 +1476,7 @@ async function editPlaces() {
   await setPlaces(t);
   if (openKey) drawDetail();
 }
-// ---- Fahrt zur Arbeit mit Bus und Bahn (VBB-Fahrplan über v6.vbb.transport.rest, direkt vom Handy).
+// ---- Fahrt zur Arbeit mit Bus und Bahn (Fahrplan über v6.bvg.transport.rest, Ausweich v6.vbb.transport.rest, direkt vom Handy).
 // Ziele sind die eigenen Orte mit "Arbeit" im Namen (stehen nur auf dem Gerät). Abfahrt: nächster Werktag 8 Uhr.
 // Ergebnis bleibt im localStorage, damit jede Strecke nur einmal gefragt wird.
 function routeTargets() {
@@ -1511,8 +1511,13 @@ function fetchRoute(from, to) {
       "to.type": "location", "to.latitude": to[0], "to.longitude": to[1], "to.address": "Ziel",
       departure: nextWorkday8(), results: 3, stopovers: "false", remarks: "false", polylines: "true", language: "de" });
     try {
-      const r = await fetch("https://v6.vbb.transport.rest/journeys?" + q);
-      if (!r.ok) return null;
+      // zwei gleich gebaute Fahrplan-Dienste: fällt einer aus (VBB 2.12.2026: 503), den anderen nehmen
+      let r = null;
+      for (const host of ["v6.bvg.transport.rest", "v6.vbb.transport.rest"]) {
+        try { r = await fetch(`https://${host}/journeys?` + q); } catch (e) { r = null; }
+        if (r && r.ok) break;
+      }
+      if (!r || !r.ok) { delete routeJobs[key]; return null; }
       const js = ((await r.json()).journeys || []);
       let best = null;
       for (const j of js) {
