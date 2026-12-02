@@ -5712,14 +5712,14 @@
    "address": "Egon-Erwin-Kisch-Straße 91, 13059 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796207405-UlnizssZJP.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/5/0/csm_410b80e300597d59cf4159326e89abc2_d7254b5998.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+    "img/7d1fbc173569/01.jpg",
+    "img/7d1fbc173569/02.jpg",
+    "img/7d1fbc173569/03.webp",
+    "img/7d1fbc173569/04.webp"
    ],
    "photos_checked": 6,
    "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/8/7/csm_dde6e5c77c3df223f5a13cc6e677fec5_c16f93392a.webp"
+    "img/7d1fbc173569/grundriss-01.webp"
    ],
    "rooms": 3,
    "price": 670.41,
@@ -5785,7 +5785,11 @@
    "coord": [
     52.5687428,
     13.5119092
-   ]
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-02T16:34:12Z",
+   "via": "mail",
+   "photos_kept": true
   },
   "ibw-25136": {
    "source": "ibw",
@@ -6488,16 +6492,10 @@
    ]
   }
  },
- "updated": "2026-12-02T16:33:36Z",
+ "updated": "2026-12-02T16:35:53Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-01T15:19:54Z",
-   "kind": "bestaetigung",
-   "matched": true,
-   "chars": 3650
-  },
   {
    "at": "2026-12-01T15:30:22Z",
    "kind": "eingang",
@@ -6551,9 +6549,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 1912
+  },
+  {
+   "at": "2026-12-02T16:34:12Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1934
   }
  ],
- "last_auto": "2026-12-02T16:33:36Z",
+ "last_auto": "2026-12-02T16:35:53Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
