@@ -6499,7 +6499,16 @@
    "address": "Firlstraße 7B, 12459 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796230323-MPFk1PQG6I.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796230323-MPFk1PQG6I.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_8b65d371-e3c6-4bc1-9a2e-3506c3f28b30.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_b64219a5-f1e1-4955-b45c-15636c91ad95.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_bc6d6db2-95a0-4175-881a-9bdf8d5b6c1b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_57be4ae1-9933-4e06-8f61-1320db7bde35.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_27c37be4-65af-417e-b067-971d6886cc10.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_55c251c5-7a32-4439-b25b-af5bad0d601e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_cabad3f1-b591-42c4-b137-e2a6d7314de4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_89ecc2b7-effb-4616-bef0-782d4a192625.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_d384b7e0-bdd5-4d20-9e4c-5f99780008f3.jpg"
    ],
    "rooms": 3,
    "price": 722.46,
@@ -6566,10 +6575,14 @@
     52.46378854,
     13.52538536
    ],
-   "photo_tries": 2
+   "photo_tries": 0,
+   "photos_checked": 6,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/7/csm_7130-degewo_63469448-5c42-49d5-a88b-ad8fd3a28409_d8714a4ba5.jpg"
+   ]
   }
  },
- "updated": "2026-12-02T16:56:23Z",
+ "updated": "2026-12-02T16:58:23Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6634,7 +6647,7 @@
    "chars": 1934
   }
  ],
- "last_auto": "2026-12-02T16:56:23Z",
+ "last_auto": "2026-12-02T16:58:23Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
