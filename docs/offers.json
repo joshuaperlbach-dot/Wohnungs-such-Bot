@@ -6035,9 +6035,102 @@
     52.53199747,
     13.43736116
    ]
+  },
+  "ibw-25156": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1150-00202-0054-0304.html",
+   "title": "Kompakte und geräumige  Wohnung am Eisstadion Wilmersdorf",
+   "address": "Cunostraße 68, 14199 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796216644-jBGytR7BnZ.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_7e7519c6-6bde-41e6-954e-fa7f81021885.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_6a894583-29d4-4ae5-81fd-c5c0b4045555.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_4a1fe344-cc83-4d7e-afc0-d3dd6786d4e3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_2c41ed3f-8f2e-48ef-9b83-805944ff247e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_5eb66bbc-68b8-4d4d-8535-b9986c66b74b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_af764d6a-042e-4cd4-9254-6f8841a23d6c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_8aa69e3e-0af9-4ac7-9357-6ce77744ef27.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_3fa53199-f364-4bf5-bdf6-42f59910d21e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_a05744ea-e05c-41a7-8419-14f98fb69f33.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_97b4eea6-7172-43e2-981b-0c4384f1a269.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_83708ed8-a7b9-47f4-8143-5a3bf24b289c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_3eec4c0e-e3fb-415f-b8a9-dc9f830e252d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_3c991df1-cfc7-44ae-be01-18e3f684b4cb.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/e/csm_7100-degewo_8aea32b5-0e04-4e52-bb65-2f893b93e4a1_8f4992b5f9.jpg"
+   ],
+   "rooms": 1,
+   "price": 497.96,
+   "cold": 370.89,
+   "size": 34.44,
+   "floor": 3,
+   "levels": 4,
+   "year": 1953,
+   "stars": 2,
+   "why": "34.44 m², ~15.6 km zur Arbeit (Luftlinie), Kiez wenig los (21 Lokale/Läden), Park nah, 0,5 km außerhalb S-Bahn-Ring, 3. Etage, Baujahr 1953",
+   "points": 49,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     4.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     8.8,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T13:04:05Z",
+   "coord": [
+    52.48409184,
+    13.29600923
+   ]
   }
  },
- "updated": "2026-12-02T13:04:49Z",
+ "updated": "2026-12-02T13:07:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6102,7 +6195,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T13:04:49Z",
+ "last_auto": "2026-12-02T13:07:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
