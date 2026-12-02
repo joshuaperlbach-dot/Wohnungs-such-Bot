@@ -6388,9 +6388,95 @@
     52.52936785,
     13.33860784
    ]
+  },
+  "ibw-25174": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-21601-0011-0402.html",
+   "title": "Tapezier- und Malerarbeiten erforderlich - Wir kommen Ihnen entgegen!",
+   "address": "Rathenaustraße 42, 12459 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796227805-799njNgxtw.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7116-degewo_c05f9d55-ca76-42ec-a7ae-7da27b8539bb.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7116-degewo_be91cae8-ca15-4d04-827f-d228e6209199.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7116-degewo_d743c204-c0e1-4f5b-8301-0e72fc3558b8.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7116-degewo_1769d316-bee8-4184-bcff-1f8060b583c1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7116-degewo_837e7f85-7417-4e84-8f1a-b52f0caa8421.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7116-degewo_52d7acfc-ae16-44fa-94f9-378c0fd22419.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/9/csm_7116-degewo_b7c4521f-989b-4146-800a-46f712deb829_558b5671f3.jpg"
+   ],
+   "rooms": 2,
+   "price": 474.02,
+   "cold": 330.35,
+   "size": 36.01,
+   "floor": 4,
+   "levels": 4,
+   "year": 1960,
+   "stars": 2,
+   "why": "36.01 m², ~10.1 km zur Arbeit (Luftlinie), Kiez wenig los (27 Lokale/Läden), Park nah, 5,3 km außerhalb S-Bahn-Ring (weit draußen), 4. Etage, Baujahr 1960",
+   "points": 42,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T16:10:05Z",
+   "coord": [
+    52.46099895,
+    13.53152069
+   ]
   }
  },
- "updated": "2026-12-02T16:10:14Z",
+ "updated": "2026-12-02T16:12:24Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6455,7 +6541,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T16:10:14Z",
+ "last_auto": "2026-12-02T16:12:24Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
