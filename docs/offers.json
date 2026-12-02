@@ -6212,9 +6212,97 @@
     52.56303986,
     13.52574425
    ]
+  },
+  "ibw-25170": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-21903-0007-0401.html",
+   "title": "Ordentliche Wohnung ganz oben, direkt gegenüber dem FEZ",
+   "address": "Scharnweberstraße 14, 12459 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796226064-7IZ1i6VbIW.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_786a771f-8114-4838-a098-25180e2c66fe.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_7cd95b56-7eae-44ca-b046-4460d3acada2.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_4accf66e-0d4a-43b4-b88f-2751ce751962.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_735f03af-4987-42d4-a0d7-5b9d495dbc86.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_06ae2e16-17fb-411c-9edf-d5ee314e3d5e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_89b2e0e6-9ac0-43aa-b254-4e891086f3f9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_e8f33050-366e-429f-bc38-f8625d581b47.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_fc3a2b10-2a0e-464b-87df-1cdda731eb51.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/2/csm_7110-degewo_e2e6a8bf-65b8-4639-87bc-83768d38eaad_e25c185e1d.jpg"
+   ],
+   "rooms": 3,
+   "price": 743.37,
+   "cold": 525.98,
+   "size": 57.06,
+   "floor": 4,
+   "levels": 4,
+   "year": 1963,
+   "stars": 2,
+   "why": "57.06 m², ~10.5 km zur Arbeit (Luftlinie), Kiez wenig los (3 Lokale/Läden), Park nah, 5,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 4. Etage, Baujahr 1963",
+   "points": 52,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T15:41:05Z",
+   "coord": [
+    52.45834629,
+    13.53688609
+   ]
   }
  },
- "updated": "2026-12-02T15:40:59Z",
+ "updated": "2026-12-02T15:43:07Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6279,7 +6367,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T15:40:59Z",
+ "last_auto": "2026-12-02T15:43:07Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
