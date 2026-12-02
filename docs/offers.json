@@ -6566,10 +6566,10 @@
     52.46378854,
     13.52538536
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   }
  },
- "updated": "2026-12-02T16:54:21Z",
+ "updated": "2026-12-02T16:56:23Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6634,7 +6634,7 @@
    "chars": 1934
   }
  ],
- "last_auto": "2026-12-02T16:54:21Z",
+ "last_auto": "2026-12-02T16:56:23Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
