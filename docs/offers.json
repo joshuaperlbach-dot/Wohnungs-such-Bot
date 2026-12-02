@@ -6580,9 +6580,100 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/7/csm_7130-degewo_63469448-5c42-49d5-a88b-ad8fd3a28409_d8714a4ba5.jpg"
    ]
+  },
+  "ibw-25177": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-20317-0073-0402.html",
+   "title": "Ordentliche Wohnung in ruhiger Lage",
+   "address": "Goethestraße 6, 12459 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796230866-esXFfrPRi1.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_15853238-e60b-4400-9a57-43c98d1d7d49.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_b362613e-ac03-4837-8f2c-a0b10623462e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_70e2af70-2081-4086-aef1-187a1475f9d2.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_dcd461d5-a958-402b-ac1d-0525ca34af88.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_faf1b91b-6b80-493c-9f04-52c6d103300d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_c1faa1b9-40d6-4b5b-ab57-67ef19b94fd0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_435985d2-ef15-46ce-b58e-56196f4dc45e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_ad016af6-495e-4f49-af77-a5091d3aeca6.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_b2798677-3dbe-4c07-b45e-5e64e9b8d40b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_860afe90-b0e2-4bb7-b0d3-70254069c7e4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_19b19082-0030-4089-b88d-bee9320e334b.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/d/2/csm_7131-degewo_cfc44dd3-7855-48a0-9b15-1d2276ad233c_c6aeda4140.jpg"
+   ],
+   "rooms": 3,
+   "price": 899.26,
+   "cold": 683.35,
+   "size": 75.76,
+   "floor": 4,
+   "levels": 4,
+   "year": 1929,
+   "stars": 2,
+   "why": "75.76 m², zur Arbeit (Luftlinie) Kreuzberg ~8.1 km, Hohenschönhausen ~9.6 km, Kiez mittel (69 Lokale/Läden), Park nah, 4,1 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 4. Etage, Baujahr 1929",
+   "points": 57,
+   "parts": {
+    "Kosten": [
+     6.1,
+     20
+    ],
+    "Kiez": [
+     9.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.9,
+     10
+    ],
+    "ÖPNV": [
+     2.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T17:01:06Z",
+   "coord": [
+    52.46408494,
+    13.51455055
+   ]
   }
  },
- "updated": "2026-12-02T17:00:22Z",
+ "updated": "2026-12-02T17:02:57Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6647,7 +6738,7 @@
    "chars": 1934
   }
  ],
- "last_auto": "2026-12-02T17:00:22Z",
+ "last_auto": "2026-12-02T17:02:57Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
