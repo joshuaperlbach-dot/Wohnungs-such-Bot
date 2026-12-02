@@ -6130,7 +6130,7 @@
    ]
   }
  },
- "updated": "2026-12-02T13:27:50Z",
+ "updated": "2026-12-02T13:29:52Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6195,7 +6195,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T13:27:50Z",
+ "last_auto": "2026-12-02T13:29:52Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9059,6 +9059,91 @@
    "dream": 64,
    "why_not": [
     "1174 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25160": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F5183%2F00167",
+   "title": "4-Zimmer, Küche ,Bad und Gäste-WC in Hellersdorf gesucht?",
+   "address": "Mittenwalder Straße 3C, 12629 Berlin",
+   "bezirk": "Marzahn-Hellersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796218025-uHXeUaRCP6.webp?q=80&w=900&fm=jpg"
+   ],
+   "photos_checked": null,
+   "plans": null,
+   "rooms": 4,
+   "price": 1792.32,
+   "cold": 1468.32,
+   "size": 104.88,
+   "floor": 0,
+   "levels": 6,
+   "year": 2019,
+   "stars": 2,
+   "why": "104.88 m², ~6.5 km zur Arbeit (Luftlinie), Kiez wenig los (36 Lokale/Läden), Park nah, 8,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Garten, Aufzug, EG, Baujahr 2019",
+   "points": 50,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     6.9,
+     16
+    ],
+    "Lage": [
+     2.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T13:27:05.000000Z",
+   "coord": [
+    52.54528909,
+    13.59533769
+   ],
+   "dream": 63,
+   "why_not": [
+    "1792 € warm",
+    "4 Zimmer",
+    "Marzahn-Hellersdorf"
    ],
    "dream_checked": true
   },
