@@ -3095,7 +3095,9 @@
    "requested": "gesendet",
    "requested_at": "2026-11-27T09:27:42Z",
    "via": "mail",
-   "photos_kept": true
+   "photos_kept": true,
+   "reply": "absage",
+   "reply_at": "2026-12-02T17:05:32Z"
   },
   "ibw-24906": {
    "source": "ibw",
@@ -6671,24 +6673,104 @@
     52.46408494,
     13.51455055
    ]
+  },
+  "ibw-25178": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-20702-0083-0101.html",
+   "title": "Fleißige Handwerkerhände gesucht! Wir kommen Ihnen entgegen!",
+   "address": "Kilianistraße 23, 12459 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796231106-N14LjdtOim.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_a6e8de9b-7e2b-4f8b-893a-e08fce769c37.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_491e0c79-bd8c-4630-ac9d-7487b685f2ca.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/7/4/csm_7132-degewo_c52f10bf-d2a1-48d3-a26e-4f16f32ffd13_42a14dba53.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_e89e1cb1-daf4-44d2-af75-72a6931726a6.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_62c0b985-0804-469c-b8f4-23016580c19a.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_8efc4f34-0dcd-45cb-b248-485e8a81b608.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_b4255332-7c90-48f0-9d4c-4c45c80aa445.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_973510b0-51f6-4e96-9a43-2ae292a7578f.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_0fc23844-5594-4bec-ab24-a7282e5f0d33.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_f98ef147-309d-4657-8507-723f8ebd6fe6.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_d8ea2309-ad17-4318-ad49-75661fab10af.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_98c68493-e4ed-486e-8ae6-ed5dc25ccbdf.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/4/csm_7132-degewo_9cef0d64-72a6-45ca-b6dd-bef394a86466_a1f66d1cbb.jpg"
+   ],
+   "rooms": 2,
+   "price": 795.29,
+   "cold": 588.21,
+   "size": 61.82,
+   "floor": 1,
+   "levels": 4,
+   "year": 1930,
+   "stars": 2,
+   "why": "61.82 m², zur Arbeit (Luftlinie) Kreuzberg ~8.3 km, Hohenschönhausen ~9.7 km, Kiez mittel (82 Lokale/Läden), Park nah, 4,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1930",
+   "points": 67,
+   "parts": {
+    "Kosten": [
+     16.4,
+     20
+    ],
+    "Kiez": [
+     10.4,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.2,
+     10
+    ],
+    "ÖPNV": [
+     2.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     7.7,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T17:05:06Z",
+   "coord": [
+    52.46313715,
+    13.51870539
+   ]
   }
  },
- "updated": "2026-12-02T17:05:03Z",
+ "updated": "2026-12-02T17:07:14Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-01T15:30:22Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1923
-  },
-  {
-   "at": "2026-12-01T15:40:38Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1907
-  },
   {
    "at": "2026-12-02T09:36:56Z",
    "kind": "absage",
@@ -6736,9 +6818,21 @@
    "kind": "eingang",
    "matched": true,
    "chars": 1934
+  },
+  {
+   "at": "2026-12-02T17:05:32Z",
+   "kind": "absage",
+   "matched": true,
+   "chars": 2840
+  },
+  {
+   "at": "2026-12-02T17:05:32Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1918
   }
  ],
- "last_auto": "2026-12-02T17:05:03Z",
+ "last_auto": "2026-12-02T17:07:14Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
