@@ -6130,7 +6130,7 @@
    ]
   }
  },
- "updated": "2026-12-02T13:40:23Z",
+ "updated": "2026-12-02T13:42:27Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6195,7 +6195,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T13:40:23Z",
+ "last_auto": "2026-12-02T13:42:27Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -6552,95 +6552,6 @@
    "dream": 77,
    "why_not": [
     "954 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-24792": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10482-81.html?t=ibw",
-   "title": "4-Zimmer-Wohnung (ohne WBS)",
-   "address": "Neustrelitzer Straße 65D, 13055 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1795614130-uRoH0jKh8T.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/e/9/csm_a1482f4ea5b43ce8500a51d70ebd27d3_150d99755d.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/e/1/csm_7509f840dcf90b59f9c2ab0f90695b32_1a8398daf7.webp"
-   ],
-   "rooms": 4,
-   "price": 1682.24,
-   "cold": 1280.0,
-   "size": 80.0,
-   "floor": 4,
-   "levels": 5,
-   "year": 2021,
-   "stars": 3,
-   "why": "80 m², ~1.4 km zur Arbeit (Luftlinie), Kiez wenig los (50 Lokale/Läden), Park nah, 2,7 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 4. Etage, Baujahr 2021",
-   "points": 60,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     8.3,
-     16
-    ],
-    "Lage": [
-     8.0,
-     8
-    ],
-    "Zentrum": [
-     4.1,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-25T13:42:10.000000Z",
-   "coord": [
-    52.53791501,
-    13.49707973
-   ],
-   "dream": 76,
-   "why_not": [
-    "1682 € warm",
-    "4 Zimmer"
    ],
    "dream_checked": true
   },
