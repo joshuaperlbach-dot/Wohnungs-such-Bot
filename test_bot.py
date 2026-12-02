@@ -539,7 +539,7 @@ def test_ibw_parse_and_filter():
     assert ls[5]["price"] == 1074.60 and ls[1]["wbs"] is True
     # falsche Koordinaten von der Seite (weit außerhalb Berlins) zählen als unbekannt
     wrong = ibw_bot.parse_page(ibw_card(9, lat="41.0", lon="-12.5"))[0]
-    assert wrong["coord"] is None and "km zur Arbeit" not in ibw_bot.rate(wrong)[2]
+    assert wrong["coord"] is None and "zur Arbeit" not in ibw_bot.rate(wrong)[2]
     assert [l["id"] for l in ls if ibw_bot.matches(l)] == [1, 8]
     # WBS, das inberlinwohnen nicht meldet: im Titel oder als Bild-Etikett bei der Gesellschaft
     assert ibw_bot.title_says_wbs("Ein WBS bis zu 220 % ist erforderlich!") and ibw_bot.title_says_wbs("mit WBS-Berechtigung 160-220")

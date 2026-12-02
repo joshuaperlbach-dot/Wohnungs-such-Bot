@@ -299,3 +299,6 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
 - 27.11.2026: WBM-Angebot 26.11. 19:37 (1 Zi, Friedrichshain) verpasst: in der Liste, aber die Seite zeigte schon
   "Angebot nicht mehr verfügbar" (kein Formular). Jetzt: im Lauf bis 6x alle 5 s nachsehen, danach bis zu 5 Läufe
   erneut versuchen (stats.form_retry), nur eine Push-Meldung.
+- 2.12.2026: Arbeit Kreuzberg (Engelbecken) wieder im Rennen und wichtiger: "Lage" = Mittel aus Kreuzberg (Gewicht 2)
+  und Alt-Hohenschönhausen (Gewicht 1), rating.WORKS. App: eigene Orte einmalig um "Arbeit Kreuzberg" ergänzt,
+  "Arbeit" heißt "Arbeit Hohenschönhausen". Gilt für neue Angebote.

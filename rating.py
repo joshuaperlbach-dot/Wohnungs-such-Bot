@@ -14,7 +14,10 @@ from pathlib import Path
 
 import requests
 
-WORK = (52.55, 13.50)  # Arbeit (seit 23.11.2026), absichtlich auf ~1 km gerundet: genaue Adresse nicht ins öffentliche Repo
+# Arbeitswege (2.12.2026): Kreuzberg (Engelbecken) ist wieder im Rennen und zählt doppelt,
+# Alt-Hohenschönhausen (absichtlich auf ~1 km gerundet: genaue Adresse nicht ins öffentliche Repo) einfach.
+WORKS = [((52.5049, 13.4163), 2.0, "Kreuzberg"), ((52.55, 13.50), 1.0, "Hohenschönhausen")]
+WORK = WORKS[0][0]
 UA = {"User-Agent": "wbm-wohnungsbot (privates Projekt)"}
 
 # Preis: bis SOFT_PRICE alles gut, bis HARD_PRICE absolute Obergrenze
@@ -289,6 +292,16 @@ def district_score(district_text):
     return 0.3  # geht auch, ist aber nicht der Wunsch
 
 
+def work_score(dist_km):
+    """Nähe zur Arbeit: bis 2 km voll, ab 8 km 0. Mehrere Arbeitsorte als [(km, Gewicht), ...]."""
+    if dist_km is None:
+        return 0.5
+    if isinstance(dist_km, (int, float)):
+        return lin(dist_km, 2, 8)
+    total = sum(w for _, w in dist_km)
+    return sum(lin(d, 2, 8) * w for d, w in dist_km) / total if total else 0.5
+
+
 def score(price, size, rooms, feats, dist_km, stops, outside_km, floor, district_text="", year=None,
           around=None, levels=None):
     """Gibt (Sterne 1-5, Punkte 0-100, Teilwerte) zurück. None = unbekannt -> neutral 0,5.
@@ -296,7 +309,7 @@ def score(price, size, rooms, feats, dist_km, stops, outside_km, floor, district
     s = {
         "Kosten": price_score(price),
         "Kiez": kiez_score(*around) if around is not None else 0.5,
-        "Lage": lin(dist_km, 2, 8) if dist_km is not None else 0.5,
+        "Lage": work_score(dist_km),
         "Zentrum": lin(outside_km, 0.0, CENTER_ZERO_KM) if outside_km is not None else 0.5,
         "ÖPNV": clamp01(stops / 15) if stops is not None else 0.5,
         "Bezirk": district_score(district_text),
@@ -346,7 +359,8 @@ def rate_listing(listing, expose_text=""):
 
 def rate(price, size, rooms, feats, coord, floor, district_text="", year=None, levels=None):
     """Bewertung aus fertigen Werten (ohne Netz). Gibt (Sterne-Text, Kurzbegründung) zurück."""
-    dist = haversine_km(coord, WORK) if coord else None
+    dists = [(haversine_km(coord, at), w, name) for at, w, name in WORKS] if coord else None
+    dist = [(d, w) for d, w, _ in dists] if dists else None
     outside = ring_outside_km(coord) if coord else None
     area = kiez(coord) if coord else None
     around, stops = (area[:2], area[2]) if area else (None, None)
@@ -358,8 +372,8 @@ def rate(price, size, rooms, feats, coord, floor, district_text="", year=None, l
     bits = []
     if size:
         bits.append(f"{size:g} m²")
-    if dist is not None:
-        bits.append(f"~{dist:.1f} km zur Arbeit (Luftlinie)")
+    if dists:
+        bits.append("zur Arbeit (Luftlinie) " + ", ".join(f"{n} ~{d:.1f} km" for d, _, n in dists))
     if around:
         places, park_m = around
         mood = "lebendig" if places >= 200 else "mittel" if places >= 60 else "wenig los"
