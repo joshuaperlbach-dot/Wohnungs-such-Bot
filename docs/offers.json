@@ -6128,9 +6128,93 @@
     52.48409184,
     13.29600923
    ]
+  },
+  "ibw-25163": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-13440-2.html?t=ibw",
+   "title": "Wohnen am Rand von Berlin",
+   "address": "Seehausener Straße 2, 13057 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796221207-BoVhJZ8XJO.webp?q=80&w=900&fm=jpg",
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/7/0/csm_2d2546c3dbde7559f426760bd11aadea_aaaaecb4b2.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/0/b/csm_fbfc7553bd51d4dd67f7d572473abd85_a1335abb9e.webp"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/5/7/csm_cad63feac67d860fd642534808ac2b2d_313f0292a5.webp"
+   ],
+   "rooms": 3,
+   "price": 716.29,
+   "cold": 477.05,
+   "size": 69.5,
+   "floor": 1,
+   "levels": 5,
+   "year": 1989,
+   "stars": 2,
+   "why": "69.5 m², ~2.3 km zur Arbeit (Luftlinie), Kiez wenig los (14 Lokale/Läden), Park nah, 6,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1989",
+   "points": 65,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     7.6,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     9.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T14:20:07Z",
+   "coord": [
+    52.56303986,
+    13.52574425
+   ]
   }
  },
- "updated": "2026-12-02T14:19:47Z",
+ "updated": "2026-12-02T14:21:52Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6195,7 +6279,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T14:19:47Z",
+ "last_auto": "2026-12-02T14:21:52Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
