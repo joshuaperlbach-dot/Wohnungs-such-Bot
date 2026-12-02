@@ -5532,18 +5532,18 @@
    "address": "Marienfelder Chaussee 46, 12349 Berlin",
    "bezirk": "Neukölln",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796207164-Txf51GoR6j.webp?q=80&w=900&fm=jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_76ebff72-8391-45b0-bef2-0449a6e936f6.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_import_2019-07-02_01_0100-01704-bild2-hausansicht.jpg.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_0de1d105-424c-49e3-b61e-12b0927c59a5.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_7e060492-cc36-4440-880c-aa287fc0fa95.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_54d9cc55-473b-4615-8a5e-2fa7c59590f5.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_ed5b4167-00af-469f-b682-0f05f4dbdf47.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_6e331ce8-d96f-4fa5-9a40-b19987f41ee9.jpg"
+    "img/a180f8589c33/01.jpg",
+    "img/a180f8589c33/02.jpg",
+    "img/a180f8589c33/03.jpg",
+    "img/a180f8589c33/04.jpg",
+    "img/a180f8589c33/05.jpg",
+    "img/a180f8589c33/06.jpg",
+    "img/a180f8589c33/07.jpg",
+    "img/a180f8589c33/08.jpg"
    ],
    "photos_checked": 6,
    "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0301-0044/gewobag_b2c9aca2-140c-4160-b50e-966d9bb443dc.gif"
+    "img/a180f8589c33/grundriss-01.gif"
    ],
    "rooms": 2,
    "price": 764.18,
@@ -5609,7 +5609,11 @@
    "coord": [
     52.41914762,
     13.41943131
-   ]
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-02T16:23:16Z",
+   "via": "mail",
+   "photos_kept": true
   },
   "ibw-25131": {
    "source": "ibw",
@@ -5875,13 +5879,13 @@
    "address": "Möwenweg 32, 12359 Berlin",
    "bezirk": "Neukölln",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796210705-BWHjwyVctK.webp?q=80&w=900&fm=jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_ebc4bb8e-25e6-4aba-bdb8-5aed62bb6526.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_35b96539-ca8d-4138-9c4c-662188867ec1.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_cc07af3a-b39d-482e-8fd4-aa2581544211.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_d0c80505-e9d8-4a16-8272-e31d7ca98a60.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_9800e0bc-35ea-4bf0-ad43-e854b699965b.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01734-1204-0428/gewobag_92f2864c-cd31-427b-9179-3efc51e53997.jpg"
+    "img/aa4984abf22c/01.jpg",
+    "img/aa4984abf22c/02.jpg",
+    "img/aa4984abf22c/03.jpg",
+    "img/aa4984abf22c/04.jpg",
+    "img/aa4984abf22c/05.jpg",
+    "img/aa4984abf22c/06.jpg",
+    "img/aa4984abf22c/07.jpg"
    ],
    "photos_checked": 6,
    "rooms": 2,
@@ -5948,7 +5952,11 @@
    "coord": [
     52.44160159,
     13.46097768
-   ]
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-02T16:23:16Z",
+   "via": "mail",
+   "photos_kept": true
   },
   "ibw-25149": {
    "source": "ibw",
@@ -6137,15 +6145,15 @@
    "address": "Seehausener Straße 2, 13057 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796221207-BoVhJZ8XJO.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/7/0/csm_2d2546c3dbde7559f426760bd11aadea_aaaaecb4b2.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/0/b/csm_fbfc7553bd51d4dd67f7d572473abd85_a1335abb9e.webp"
+    "img/dc101bdfaf38/01.jpg",
+    "img/dc101bdfaf38/02.jpg",
+    "img/dc101bdfaf38/03.webp",
+    "img/dc101bdfaf38/04.webp",
+    "img/dc101bdfaf38/05.webp"
    ],
    "photos_checked": 6,
    "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/5/7/csm_cad63feac67d860fd642534808ac2b2d_313f0292a5.webp"
+    "img/dc101bdfaf38/grundriss-01.webp"
    ],
    "rooms": 3,
    "price": 716.29,
@@ -6211,7 +6219,11 @@
    "coord": [
     52.56303986,
     13.52574425
-   ]
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-02T16:23:16Z",
+   "via": "mail",
+   "photos_kept": true
   },
   "ibw-25170": {
    "source": "ibw",
@@ -6476,40 +6488,10 @@
    ]
   }
  },
- "updated": "2026-12-02T16:22:53Z",
+ "updated": "2026-12-02T16:25:05Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-11-30T17:26:39Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1924
-  },
-  {
-   "at": "2026-11-30T17:47:31Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1908
-  },
-  {
-   "at": "2026-12-01T12:39:50Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 2352
-  },
-  {
-   "at": "2026-12-01T14:03:40Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 2367
-  },
-  {
-   "at": "2026-12-01T14:56:27Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1735
-  },
   {
    "at": "2026-12-01T15:19:54Z",
    "kind": "bestaetigung",
@@ -6539,9 +6521,39 @@
    "kind": "bestaetigung",
    "matched": false,
    "chars": 3650
+  },
+  {
+   "at": "2026-12-02T16:23:16Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 2357
+  },
+  {
+   "at": "2026-12-02T16:23:16Z",
+   "kind": "bestaetigung",
+   "matched": false,
+   "chars": 3650
+  },
+  {
+   "at": "2026-12-02T16:23:16Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 2374
+  },
+  {
+   "at": "2026-12-02T16:23:16Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1928
+  },
+  {
+   "at": "2026-12-02T16:23:16Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1912
   }
  ],
- "last_auto": "2026-12-02T16:22:53Z",
+ "last_auto": "2026-12-02T16:25:05Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
