@@ -5949,9 +5949,95 @@
     52.44160159,
     13.46097768
    ]
+  },
+  "ibw-25149": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00157-0405-0012",
+   "title": "1 Zimmerwohnung sucht neuen Mieter ab sofort!",
+   "address": "Hans-Otto-Straße 32, 10407 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796211666-mnUg8DqpU5.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_07f77fb1-ece0-44d1-a3f8-887c4ff2f17e.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_39c1fb36-0828-4223-90eb-07b117356ed7.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_1c18cb9f-ceb5-4417-bad7-097375bc8e2d.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_23835a47-7207-4683-ad49-b2a850d46356.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_ee0e3d36-e23d-4742-b6d7-67c40490f145.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_15ed1f9d-ed79-4baa-8e79-3ffb747a92e0.jpg"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_b4511939-4351-4a5a-b2c0-16f1b30bef5e.gif"
+   ],
+   "rooms": 1,
+   "price": 596.22,
+   "cold": 446.22,
+   "size": 34.97,
+   "floor": 3,
+   "levels": 5,
+   "year": 1956,
+   "stars": 3,
+   "why": "34.97 m², ~4.7 km zur Arbeit (Luftlinie), Kiez mittel (153 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, 3. Etage, Baujahr 1956",
+   "points": 66,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     13.1,
+     16
+    ],
+    "Lage": [
+     4.4,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-02T11:41:06Z",
+   "coord": [
+    52.53199747,
+    13.43736116
+   ]
   }
  },
- "updated": "2026-12-02T11:40:48Z",
+ "updated": "2026-12-02T11:42:51Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6016,7 +6102,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-02T11:40:48Z",
+ "last_auto": "2026-12-02T11:42:51Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
