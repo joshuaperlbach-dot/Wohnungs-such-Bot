@@ -7341,10 +7341,10 @@
     52.47538438,
     13.4872298
    ],
-   "photo_tries": 8
+   "photo_tries": 9
   }
  },
- "updated": "2026-12-03T12:09:26Z",
+ "updated": "2026-12-03T12:11:27Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7409,7 +7409,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T12:09:26Z",
+ "last_auto": "2026-12-03T12:11:27Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
