@@ -5181,7 +5181,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-01T15:19:40Z",
    "photos_kept": true,
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-25114": {
    "source": "ibw",
@@ -5262,7 +5262,7 @@
     52.57712116,
     13.51023936
    ],
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25121": {
    "source": "ibw",
@@ -5628,7 +5628,7 @@
    "requested_at": "2026-12-02T16:34:12Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25136": {
    "source": "ibw",
@@ -5709,7 +5709,7 @@
     52.56888115,
     13.51570292
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25144": {
    "source": "ibw",
@@ -5727,7 +5727,7 @@
     "img/aa4984abf22c/06.jpg",
     "img/aa4984abf22c/07.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "rooms": 2,
    "price": 848.54,
    "cold": 683.54,
@@ -5796,7 +5796,8 @@
    "requested": "gesendet",
    "requested_at": "2026-12-02T16:23:16Z",
    "via": "mail",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 0
   },
   "ibw-25149": {
    "source": "ibw",
@@ -7431,7 +7432,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:10:25Z",
+ "updated": "2026-12-03T16:12:33Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7496,7 +7497,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:10:25Z",
+ "last_auto": "2026-12-03T16:12:33Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
