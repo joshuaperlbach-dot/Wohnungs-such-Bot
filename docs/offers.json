@@ -1,93 +1,5 @@
 {
  "offers": {
-  "ibw-23797": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00352-0103-0037",
-   "title": "2 Zimmerwohnung im Quergebäude ab sofort",
-   "address": "Pasteurstraße 32, 10407 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "img/e224b5442886/01.jpg",
-    "img/e224b5442886/02.jpg",
-    "img/e224b5442886/03.jpg",
-    "img/e224b5442886/04.jpg",
-    "img/e224b5442886/05.jpg",
-    "img/e224b5442886/06.jpg",
-    "img/e224b5442886/07.jpg",
-    "img/e224b5442886/08.jpg",
-    "img/e224b5442886/09.jpg"
-   ],
-   "photos_checked": 8,
-   "rooms": 2,
-   "price": 936.48,
-   "cold": 662.48,
-   "size": 56.39,
-   "floor": 4,
-   "levels": 5,
-   "year": 1905,
-   "stars": 3,
-   "why": "56.39 m², ~3.6 km zur Arbeit (Luftlinie), Kiez lebendig (208 Lokale/Läden), Park nah, Ringbahn mittel, Balkon/Terrasse, 4. Etage, Baujahr 1905",
-   "points": 66,
-   "parts": {
-    "Kosten": [
-     1.6,
-     20
-    ],
-    "Kiez": [
-     14.4,
-     16
-    ],
-    "Lage": [
-     7.3,
-     10
-    ],
-    "Ringbahn": [
-     3.0,
-     6
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     9.0,
-     9
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.1,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     6.0,
-     6
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-03T20:40:05Z",
-   "requested": "gesendet",
-   "requested_at": "2026-11-03T21:56:31Z",
-   "via": "mail",
-   "photo_tries": 12,
-   "reply": "absage",
-   "reply_at": "2026-11-05T20:20:37Z",
-   "photos_kept": true
-  },
   "ibw-23798": {
    "source": "ibw",
    "company": "gewobag",
@@ -7384,7 +7296,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T20:39:28Z",
+ "updated": "2026-12-03T20:41:29Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7449,7 +7361,7 @@
    "chars": 1913
   }
  ],
- "last_auto": "2026-12-03T20:39:28Z",
+ "last_auto": "2026-12-03T20:41:29Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
