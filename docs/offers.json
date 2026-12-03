@@ -7363,7 +7363,7 @@
    ]
   }
  },
- "updated": "2026-12-03T17:17:08Z",
+ "updated": "2026-12-03T17:19:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7428,7 +7428,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T17:17:08Z",
+ "last_auto": "2026-12-03T17:19:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -7614,94 +7614,6 @@
    "dream": 79,
    "why_not": [
     "1131 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-24896": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20872-42.html?t=ibw",
-   "title": "Tolle 3-Zimmer-Wohnung im gepflegten Altbau ohne WBS.\nvorzeitiger Mieterwechsel zum 01.01.2027 mögli",
-   "address": "Hendrichplatz 27, 10367 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1795713549-pkWdt3FvSc.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/9/1/csm_fbb85ce4cef016c65c894d00230a0d34_d0b313ed1b.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/b/d/csm_92b55320e2dea5f840c1feef3c5c0acc_ebca640939.webp"
-   ],
-   "rooms": 3,
-   "price": 857.75,
-   "cold": 647.75,
-   "size": 64.71,
-   "floor": 2,
-   "levels": 4,
-   "year": 1935,
-   "stars": 4,
-   "why": "64.71 m², ~3.5 km zur Arbeit (Luftlinie), Kiez wenig los (43 Lokale/Läden), Park nah, 0,9 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1935",
-   "points": 73,
-   "parts": {
-    "Kosten": [
-     11.1,
-     20
-    ],
-    "Kiez": [
-     7.6,
-     16
-    ],
-    "Lage": [
-     6.0,
-     8
-    ],
-    "Zentrum": [
-     8.0,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     8.5,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-26T17:19:09.000000Z",
-   "coord": [
-    52.52005012,
-    13.48410393
-   ],
-   "dream": 77,
-   "why_not": [
-    "3 Zimmer"
    ],
    "dream_checked": true
   },
