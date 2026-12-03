@@ -3534,7 +3534,7 @@
     "img/5ac70a64ef1d/04.webp",
     "img/5ac70a64ef1d/05.webp"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "img/5ac70a64ef1d/grundriss-01.webp"
    ],
@@ -3607,7 +3607,7 @@
    "requested_at": "2026-11-28T11:59:55Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-24954": {
    "source": "ibw",
@@ -3688,7 +3688,7 @@
     52.53825463,
     13.50420492
    ],
-   "photo_tries": 7
+   "photo_tries": 8
   },
   "ibw-24956": {
    "source": "ibw",
@@ -4141,7 +4141,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-30T12:22:27Z",
    "photos_kept": true,
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25018": {
    "source": "ibw",
@@ -4755,14 +4755,13 @@
    "address": "Strünckweg 1, 13627 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796129346-wqiHZvuetz.webp?q=80&w=900&fm=jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_76a80dd6-e2fc-47bb-80a2-66706d6a299b.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_96bca3fb-65bc-4037-acc9-c91731911b22.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_21649e9d-3236-41a9-98e1-3de6cd0b5af7.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_11546830-309a-4700-b144-258c80664ba8.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_9b331cd1-0ec5-43dc-92bd-8b768ce85eac.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-1102-0400/gewobag_730a3407-ecbd-493d-a9ef-ad96360f257c.gif"
    ],
@@ -4830,7 +4829,8 @@
    "coord": [
     52.53612656,
     13.29742417
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25073": {
    "source": "ibw",
@@ -4840,7 +4840,6 @@
    "address": "Leuningerpfad 4, 13627 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796129645-90EIOdTSsr.webp?q=80&w=900&fm=jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_import_2019-07-02_01_0100-01611-bild1-hausansicht.jpg.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_483512ba-812e-4cef-a7dc-a9fd722cb21b.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_9c1c580f-2543-471d-bc0a-336d1c37c008.jpg",
@@ -4915,7 +4914,7 @@
     13.30355733
    ],
    "photo_tries": 0,
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_be267947-c473-4dc0-b92e-95c63103b46c.gif"
    ]
@@ -7433,7 +7432,7 @@
    ]
   }
  },
- "updated": "2026-12-03T15:57:15Z",
+ "updated": "2026-12-03T15:59:27Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7498,7 +7497,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:57:15Z",
+ "last_auto": "2026-12-03T15:59:27Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
