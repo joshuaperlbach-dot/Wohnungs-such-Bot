@@ -6854,9 +6854,82 @@
     52.52341731,
     13.4478435
    ]
+  },
+  "ibw-25186": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F6360%2F00022",
+   "title": "Schnellerstr. 28 HH, 2.G RE",
+   "address": "Schnellerstraße 28HH, 12439 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796284386-6rq2twmcuL.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 3,
+   "price": 911.37,
+   "cold": 596.37,
+   "size": 75.49,
+   "floor": 2,
+   "levels": 4,
+   "year": 1913,
+   "stars": 3,
+   "why": "75.49 m², 2. Etage, Baujahr 1913",
+   "points": 58,
+   "parts": {
+    "Kosten": [
+     4.6,
+     20
+    ],
+    "Kiez": [
+     8.0,
+     16
+    ],
+    "Lage": [
+     4.0,
+     8
+    ],
+    "Zentrum": [
+     5.0,
+     10
+    ],
+    "ÖPNV": [
+     1.5,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-03T07:53:06Z",
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-03T07:53:38Z",
+ "updated": "2026-12-03T07:55:41Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6921,7 +6994,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T07:53:38Z",
+ "last_auto": "2026-12-03T07:55:41Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
