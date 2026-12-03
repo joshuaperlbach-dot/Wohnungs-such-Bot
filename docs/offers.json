@@ -5181,7 +5181,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-01T15:19:40Z",
    "photos_kept": true,
-   "photo_tries": 7
+   "photo_tries": 8
   },
   "ibw-25114": {
    "source": "ibw",
@@ -5262,7 +5262,7 @@
     52.57712116,
     13.51023936
    ],
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-25121": {
    "source": "ibw",
@@ -5628,7 +5628,7 @@
    "requested_at": "2026-12-02T16:34:12Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25136": {
    "source": "ibw",
@@ -5709,7 +5709,7 @@
     52.56888115,
     13.51570292
    ],
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25144": {
    "source": "ibw",
@@ -5892,7 +5892,6 @@
    "address": "Cunostraße 68, 14199 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796216644-jBGytR7BnZ.webp?q=80&w=900&fm=jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_7e7519c6-6bde-41e6-954e-fa7f81021885.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_6a894583-29d4-4ae5-81fd-c5c0b4045555.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_4a1fe344-cc83-4d7e-afc0-d3dd6786d4e3.jpg",
@@ -5907,7 +5906,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_3eec4c0e-e3fb-415f-b8a9-dc9f830e252d.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7100-degewo_3c991df1-cfc7-44ae-be01-18e3f684b4cb.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/e/csm_7100-degewo_8aea32b5-0e04-4e52-bb65-2f893b93e4a1_8f4992b5f9.jpg"
    ],
@@ -5975,7 +5974,8 @@
    "coord": [
     52.48409184,
     13.29600923
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25163": {
    "source": "ibw",
@@ -7431,7 +7431,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:15:01Z",
+ "updated": "2026-12-03T16:17:08Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7496,7 +7496,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:15:01Z",
+ "last_auto": "2026-12-03T16:17:08Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
