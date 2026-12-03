@@ -3619,7 +3619,7 @@
    "images": [
     "https://www.inberlinwohnen.de/img/images/apartments/1795857366-fL1xGVuSF3.webp?q=80&w=900&fm=jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/7/5/csm_adfef7ae577d277963c1ad2737263c59_55a1ffad50.webp"
    ],
@@ -3688,7 +3688,7 @@
     52.53825463,
     13.50420492
    ],
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-24956": {
    "source": "ibw",
@@ -4141,7 +4141,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-30T12:22:27Z",
    "photos_kept": true,
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-25018": {
    "source": "ibw",
@@ -5181,7 +5181,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-01T15:19:40Z",
    "photos_kept": true,
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-25114": {
    "source": "ibw",
@@ -5191,10 +5191,7 @@
    "address": "Schweriner Ring 20, 13059 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796146325-E51wlJEwKd.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/f/2/csm_99e003b1e87935f745d62f987426f331_4b20ce8e1e.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796146325-E51wlJEwKd.webp?q=80&w=900&fm=jpg"
    ],
    "photos_checked": 6,
    "plans": [
@@ -5264,7 +5261,8 @@
    "coord": [
     52.57712116,
     13.51023936
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-25121": {
    "source": "ibw",
@@ -5274,7 +5272,6 @@
    "address": "Landecker Straße 5A, 14199 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796201402-p3BpjtxjuO.webp?q=80&w=900&fm=jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_f46a5228-707c-4e94-924a-644680b63786.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_10b3a940-e84f-4d21-8a2c-c4dc47fe6155.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_94437ef8-fe05-4be1-ae5f-7c5ed5d3d31a.jpg",
@@ -5293,7 +5290,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_3a580056-a0f8-4b6d-a2b0-be3caf4d261a.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_44edf662-7439-4528-a6ee-b4f8670b7a21.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/9/6/csm_7082-degewo_6ea9c810-8136-4a1a-aa40-49a4be3f8d01_581b301a4f.jpg"
    ],
@@ -5361,7 +5358,8 @@
    "coord": [
     52.48394722,
     13.29564366
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25133": {
    "source": "ibw",
@@ -7434,7 +7432,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:01:33Z",
+ "updated": "2026-12-03T16:03:39Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7499,7 +7497,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:01:33Z",
+ "last_auto": "2026-12-03T16:03:39Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
