@@ -1926,7 +1926,7 @@
    "requested_at": "2026-11-17T22:49:18Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 8,
+   "photo_tries": 9,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00273-0103-0030/gewobag_bb974cc7-4913-46d2-95d2-81bf5ba36211.gif"
    ]
@@ -2289,7 +2289,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-26T10:26:49Z",
    "photos_kept": true,
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-24876": {
    "source": "ibw",
@@ -2827,7 +2827,7 @@
     52.56908958,
     13.5185009
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-24905": {
    "source": "ibw",
@@ -3014,7 +3014,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T09:17:26Z",
    "photos_kept": true,
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "https://www.wbm.de/wohnungen-berlin/angebote/details/?tx_openimmo_immobilie%5Baction%5D=show&tx_openimmo_immobilie%5Bcontroller%5D=Immobilie&tx_openimmo_immobilie%5Bimmobilie%5D=79125&cHash=f7ee2c0f923528286ae40f5664c1e1f6": {
    "source": "wbm",
@@ -3097,7 +3097,7 @@
     "img/d938debffb03/03.jpg",
     "img/d938debffb03/04.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "rooms": 1,
    "price": 599.0,
    "cold": 438.14,
@@ -3168,7 +3168,8 @@
    "via": "mail",
    "photos_kept": true,
    "reply": "absage",
-   "reply_at": "2026-11-30T09:03:08Z"
+   "reply_at": "2026-11-30T09:03:08Z",
+   "photo_tries": 0
   },
   "ibw-24912": {
    "source": "ibw",
@@ -7265,7 +7266,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T15:22:55Z",
+ "updated": "2026-12-03T15:25:20Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7330,7 +7331,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:22:55Z",
+ "last_auto": "2026-12-03T15:25:20Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
