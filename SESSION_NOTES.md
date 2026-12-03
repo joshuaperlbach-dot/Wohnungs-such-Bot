@@ -305,3 +305,5 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
 - 3.12.2026: Stadt und Land zeigt Fotos über /_next/image?url=<Cloudfront-Bild>: wird jetzt aufgelöst (real_image),
   Grundrisse am Dateinamen _GR01_. PHOTOS_VERSION 7 (alle Angebote einmal neu geprüft). Ausfüll-Skript 1.2:
   ng-select-Auswahllisten (Gewobag/Wohnungshelden): Anrede und "für sich selbst" werden angetippt.
+- 3.12.2026: Fotos ohne Lageplan/Stadtkarte/Werbetafel (Beschriftung alt=..., NOT_PHOTO), Vorschaubild von
+  inberlinwohnen nur noch, wenn die Gesellschaft weniger als 2 eigene Fotos hat (sonst doppelt). PHOTOS_VERSION 8.

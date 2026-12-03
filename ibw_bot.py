@@ -184,7 +184,8 @@ def app_offer(l, r):
     return {
         "source": "ibw", "company": l["company"], "url": l["url"], "title": l["title"],
         "address": f"{l['address']}, {l['plz']} Berlin", "bezirk": l["bezirk"],
-        "images": list(dict.fromkeys(([l["image"]] if l["image"] else []) + l.get("more_images", []))),
+        "images": list(dict.fromkeys(([l["image"]] if l["image"] and len(l.get("more_images") or []) < 2 else [])
+                                     + l.get("more_images", []))),
         # Gewobag stellt die Fotos manchmal erst etwas später online: dann später nachholen
         "photos_checked": PHOTOS_VERSION if l.get("more_images") else None,
         "plans": l.get("plans") or None,
@@ -233,7 +234,7 @@ MAX_IMAGES = 20
 PHOTO_TRIES = 10  # so oft (einmal pro Lauf) nach Fotos sehen, bevor wir aufgeben
 # Seiten, deren Wohnungsfotos immer im Ordner mit der Objektnummer liegen: sonst keine Fotos
 OWN_FOLDER_ONLY = ("gewobag.de",)
-PHOTOS_VERSION = 7  # erhöhen, wenn sich das Foto-Sammeln ändert: dann werden alle Angebote neu geprüft
+PHOTOS_VERSION = 8  # erhöhen, wenn sich das Foto-Sammeln ändert: dann werden alle Angebote neu geprüft
 
 
 PLAN_HINT = re.compile(r"grundriss|floor.?plan", re.I)
@@ -252,6 +253,10 @@ def real_image(url):
 
 # Stadt und Land kennzeichnet Grundrisse im Dateinamen: ..._GR01_...
 PLAN_NAME = re.compile(r"_GR\d{2}[_.]", re.I)
+
+
+NOT_PHOTO = re.compile(r"lageplan|stadtkarte|stadtplan|\bkarte\b|umgebungskarte|kontakt|anfrage|interesse|"
+                       r"hinweis|logo|werbung|banner|grundriss", re.I)
 
 
 def floor_plans(html, base):
@@ -301,12 +306,22 @@ def page_images(html, base):
             found.append(srcset.split(",")[-1].strip().split(" ")[0])
         found += [tag.get(a) for a in ("data-src", "data-lazy-src", "src") if tag.get(a)]
     found += [a["href"] for a in soup.find_all("a", href=True)]
+    # Bilder, die laut Beschriftung keine Fotos der Wohnung sind (Gewobag: alt="Lageplan", "Stadtkarte" ...):
+    # auch die Links auf dieselbe Datei auslassen
+    bad = set()
+    for tag in soup.find_all("img"):
+        if NOT_PHOTO.search(f"{tag.get('alt', '')} {tag.get('title', '')}"):
+            for a in ("data-src", "data-lazy-src", "src"):
+                if tag.get(a):
+                    bad.add(photo_key(offers.full_size(real_image(urljoin(base, tag[a].strip())))))
     out, keys = [], {}
     for u in found:
         u = offers.full_size(real_image(urljoin(base, u.strip())))
         if not (u.startswith("https://") and IMG_FILE.search(u) and not IMG_SKIP.search(u)):
             continue
         key = photo_key(u)
+        if key in bad:
+            continue
         if key not in keys:
             keys[key] = len(out)
             out.append(u)
@@ -344,7 +359,7 @@ def add_missing_photos(store, limit=5):
         # 20.11.2026 hat genau das die Kopien von 23 Wohnungen gekostet.
         if not (o.get("photos_kept") or any(offers.is_local(u) for u in o.get("images") or [])):
             # Bild von inberlinwohnen behalten, Fotos der Gesellschaft neu (frühere Versuche hatten Ausschuss)
-            first = [u for u in (o.get("images") or [])[:1] if "inberlinwohnen.de" in u]
+            first = [u for u in (o.get("images") or [])[:1] if "inberlinwohnen.de" in u and len(more) < 2]
             o["images"] = list(dict.fromkeys(first + more))
         if plans and not any(offers.is_local(u) for u in o.get("plans") or []):
             o["plans"] = plans
