@@ -6064,7 +6064,7 @@
    "requested_at": "2026-12-02T16:23:16Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-25170": {
    "source": "ibw",
@@ -6515,7 +6515,6 @@
    "address": "Kilianistraße 23, 12459 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796231106-N14LjdtOim.webp?q=80&w=900&fm=jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_a6e8de9b-7e2b-4f8b-893a-e08fce769c37.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_491e0c79-bd8c-4630-ac9d-7487b685f2ca.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/7/4/csm_7132-degewo_c52f10bf-d2a1-48d3-a26e-4f16f32ffd13_42a14dba53.webp",
@@ -6529,7 +6528,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_d8ea2309-ad17-4318-ad49-75661fab10af.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_98c68493-e4ed-486e-8ae6-ed5dc25ccbdf.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/4/csm_7132-degewo_9cef0d64-72a6-45ca-b6dd-bef394a86466_a1f66d1cbb.jpg"
    ],
@@ -6597,7 +6596,8 @@
    "coord": [
     52.46313715,
     13.51870539
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25184": {
    "source": "ibw",
@@ -6607,7 +6607,6 @@
    "address": "Pintschstraße 14, 10249 Berlin",
    "bezirk": "Friedrichshain-Kreuzberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796283904-SfQgSVAN95.webp?q=80&w=900&fm=jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_f91a2190-e724-42ae-bf1c-4d2d613df61a.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_b080b7f5-945b-432f-9785-114d92a26993.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_5e8e8642-5d67-4604-a0d3-65ec76ac82c2.jpg",
@@ -6618,10 +6617,9 @@
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_1a34d0f5-53cd-469d-8208-1ebcb79a7283.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_c2f811a9-2f0f-4f79-920e-dec89db6c521.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_9d3fe064-6059-4595-b16d-b80ca6a14973.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_11599c50-072a-4343-b57e-df7eb567b55e.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_c4801e6d-a238-492c-9527-406abca96442.jpg"
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_11599c50-072a-4343-b57e-df7eb567b55e.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "rooms": 2,
    "price": 901.94,
    "cold": 768.94,
@@ -6686,7 +6684,8 @@
    "coord": [
     52.52341731,
     13.4478435
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25186": {
    "source": "ibw",
@@ -6696,7 +6695,8 @@
    "address": "Schnellerstraße 28HH, 12439 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796284386-6rq2twmcuL.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796284386-6rq2twmcuL.webp?q=80&w=900&fm=jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_AA01_1001_6360.jpg.jpg"
    ],
    "rooms": 3,
    "price": 911.37,
@@ -6759,8 +6759,11 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 10,
-   "photos_checked": 6
+   "photo_tries": 0,
+   "photos_checked": 8,
+   "plans": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_GE_002_MO_00022_GR01_1001_6360_00022.jpg.jpg"
+   ]
   },
   "ibw-25187": {
    "source": "ibw",
@@ -6770,7 +6773,9 @@
    "address": "Eichbuschallee 66, 12437 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796284504-T7cMwws7XV.webp?q=80&w=900&fm=jpg"
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_AA03_1001_6136.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_AA01_1001_6136.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_AA02_1001_6136.jpg.jpg"
    ],
    "rooms": 2,
    "price": 402.44,
@@ -6837,8 +6842,11 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 10,
-   "photos_checked": 6
+   "photo_tries": 0,
+   "photos_checked": 8,
+   "plans": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_GE_008_MO_00089_GR01_1001_6136_00089.jpg.jpg"
+   ]
   },
   "ibw-25192": {
    "source": "ibw",
@@ -7430,7 +7438,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:27:25Z",
+ "updated": "2026-12-03T16:29:30Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7495,7 +7503,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:27:25Z",
+ "last_auto": "2026-12-03T16:29:30Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
