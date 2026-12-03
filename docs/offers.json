@@ -5193,7 +5193,7 @@
    "images": [
     "https://www.inberlinwohnen.de/img/images/apartments/1796146325-E51wlJEwKd.webp?q=80&w=900&fm=jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/f/0/csm_6de0132f04c376701172a8eec888f662_6e4a718b34.webp"
    ],
@@ -5262,7 +5262,7 @@
     52.57712116,
     13.51023936
    ],
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25121": {
    "source": "ibw",
@@ -5628,7 +5628,7 @@
    "requested_at": "2026-12-02T16:34:12Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 7
+   "photo_tries": 8
   },
   "ibw-25136": {
    "source": "ibw",
@@ -5709,7 +5709,7 @@
     52.56888115,
     13.51570292
    ],
-   "photo_tries": 7
+   "photo_tries": 8
   },
   "ibw-25144": {
    "source": "ibw",
@@ -6064,7 +6064,7 @@
    "requested_at": "2026-12-02T16:23:16Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25170": {
    "source": "ibw",
@@ -6074,7 +6074,6 @@
    "address": "Scharnweberstraße 14, 12459 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796226064-7IZ1i6VbIW.webp?q=80&w=900&fm=jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_786a771f-8114-4838-a098-25180e2c66fe.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_7cd95b56-7eae-44ca-b046-4460d3acada2.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_4accf66e-0d4a-43b4-b88f-2751ce751962.jpg",
@@ -6084,7 +6083,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_e8f33050-366e-429f-bc38-f8625d581b47.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7110-degewo_fc3a2b10-2a0e-464b-87df-1cdda731eb51.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/2/csm_7110-degewo_e2e6a8bf-65b8-4639-87bc-83768d38eaad_e25c185e1d.jpg"
    ],
@@ -6152,7 +6151,8 @@
    "coord": [
     52.45834629,
     13.53688609
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25171": {
    "source": "ibw",
@@ -7432,7 +7432,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:21:09Z",
+ "updated": "2026-12-03T16:23:15Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7497,7 +7497,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:21:09Z",
+ "last_auto": "2026-12-03T16:23:15Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
