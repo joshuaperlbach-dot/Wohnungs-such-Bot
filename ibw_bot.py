@@ -15,7 +15,7 @@ import sys
 import time
 from datetime import datetime
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import parse_qs, urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -233,12 +233,25 @@ MAX_IMAGES = 20
 PHOTO_TRIES = 10  # so oft (einmal pro Lauf) nach Fotos sehen, bevor wir aufgeben
 # Seiten, deren Wohnungsfotos immer im Ordner mit der Objektnummer liegen: sonst keine Fotos
 OWN_FOLDER_ONLY = ("gewobag.de",)
-PHOTOS_VERSION = 6  # erhöhen, wenn sich das Foto-Sammeln ändert: dann werden alle Angebote neu geprüft
+PHOTOS_VERSION = 7  # erhöhen, wenn sich das Foto-Sammeln ändert: dann werden alle Angebote neu geprüft
 
 
 PLAN_HINT = re.compile(r"grundriss|floor.?plan", re.I)
 PLAN_BOX = re.compile(r"grundriss|floor.?plan|openimmo-detail__layout|rental-plan", re.I)
 PLAN_FILE = re.compile(r"\.(jpe?g|webp|png|gif)(\?|$)", re.I)
+
+
+def real_image(url):
+    """Bild-Weiterleitung auflösen: Stadt und Land (Next.js) zeigt Fotos als /_next/image?url=<echtes Bild>&w=750."""
+    if "/_next/image" in url:
+        inner = parse_qs(urlsplit(url).query).get("url")
+        if inner and inner[0].startswith("https://"):
+            return inner[0]
+    return url
+
+
+# Stadt und Land kennzeichnet Grundrisse im Dateinamen: ..._GR01_...
+PLAN_NAME = re.compile(r"_GR\d{2}[_.]", re.I)
 
 
 def floor_plans(html, base):
@@ -248,7 +261,7 @@ def floor_plans(html, base):
     out, keys = [], set()
 
     def add(u):
-        u = urljoin(base, (u or "").strip())
+        u = real_image(urljoin(base, (u or "").strip()))
         if u.startswith("https://") and PLAN_FILE.search(u) and not re.search(r"logo|icon|favicon|sprite", u, re.I):
             k = photo_key(u)
             if k not in keys:
@@ -267,6 +280,10 @@ def floor_plans(html, base):
                     srcset.split(",")[-1].strip().split(" ")[0] if srcset else
                     img.get("data-src") or img.get("src"))
             add(best)
+        else:
+            src = real_image(urljoin(base, img.get("src") or ""))
+            if PLAN_NAME.search(src):
+                add(src)
     return out[:4]
 
 
@@ -286,7 +303,7 @@ def page_images(html, base):
     found += [a["href"] for a in soup.find_all("a", href=True)]
     out, keys = [], {}
     for u in found:
-        u = offers.full_size(urljoin(base, u.strip()))
+        u = offers.full_size(real_image(urljoin(base, u.strip())))
         if not (u.startswith("https://") and IMG_FILE.search(u) and not IMG_SKIP.search(u)):
             continue
         key = photo_key(u)
