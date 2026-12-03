@@ -5991,7 +5991,7 @@
     "img/dc101bdfaf38/04.webp",
     "img/dc101bdfaf38/05.webp"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "img/dc101bdfaf38/grundriss-01.webp"
    ],
@@ -6064,7 +6064,7 @@
    "requested_at": "2026-12-02T16:23:16Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25170": {
    "source": "ibw",
@@ -6927,7 +6927,7 @@
     52.4954608,
     13.50453899
    ],
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-25194": {
    "source": "ibw",
@@ -7363,7 +7363,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:35:47Z",
+ "updated": "2026-12-03T16:37:51Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7428,7 +7428,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:35:47Z",
+ "last_auto": "2026-12-03T16:37:51Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
