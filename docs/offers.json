@@ -6858,7 +6858,7 @@
    "images": [
     "https://www.inberlinwohnen.de/img/images/apartments/1796288587-1COumvFzq3.webp?q=80&w=900&fm=jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/b/d/csm_368f168ec5c648c65bd4d5ef7ad7ce7f_ffc189e816.webp"
    ],
@@ -6927,7 +6927,7 @@
     52.4954608,
     13.50453899
    ],
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25194": {
    "source": "ibw",
@@ -7363,7 +7363,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:48:07Z",
+ "updated": "2026-12-03T16:49:59Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7428,7 +7428,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:48:07Z",
+ "last_auto": "2026-12-03T16:49:59Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
