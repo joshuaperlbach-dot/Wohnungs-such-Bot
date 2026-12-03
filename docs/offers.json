@@ -3250,7 +3250,7 @@
     52.572141,
     13.50090508
    ],
-   "photo_tries": 8
+   "photo_tries": 9
   },
   "ibw-24927": {
    "source": "ibw",
@@ -3429,7 +3429,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T13:57:55Z",
    "photos_kept": true,
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-24940": {
    "source": "ibw",
@@ -3607,7 +3607,7 @@
    "requested_at": "2026-11-28T11:59:55Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-24954": {
    "source": "ibw",
@@ -3617,12 +3617,7 @@
    "address": "Plauener Straße 28, 13055 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1795857366-fL1xGVuSF3.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/b/d/csm_fd716e5d62b3c36c42beb537105a3c76_ad553983de.webp",
-    "https://www.howoge.de/fileadmin/_processed_/a/6/csm_17c720229f07d9bb4639d29bb5457687_86bb5aa291.webp",
-    "https://www.howoge.de/fileadmin/_processed_/a/7/csm_622004a42398ad4286d1debb51f9af66_93f01d8799.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+    "https://www.inberlinwohnen.de/img/images/apartments/1795857366-fL1xGVuSF3.webp?q=80&w=900&fm=jpg"
    ],
    "photos_checked": 6,
    "plans": [
@@ -3692,7 +3687,8 @@
    "coord": [
     52.53825463,
     13.50420492
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-24956": {
    "source": "ibw",
@@ -3715,7 +3711,7 @@
     "img/374913646c88/11.webp",
     "img/374913646c88/12.webp"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "img/374913646c88/grundriss-01.webp"
    ],
@@ -3787,7 +3783,8 @@
    "requested": "gesendet",
    "requested_at": "2026-11-30T17:26:39Z",
    "via": "mail",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 0
   },
   "ibw-24961": {
    "source": "ibw",
@@ -7264,7 +7261,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T15:42:01Z",
+ "updated": "2026-12-03T15:44:08Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7329,7 +7326,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:42:01Z",
+ "last_auto": "2026-12-03T15:44:08Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
