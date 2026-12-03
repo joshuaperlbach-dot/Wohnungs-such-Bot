@@ -18,7 +18,7 @@
     "img/e224b5442886/08.jpg",
     "img/e224b5442886/09.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 7,
    "rooms": 2,
    "price": 936.48,
    "cold": 662.48,
@@ -83,7 +83,7 @@
    "requested": "gesendet",
    "requested_at": "2026-11-03T21:56:31Z",
    "via": "mail",
-   "photo_tries": 10,
+   "photo_tries": 11,
    "reply": "absage",
    "reply_at": "2026-11-05T20:20:37Z",
    "photos_kept": true
@@ -104,7 +104,7 @@
     "img/8c714b64817d/06.jpg",
     "img/8c714b64817d/07.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 7,
    "rooms": 1,
    "price": 767.57,
    "cold": 551.57,
@@ -169,7 +169,7 @@
    "requested": "gesendet",
    "requested_at": "2026-11-03T21:56:31Z",
    "via": "mail",
-   "photo_tries": 10,
+   "photo_tries": 11,
    "reply": "absage",
    "reply_at": "2026-11-08T20:56:25Z",
    "photos_kept": true
@@ -193,7 +193,7 @@
     "img/44b49e47b445/09.jpg",
     "img/44b49e47b445/10.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 7,
    "rooms": 2,
    "price": 686.3,
    "cold": 465.65,
@@ -258,7 +258,7 @@
    "requested": "gesendet",
    "requested_at": "2026-11-04T11:41:23Z",
    "via": "mail",
-   "photo_tries": 10,
+   "photo_tries": 11,
    "reply": "absage",
    "reply_at": "2026-11-08T21:42:31Z",
    "photos_kept": true
@@ -287,7 +287,7 @@
     "img/e2e760314915/14.jpg",
     "img/e2e760314915/15.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 7,
    "rooms": 1,
    "price": 734.08,
    "cold": 585.49,
@@ -380,7 +380,7 @@
     "img/17cc76767ccd/10.jpg",
     "img/17cc76767ccd/11.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 7,
    "rooms": 2,
    "price": 574.68,
    "cold": 412.68,
@@ -445,7 +445,7 @@
    "requested": "gesendet",
    "requested_at": "2026-11-04T17:40:36Z",
    "via": "mail",
-   "photo_tries": 10,
+   "photo_tries": 11,
    "reply": "absage",
    "reply_at": "2026-11-10T16:50:41Z",
    "photos_kept": true
@@ -7265,7 +7265,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T14:49:51Z",
+ "updated": "2026-12-03T14:52:06Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7330,7 +7330,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T14:49:51Z",
+ "last_auto": "2026-12-03T14:52:06Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
