@@ -6765,9 +6765,98 @@
     52.46313715,
     13.51870539
    ]
+  },
+  "ibw-25184": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02566-0101-0005",
+   "title": "Unrenovierte Wohnung mit kleinem Balkon in einem Friedrichshainer Altbau neu zu vermieten",
+   "address": "Pintschstraße 14, 10249 Berlin",
+   "bezirk": "Friedrichshain-Kreuzberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796283904-SfQgSVAN95.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_f91a2190-e724-42ae-bf1c-4d2d613df61a.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_b080b7f5-945b-432f-9785-114d92a26993.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_5e8e8642-5d67-4604-a0d3-65ec76ac82c2.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_b06a9582-7aa4-4f4d-8d3e-997d8825dae1.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_62294e75-5737-4f3f-852a-86f82ddffaa3.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_eace81fa-0c3e-4bcb-9ca8-bf01ff792e05.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_37b1a697-e7b1-415c-9187-f96ddd83ee46.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_1a34d0f5-53cd-469d-8208-1ebcb79a7283.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_c2f811a9-2f0f-4f79-920e-dec89db6c521.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_9d3fe064-6059-4595-b16d-b80ca6a14973.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_11599c50-072a-4343-b57e-df7eb567b55e.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_c4801e6d-a238-492c-9527-406abca96442.jpg"
+   ],
+   "photos_checked": 6,
+   "rooms": 2,
+   "price": 901.94,
+   "cold": 768.94,
+   "size": 68.0,
+   "floor": 2,
+   "levels": 6,
+   "year": 1899,
+   "stars": 4,
+   "why": "68 m², zur Arbeit (Luftlinie) Kreuzberg ~3.0 km, Hohenschönhausen ~4.6 km, Kiez mittel (124 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1899",
+   "points": 77,
+   "parts": {
+    "Kosten": [
+     5.8,
+     20
+    ],
+    "Kiez": [
+     12.2,
+     16
+    ],
+    "Lage": [
+     6.0,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     2.0,
+     3
+    ],
+    "Bezirk": [
+     2.1,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     9.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-03T07:45:04Z",
+   "coord": [
+    52.52341731,
+    13.4478435
+   ]
   }
  },
- "updated": "2026-12-03T07:45:25Z",
+ "updated": "2026-12-03T07:47:33Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6832,7 +6921,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T07:45:25Z",
+ "last_auto": "2026-12-03T07:47:33Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
