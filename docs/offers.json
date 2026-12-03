@@ -7104,7 +7104,10 @@
    "address": "Hans-Otto-Straße 34, 10407 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796291945-pnUnXPbPEQ.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796291945-pnUnXPbPEQ.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0404-0016/gewobag_27dc29fa-2859-4b13-9d18-87044fdf0dcb.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0404-0016/gewobag_78198616-c1db-4526-a7a4-9206ebf6dfcf.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0404-0016/gewobag_d63a47b7-939a-494a-847a-9e37b9fa6e67.jpg"
    ],
    "rooms": 2,
    "price": 653.68,
@@ -7171,10 +7174,14 @@
     52.53220139,
     13.43761874
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 6,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0404-0016/gewobag_28c5dc37-5d8f-453c-826c-443a129796ae.gif"
+   ]
   }
  },
- "updated": "2026-12-03T10:01:42Z",
+ "updated": "2026-12-03T10:03:50Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7239,7 +7246,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T10:01:42Z",
+ "last_auto": "2026-12-03T10:03:50Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
