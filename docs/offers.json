@@ -5555,7 +5555,7 @@
     "img/7d1fbc173569/03.webp",
     "img/7d1fbc173569/04.webp"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "img/7d1fbc173569/grundriss-01.webp"
    ],
@@ -5628,7 +5628,7 @@
    "requested_at": "2026-12-02T16:34:12Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25136": {
    "source": "ibw",
@@ -5640,7 +5640,7 @@
    "images": [
     "https://www.inberlinwohnen.de/img/images/apartments/1796207345-PTrgAm1nZs.webp?q=80&w=900&fm=jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/e/2/csm_196979cb46863e125372df956a645927_fb0deaa1d9.webp"
    ],
@@ -5709,7 +5709,7 @@
     52.56888115,
     13.51570292
    ],
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25144": {
    "source": "ibw",
@@ -6064,7 +6064,7 @@
    "requested_at": "2026-12-02T16:23:16Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25170": {
    "source": "ibw",
@@ -6335,7 +6335,6 @@
    "address": "Firlstraße 7B, 12459 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796230323-MPFk1PQG6I.webp?q=80&w=900&fm=jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_8b65d371-e3c6-4bc1-9a2e-3506c3f28b30.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_b64219a5-f1e1-4955-b45c-15636c91ad95.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_bc6d6db2-95a0-4175-881a-9bdf8d5b6c1b.jpg",
@@ -6412,7 +6411,7 @@
     13.52538536
    ],
    "photo_tries": 0,
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/7/csm_7130-degewo_63469448-5c42-49d5-a88b-ad8fd3a28409_d8714a4ba5.jpg"
    ]
@@ -6425,7 +6424,6 @@
    "address": "Goethestraße 6, 12459 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796230866-esXFfrPRi1.webp?q=80&w=900&fm=jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_15853238-e60b-4400-9a57-43c98d1d7d49.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_b362613e-ac03-4837-8f2c-a0b10623462e.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_70e2af70-2081-4086-aef1-187a1475f9d2.jpg",
@@ -6438,7 +6436,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_860afe90-b0e2-4bb7-b0d3-70254069c7e4.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_19b19082-0030-4089-b88d-bee9320e334b.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/d/2/csm_7131-degewo_cfc44dd3-7855-48a0-9b15-1d2276ad233c_c6aeda4140.jpg"
    ],
@@ -6506,7 +6504,8 @@
    "coord": [
     52.46408494,
     13.51455055
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25178": {
    "source": "ibw",
@@ -7431,7 +7430,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:25:24Z",
+ "updated": "2026-12-03T16:27:25Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7496,7 +7495,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:25:24Z",
+ "last_auto": "2026-12-03T16:27:25Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
