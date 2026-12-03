@@ -2289,7 +2289,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-26T10:26:49Z",
    "photos_kept": true,
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-24876": {
    "source": "ibw",
@@ -2827,7 +2827,7 @@
     52.56908958,
     13.5185009
    ],
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-24905": {
    "source": "ibw",
@@ -3014,7 +3014,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T09:17:26Z",
    "photos_kept": true,
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "https://www.wbm.de/wohnungen-berlin/angebote/details/?tx_openimmo_immobilie%5Baction%5D=show&tx_openimmo_immobilie%5Bcontroller%5D=Immobilie&tx_openimmo_immobilie%5Bimmobilie%5D=79125&cHash=f7ee2c0f923528286ae40f5664c1e1f6": {
    "source": "wbm",
@@ -3250,7 +3250,7 @@
     52.572141,
     13.50090508
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-24927": {
    "source": "ibw",
@@ -3260,10 +3260,8 @@
    "address": "Landsberger Allee 341, 13055 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1795779727-zuYyH7Rc25.webp?q=80&w=900&fm=jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32595-0102-0157/gewobag_9a2693ba-2fe5-46f3-9b6e-494de0479248.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32595-0102-0157/gewobag_e9292982-c19d-4d54-a810-d6143404c861.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32595-0102-0157/gewobag_0524cc31-b404-4658-8654-048d3073fd9a.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32595-0102-0157/gewobag_399022c8-db10-4772-a08b-719613df181c.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32595-0102-0157/gewobag_2b04e226-e340-49f2-b57e-951f8223b48a.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32595-0102-0157/gewobag_ae7f7bbd-7700-4387-92e9-9ef5d685e4c7.jpg",
@@ -3338,7 +3336,7 @@
     13.51188242
    ],
    "photo_tries": 0,
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32595-0102-0157/gewobag_cd06ab1b-8ee2-42e3-b926-a938ff1f002d.gif"
    ]
@@ -7263,7 +7261,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T15:27:27Z",
+ "updated": "2026-12-03T15:29:41Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7328,7 +7326,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:27:27Z",
+ "last_auto": "2026-12-03T15:29:41Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
