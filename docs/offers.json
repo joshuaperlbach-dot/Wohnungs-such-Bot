@@ -1856,7 +1856,7 @@
     "img/1a63a7c3439b/04.jpg",
     "img/1a63a7c3439b/05.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "rooms": 1,
    "price": 688.66,
    "cold": 443.66,
@@ -1926,7 +1926,7 @@
    "requested_at": "2026-11-17T22:49:18Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 9,
+   "photo_tries": 10,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00273-0103-0030/gewobag_bb974cc7-4913-46d2-95d2-81bf5ba36211.gif"
    ]
@@ -2289,7 +2289,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-26T10:26:49Z",
    "photos_kept": true,
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-24876": {
    "source": "ibw",
@@ -2827,7 +2827,7 @@
     52.56908958,
     13.5185009
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-24905": {
    "source": "ibw",
@@ -3014,7 +3014,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T09:17:26Z",
    "photos_kept": true,
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "https://www.wbm.de/wohnungen-berlin/angebote/details/?tx_openimmo_immobilie%5Baction%5D=show&tx_openimmo_immobilie%5Bcontroller%5D=Immobilie&tx_openimmo_immobilie%5Bimmobilie%5D=79125&cHash=f7ee2c0f923528286ae40f5664c1e1f6": {
    "source": "wbm",
@@ -3179,11 +3179,7 @@
    "address": "Ribnitzer Straße 4, 13051 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1795776370-GwD9bRe9Zt.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/f/e/csm_2348b27a7c2fb7e7a48130f8ec3acf70_cdc7706359.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/b/7/csm_d60e92a7e203847ddbbaf94e4a9b853d_a447159370.webp"
+    "https://www.inberlinwohnen.de/img/images/apartments/1795776370-GwD9bRe9Zt.webp?q=80&w=900&fm=jpg"
    ],
    "photos_checked": 6,
    "plans": [
@@ -3253,7 +3249,8 @@
    "coord": [
     52.572141,
     13.50090508
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-24927": {
    "source": "ibw",
@@ -7266,7 +7263,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T15:25:20Z",
+ "updated": "2026-12-03T15:27:27Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7331,7 +7328,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:25:20Z",
+ "last_auto": "2026-12-03T15:27:27Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
