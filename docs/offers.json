@@ -3607,7 +3607,7 @@
    "requested_at": "2026-11-28T11:59:55Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-24954": {
    "source": "ibw",
@@ -3688,7 +3688,7 @@
     52.53825463,
     13.50420492
    ],
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-24956": {
    "source": "ibw",
@@ -4141,7 +4141,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-30T12:22:27Z",
    "photos_kept": true,
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-25018": {
    "source": "ibw",
@@ -4240,18 +4240,17 @@
    "address": "Färberstraße 12, 12555 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796042408-VMBWnJazuf.webp?q=80&w=900&fm=jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6831-degewo_64495752-c6c9-49ce-adc5-f12deb572593.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6831-degewo_94d3abd8-c223-458b-9a57-1ba2564d9124.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6831-degewo_e20d740d-504e-4376-aaab-8f76dd402292.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6831-degewo_22d43f81-b04a-43e4-8715-9e2d7ac93feb.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6831-degewo_86c3f4d7-50b4-48f5-a39b-33cd7e3ee67f.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6831-degewo_379929b0-339e-4d58-a677-9a2a3ef7e739.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6831-degewo_376071d6-6eb3-40c5-878d-71986bc35e91.jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_ac09c169-0248-408b-abcb-bd5ccf429c00.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_94d3abd8-c223-458b-9a57-1ba2564d9124.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_e20d740d-504e-4376-aaab-8f76dd402292.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_22d43f81-b04a-43e4-8715-9e2d7ac93feb.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_86c3f4d7-50b4-48f5-a39b-33cd7e3ee67f.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_379929b0-339e-4d58-a677-9a2a3ef7e739.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_376071d6-6eb3-40c5-878d-71986bc35e91.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/c/csm_6831-degewo_77494e98-d899-4ef5-95e1-77d486222df2_9a00c7be4c.jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/0/csm_6974-degewo_cf12d918-03ed-4c86-97f1-e4189be89fa6_acf8d2a34a.jpg"
    ],
    "rooms": 3,
    "price": 729.18,
@@ -4317,7 +4316,8 @@
    "coord": [
     52.44643887,
     13.56605387
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25031": {
    "source": "ibw",
@@ -4327,7 +4327,6 @@
    "address": "Kirchnerpfad 7, 13627 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796049188-lwUnmkJ7Ji.webp?q=80&w=900&fm=jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_8776958b-951a-46fa-98ac-ca468cec5f11.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_827e18e3-9661-4b34-9bd6-1a22e6c470ad.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_4783859c-dd92-4bc0-bf61-5e5edcc06fe6.jpg",
@@ -4402,9 +4401,9 @@
     13.29849085
    ],
    "photo_tries": 0,
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_8a096f7b-bba2-48d6-aa87-2c92ac4b79ba.gif"
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/gewobag_8bf3a81d-70b0-4803-9dae-90ab5a431795.gif"
    ]
   },
   "ibw-25033": {
@@ -7343,9 +7342,94 @@
     52.49945652,
     13.40936603
    ]
+  },
+  "ibw-25234": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02204-0104-0096",
+   "title": "2-Zimmer mit Balkon",
+   "address": "Gitschiner Straße 67, 10969 Berlin",
+   "bezirk": "Friedrichshain-Kreuzberg",
+   "images": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_import_2019-07-02_01_0100-02204-bild1-hausansicht.jpg.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_6941781c-daee-4dcd-9447-3fc66c53de26.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_f6981aaa-2097-4790-b71b-40dbd708a86e.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_992d719f-6b8e-438a-874d-9b5fa6594e79.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_2bf0c9e0-d994-4033-902e-61dd62aa0e88.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_e508b7bd-25b5-4260-950a-14e0cc240745.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_9da70f06-b868-4633-9611-c9bccbcdc0dd.gif"
+   ],
+   "rooms": 2,
+   "price": 719.6,
+   "cold": 346.6,
+   "size": 57.81,
+   "floor": 1,
+   "levels": 11,
+   "year": 1975,
+   "stars": 4,
+   "why": "57.81 m², zur Arbeit (Luftlinie) Kreuzberg ~0.8 km, Hohenschönhausen ~8.4 km, Kiez mittel (61 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 1. Etage, Baujahr 1975, Hochhaus (11 Etagen)",
+   "points": 75,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     9.1,
+     16
+    ],
+    "Lage": [
+     5.3,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     2.1,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     6.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-03T15:51:06Z",
+   "coord": [
+    52.49922014,
+    13.40862096
+   ]
   }
  },
- "updated": "2026-12-03T15:50:48Z",
+ "updated": "2026-12-03T15:53:03Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7410,7 +7494,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:50:48Z",
+ "last_auto": "2026-12-03T15:53:03Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
