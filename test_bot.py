@@ -708,7 +708,8 @@ def test_add_missing_photos():
         assert get.call_count == 5  # höchstens 5 pro Lauf, verschwundene nicht
         ibw_bot.add_missing_photos(store)
         assert get.call_count == 6  # der Rest beim nächsten Lauf, jedes nur einmal
-    assert store["offers"]["ibw-1"]["images"] == [first, "https://example.org/m/1.jpg", "https://example.org/m/2.jpg"]
+    # zwei eigene Fotos: das Vorschaubild von inberlinwohnen wäre doppelt und fällt weg
+    assert store["offers"]["ibw-1"]["images"] == ["https://example.org/m/1.jpg", "https://example.org/m/2.jpg"]
     assert store["offers"]["ibw-0"]["images"] == [first, "https://x/alt-teaser.jpg"]  # verschwunden: unverändert
     # Fehlerseite (Angebot weg): keine Fotos von dort
     with mock.patch("wbm_bot.HTTP.get", return_value=mock.Mock(text=page, status_code=404)):
@@ -1451,6 +1452,16 @@ def test_stadtundland_photos_behind_next_image():
     assert plans == [plan], plans
     keys = {ibw_bot.photo_key(u) for u in plans}
     assert [u for u in ibw_bot.page_images(html, base) if ibw_bot.photo_key(u) not in keys] == [cdn]
+
+
+def test_gewobag_skips_map_and_ads():
+    import ibw_bot
+    base = "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01609-0701-0241"
+    f = "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01609-0701-0241/"
+    html = (f'<a href="{f}a.jpg"><img src="{f}a.jpg" alt="Zimmer"></a>'
+            f'<a href="{f}karte.jpg"><img src="{f}karte.jpg" alt="Lageplan"></a>'
+            f'<img src="{f}kontakt.jpg" alt="Haben Sie Interesse? Anfrage senden">')
+    assert ibw_bot.page_images(html, base) == [f + "a.jpg"]
 
 
 def test_dream_tab():
