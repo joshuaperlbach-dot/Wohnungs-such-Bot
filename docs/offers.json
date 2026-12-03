@@ -7361,9 +7361,98 @@
     52.49922014,
     13.40862096
    ]
+  },
+  "ibw-25239": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14597-30.html?t=ibw",
+   "title": "Nähe Bahnhof Lichtenberg",
+   "address": "Rosenfelder Straße 13, 10317 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/0f23fd421dc0/01.jpg",
+    "img/0f23fd421dc0/02.webp",
+    "img/0f23fd421dc0/03.webp",
+    "img/0f23fd421dc0/04.webp",
+    "img/0f23fd421dc0/05.webp",
+    "img/0f23fd421dc0/06.webp"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "img/0f23fd421dc0/grundriss-01.webp"
+   ],
+   "rooms": 1,
+   "price": 701.83,
+   "cold": 586.61,
+   "size": 37.24,
+   "floor": 3,
+   "levels": 4,
+   "year": 1908,
+   "stars": 3,
+   "why": "37.24 m², zur Arbeit (Luftlinie) Kreuzberg ~5.9 km, Hohenschönhausen ~4.6 km, Kiez mittel (128 Lokale/Läden), 1,9 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 3. Etage, Baujahr 1908",
+   "points": 68,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     10.7,
+     16
+    ],
+    "Lage": [
+     3.4,
+     8
+    ],
+    "Zentrum": [
+     5.7,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.6,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-03T17:42:05Z",
+   "coord": [
+    52.50909009,
+    13.50278215
+   ],
+   "requested": "unklar",
+   "confirm": "offen",
+   "requested_at": "2026-12-03T17:43:35Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-03T17:43:14Z",
+ "updated": "2026-12-03T17:45:21Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7428,7 +7517,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T17:43:14Z",
+ "last_auto": "2026-12-03T17:45:21Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
