@@ -5181,7 +5181,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-01T15:19:40Z",
    "photos_kept": true,
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-25114": {
    "source": "ibw",
@@ -5262,7 +5262,7 @@
     52.57712116,
     13.51023936
    ],
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-25121": {
    "source": "ibw",
@@ -5628,7 +5628,7 @@
    "requested_at": "2026-12-02T16:34:12Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-25136": {
    "source": "ibw",
@@ -5709,7 +5709,7 @@
     52.56888115,
     13.51570292
    ],
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-25144": {
    "source": "ibw",
@@ -5807,15 +5807,13 @@
    "address": "Hans-Otto-Straße 32, 10407 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796211666-mnUg8DqpU5.webp?q=80&w=900&fm=jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_07f77fb1-ece0-44d1-a3f8-887c4ff2f17e.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_39c1fb36-0828-4223-90eb-07b117356ed7.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_1c18cb9f-ceb5-4417-bad7-097375bc8e2d.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_23835a47-7207-4683-ad49-b2a850d46356.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_ee0e3d36-e23d-4742-b6d7-67c40490f145.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_15ed1f9d-ed79-4baa-8e79-3ffb747a92e0.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00157-0405-0012/gewobag_b4511939-4351-4a5a-b2c0-16f1b30bef5e.gif"
    ],
@@ -5883,7 +5881,8 @@
    "coord": [
     52.53199747,
     13.43736116
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25156": {
    "source": "ibw",
@@ -7432,7 +7431,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:12:33Z",
+ "updated": "2026-12-03T16:15:01Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7497,7 +7496,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:12:33Z",
+ "last_auto": "2026-12-03T16:15:01Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
