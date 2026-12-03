@@ -7253,7 +7253,7 @@
    "photos_checked": 6
   }
  },
- "updated": "2026-12-03T14:11:00Z",
+ "updated": "2026-12-03T14:13:02Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7318,7 +7318,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T14:11:00Z",
+ "last_auto": "2026-12-03T14:13:02Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -7675,6 +7675,101 @@
    "dream": 77,
    "why_not": [
     "954 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25224": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-70703-0101-0038",
+   "title": "Neubauwohnung mit Fußbodenheizung und Balkon",
+   "address": "Am Mühlenberg 2, 10825 Berlin",
+   "bezirk": "Tempelhof-Schöneberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796307003-88op8DD1Nx.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0038/gewobag_5d18600e-db15-4909-b274-e8eedc42d0d5.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0038/gewobag_391465e5-5c04-414e-b169-78fd472f63ca.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0038/gewobag_bdb046e0-d437-47d5-b997-b7b95a44bcd7.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0038/gewobag_27398426-0bc5-4567-b7fc-94ecafc95256.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0038/gewobag_0c07ce16-9a2c-45c8-b0a1-3977bd34766d.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0038/gewobag_eadea7f8-acb2-43d3-a0d9-b432568a72aa.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0038/gewobag_af93b7a9-e64e-4718-b62f-3becad9d780d.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0038/gewobag_021c52d9-1c20-4362-9060-baac4bd6b7eb.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0038/gewobag_82cf6c7d-1ded-415c-a0f7-20a55db8a279.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0038/gewobag_6c74ae1d-72f0-4243-ad1d-82bba13407bc.gif"
+   ],
+   "rooms": 3,
+   "price": 1893.24,
+   "cold": 1514.44,
+   "size": 75.76,
+   "floor": 10,
+   "levels": 12,
+   "year": 2026,
+   "stars": 3,
+   "why": "75.76 m², zur Arbeit (Luftlinie) Kreuzberg ~5.7 km, Hohenschönhausen ~13.1 km, Kiez mittel (152 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 10. Etage, Baujahr 2026, Hochhaus (12 Etagen)",
+   "points": 62,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     13.0,
+     16
+    ],
+    "Lage": [
+     2.1,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-03T14:10:03.000000Z",
+   "coord": [
+    52.48494504,
+    13.33905179
+   ],
+   "dream": 77,
+   "why_not": [
+    "1893 € warm",
+    "Tempelhof-Schöneberg"
    ],
    "dream_checked": true
   },
@@ -8112,6 +8207,101 @@
    ],
    "dream": 73,
    "why_not": [
+    "Tempelhof-Schöneberg"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25225": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-70703-0101-0040",
+   "title": "Neubauwohnung mit Fußbodenheizung und Balkon",
+   "address": "Am Mühlenberg 2, 10825 Berlin",
+   "bezirk": "Tempelhof-Schöneberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796307064-ZaKqur4FvY.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0040/gewobag_c2249ec1-5781-49eb-a77f-7a27aa9f449d.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0040/gewobag_7eaaae59-d67d-4da8-a148-24bd665bc9f8.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0040/gewobag_62c8a65f-1e7f-4263-97ad-c51c3e245fb6.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0040/gewobag_b034286b-62b1-46f6-9fd1-349d23920182.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0040/gewobag_cef01e91-a2d4-4b06-9917-7816ecc6da74.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0040/gewobag_602a0cd2-cd8f-4c1a-8484-75a548f6f193.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0040/gewobag_906efb76-173e-4c49-ae1f-d6cc5e0a92a9.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0040/gewobag_9e7500b4-e64a-4d8f-a4e4-c3f796d28f42.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0040/gewobag_13f427c6-0b76-4fd3-bd85-b2b065fc9242.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0040/gewobag_159879a8-3c29-44b9-bb76-1e64284e0b68.gif"
+   ],
+   "rooms": 2,
+   "price": 1465.17,
+   "cold": 1172.01,
+   "size": 58.63,
+   "floor": 10,
+   "levels": 12,
+   "year": 2026,
+   "stars": 3,
+   "why": "58.63 m², zur Arbeit (Luftlinie) Kreuzberg ~5.7 km, Hohenschönhausen ~13.1 km, Kiez mittel (152 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 10. Etage, Baujahr 2026, Hochhaus (12 Etagen)",
+   "points": 58,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     13.0,
+     16
+    ],
+    "Lage": [
+     2.1,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     6.8,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-03T14:11:04.000000Z",
+   "coord": [
+    52.48494504,
+    13.33905179
+   ],
+   "dream": 73,
+   "why_not": [
+    "1465 € warm",
     "Tempelhof-Schöneberg"
    ],
    "dream_checked": true
