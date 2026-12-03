@@ -6064,7 +6064,7 @@
    "requested_at": "2026-12-02T16:23:16Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-25170": {
    "source": "ibw",
@@ -6856,10 +6856,7 @@
    "address": "Dolgenseestraße 54, 10319 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796288587-1COumvFzq3.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/b/d/csm_231503c0a63831205a3a316e4674c75e_dc3c90793e.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796288587-1COumvFzq3.webp?q=80&w=900&fm=jpg"
    ],
    "photos_checked": 6,
    "plans": [
@@ -6929,7 +6926,8 @@
    "coord": [
     52.4954608,
     13.50453899
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-25194": {
    "source": "ibw",
@@ -7011,7 +7009,7 @@
     13.41375873
    ],
    "photo_tries": 0,
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "img/f83f524ffd44/grundriss-01.gif"
    ],
@@ -7099,7 +7097,7 @@
     13.43761874
    ],
    "photo_tries": 0,
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "img/737af7c56d25/grundriss-01.gif"
    ],
@@ -7116,7 +7114,6 @@
    "address": "Alfred-Randt-Straße 11, 12559 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796294463-jyaeglercJ.webp?q=80&w=900&fm=jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7154-degewo_d9b8fd8d-8101-451a-bc39-c036b170db7b.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/9/c/csm_7154-degewo_203e54e9-b0fb-4ac2-910f-7e8295c45c61_2010035867.webp",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/b/e/csm_7154-degewo_30fde1ac-eab6-447c-b4f1-b6a6ea02e4f3_ec737d84cd.webp",
@@ -7124,7 +7121,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7154-degewo_648c9226-f2a6-438b-b9d7-099fd1d2574b.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/d/csm_7154-degewo_644066d2-f088-4413-b51e-6e58a3663b5d_fa371b7840.webp"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/7/csm_7154-degewo_5450814a-1bb0-4767-8c6f-25fa6c41219b_99fdf3cdf7.jpg"
    ],
@@ -7192,7 +7189,8 @@
    "coord": [
     52.43902725,
     13.59916649
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25212": {
    "source": "ibw",
@@ -7438,7 +7436,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:29:30Z",
+ "updated": "2026-12-03T16:31:39Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7503,7 +7501,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:29:30Z",
+ "last_auto": "2026-12-03T16:31:39Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
