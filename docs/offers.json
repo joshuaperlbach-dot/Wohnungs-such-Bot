@@ -6926,10 +6926,87 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
+   "photo_tries": 2
+  },
+  "ibw-25187": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F6136%2F00089",
+   "title": "Kleine Zweiraumwohnung in der Eichbuschallee 66, 1.G MI",
+   "address": "Eichbuschallee 66, 12437 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796284504-T7cMwws7XV.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 402.44,
+   "cold": 288.44,
+   "size": 36.01,
+   "floor": 1,
+   "levels": 4,
+   "year": 1966,
+   "stars": 2,
+   "why": "36.01 m², zur Arbeit (Luftlinie) Kreuzberg ~5.5 km, Hohenschönhausen ~8.8 km, Kiez wenig los (12 Lokale/Läden), Park nah, 1,5 km außerhalb S-Bahn-Ring, 1. Etage, Baujahr 1966",
+   "points": 52,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     2.2,
+     8
+    ],
+    "Zentrum": [
+     6.6,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-03T07:55:04Z",
+   "coord": [
+    52.47225133,
+    13.47817025
+   ],
    "photo_tries": 1
   }
  },
- "updated": "2026-12-03T07:55:41Z",
+ "updated": "2026-12-03T07:57:47Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6994,7 +7071,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T07:55:41Z",
+ "last_auto": "2026-12-03T07:57:47Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
