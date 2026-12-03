@@ -531,7 +531,7 @@
    "requested": "gesendet",
    "requested_at": "2026-11-04T17:28:36Z",
    "via": "mail",
-   "photo_tries": 4,
+   "photo_tries": 5,
    "photos_kept": true,
    "reply": "absage",
    "reply_at": "2026-11-19T12:13:23Z",
@@ -782,7 +782,7 @@
     ]
    },
    "online_since": "2026-11-06T15:13:08Z",
-   "photo_tries": 4,
+   "photo_tries": 5,
    "photos_checked": 6,
    "requested": "gesendet",
    "requested_at": "2026-11-07T11:28:23Z",
@@ -1238,7 +1238,7 @@
    "photos_kept": true,
    "reply": "absage",
    "reply_at": "2026-11-18T15:59:34Z",
-   "photo_tries": 2,
+   "photo_tries": 3,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02520-0905-0617/gewobag_1a7ac2b0-b10e-453e-b533-cd5985eacc43.gif"
    ]
@@ -1422,7 +1422,7 @@
     "img/4f18b57313b1/03.webp",
     "img/4f18b57313b1/04.webp"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "rooms": 2,
    "price": 609.0,
    "cold": 386.0,
@@ -1491,7 +1491,7 @@
    "reply_at": "2026-11-23T07:24:48Z",
    "photos_kept": true,
    "termin": "2026-11-20T12:00:00Z",
-   "photo_tries": 10
+   "photo_tries": 11
   },
   "https://www.wbm.de/wohnungen-berlin/angebote/details/mit-wbs100-1402-zimmer-wohnung-in-friedrichshain/": {
    "source": "wbm",
@@ -1745,7 +1745,7 @@
    },
    "online_since": "2026-11-17T06:13:05Z",
    "photo_tries": 0,
-   "photos_checked": 6,
+   "photos_checked": 8,
    "requested": "gesendet",
    "requested_at": "2026-11-17T07:30:46Z",
    "confirm": "formular",
@@ -7265,7 +7265,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T15:03:12Z",
+ "updated": "2026-12-03T15:05:33Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7330,7 +7330,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:03:12Z",
+ "last_auto": "2026-12-03T15:05:33Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
