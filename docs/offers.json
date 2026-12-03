@@ -3356,7 +3356,7 @@
     "img/07cee0cc9a58/05.webp",
     "img/07cee0cc9a58/06.webp"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "img/07cee0cc9a58/grundriss-01.webp"
    ],
@@ -3429,7 +3429,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T13:57:55Z",
    "photos_kept": true,
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-24940": {
    "source": "ibw",
@@ -3607,7 +3607,7 @@
    "requested_at": "2026-11-28T11:59:55Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-24954": {
    "source": "ibw",
@@ -3688,7 +3688,7 @@
     52.53825463,
     13.50420492
    ],
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-24956": {
    "source": "ibw",
@@ -4140,7 +4140,8 @@
    "requested": "gesendet",
    "confirm": "bestaetigt",
    "requested_at": "2026-11-30T12:22:27Z",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 1
   },
   "ibw-25018": {
    "source": "ibw",
@@ -4150,20 +4151,19 @@
    "address": "Flemmingstraße 25, 12555 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796042465-9iTmUsJXyE.webp?q=80&w=900&fm=jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6832-degewo_09a30d78-c1ba-4539-9c67-3113d22d5e0f.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6832-degewo_51183bdf-a015-4b00-a10f-ccbab841b5aa.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6832-degewo_98080da7-44e3-421a-86a0-f14cd8ba2ed8.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6832-degewo_8eda0325-7668-47ff-9f9c-a565e6c4d12b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6832-degewo_3ef62596-73db-4d6c-820a-d952f52d1b46.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6832-degewo_7647b2c7-79b2-4797-a88b-732d025cfc7c.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6832-degewo_416cc142-8297-4f5f-ab35-026fd9568960.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6832-degewo_f6e9e09f-c0c3-4f57-85dc-983f74e75c66.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6832-degewo_19b8fbdf-d8cb-4fdc-b81b-790d0ceba8c1.jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_acf93faf-1be8-4448-88fc-6d0fc7ffc565.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_4d1ce91b-9100-4759-96bc-3efaa8af4dc2.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_98080da7-44e3-421a-86a0-f14cd8ba2ed8.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_8eda0325-7668-47ff-9f9c-a565e6c4d12b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_3ef62596-73db-4d6c-820a-d952f52d1b46.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_7647b2c7-79b2-4797-a88b-732d025cfc7c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_416cc142-8297-4f5f-ab35-026fd9568960.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_f6e9e09f-c0c3-4f57-85dc-983f74e75c66.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_19b8fbdf-d8cb-4fdc-b81b-790d0ceba8c1.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/a/c/csm_6832-degewo_f25a0b50-fae2-4a4c-ac52-9b6ba357b8a1_dfd93587e0.jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/b/csm_6975-degewo_032c7943-64c9-4c73-b5db-8414ca97a8c3_ff78ba37bc.jpg"
    ],
    "rooms": 2,
    "price": 825.69,
@@ -4229,7 +4229,8 @@
    "coord": [
     52.44745394,
     13.56991362
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25017": {
    "source": "ibw",
@@ -7344,7 +7345,7 @@
    ]
   }
  },
- "updated": "2026-12-03T15:48:42Z",
+ "updated": "2026-12-03T15:50:48Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7409,7 +7410,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:48:42Z",
+ "last_auto": "2026-12-03T15:50:48Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
