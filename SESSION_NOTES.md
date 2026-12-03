@@ -302,3 +302,6 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
 - 2.12.2026: Arbeit Kreuzberg (Engelbecken) wieder im Rennen und wichtiger: "Lage" = Mittel aus Kreuzberg (Gewicht 2)
   und Alt-Hohenschönhausen (Gewicht 1), rating.WORKS. App: eigene Orte einmalig um "Arbeit Kreuzberg" ergänzt,
   "Arbeit" heißt "Arbeit Hohenschönhausen". Gilt für neue Angebote.
+- 3.12.2026: Stadt und Land zeigt Fotos über /_next/image?url=<Cloudfront-Bild>: wird jetzt aufgelöst (real_image),
+  Grundrisse am Dateinamen _GR01_. PHOTOS_VERSION 7 (alle Angebote einmal neu geprüft). Ausfüll-Skript 1.2:
+  ng-select-Auswahllisten (Gewobag/Wohnungshelden): Anrede und "für sich selbst" werden angetippt.

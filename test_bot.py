@@ -1439,6 +1439,20 @@ def test_mail_moves_dream_offer_to_list():
     assert "ibw-1" in store["offers"] and not store["dream"]
 
 
+def test_stadtundland_photos_behind_next_image():
+    import ibw_bot
+    cdn = "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024_1001_WE_6360_AA01_1001_6360.jpg.jpg"
+    plan = "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_1001_6360_GE_002_MO_00022_GR01_1001_6360.jpg.jpg"
+    from urllib.parse import quote
+    html = (f'<img src="/_next/image?url={quote(cdn, safe="")}&w=750&q=75">'
+            f'<img src="/_next/image?url={quote(plan, safe="")}&w=256&q=75">')
+    base = "https://stadtundland.de/wohnungssuche/1001%2F6360%2F00022"
+    plans = ibw_bot.floor_plans(html, base)
+    assert plans == [plan], plans
+    keys = {ibw_bot.photo_key(u) for u in plans}
+    assert [u for u in ibw_bot.page_images(html, base) if ibw_bot.photo_key(u) not in keys] == [cdn]
+
+
 def test_dream_tab():
     import ibw_bot
     from datetime import datetime, timezone

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Wohnungsbot: Anfrage ausfüllen
 // @namespace    https://joshuaperlbach-dot.github.io/Wohnungs-such-Bot/
-// @version      1.1
+// @version      1.2
 // @description  Füllt die Anfrageformulare von degewo, Gewobag, Stadt und Land & Co. mit deinen Daten aus. Captcha lösen und Absenden machst du selbst.
 // @match        https://*.degewo.de/*
 // @match        https://*.gewobag.de/*
@@ -151,6 +151,48 @@
     return count;
   }
 
+  // Aufklapp-Listen aus Baukästen (z.B. ng-select bei Gewobag/Wohnungshelden): kein echtes <select>,
+  // sondern Kasten -> Liste -> Eintrag antippen. So macht es das Skript auch, Schritt für Schritt.
+  const CHOICES = [
+    // [Erkennung über die Beschriftung, gewünschter Eintrag (Text enthält ...)]
+    [/anrede|salutation/, (d) => d.anrede],
+    [/für sich selbst|für eine andere person|dritten|für wen/, () => "selbst"],
+  ];
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  function boxLabel(box) {
+    const parts = [box.getAttribute("formcontrolname"), box.getAttribute("aria-label"), box.id];
+    // Beschriftung: nächster Kasten nach oben, der außer diesem keine weitere Auswahl enthält
+    let up = box.parentElement;
+    for (let i = 0; up && i < 4; i++, up = up.parentElement) {
+      if (up.querySelectorAll("ng-select, [role=combobox], input, select, textarea").length > 2) break;
+      parts.push(up.textContent.slice(0, 200));
+    }
+    const prev = box.closest("div") && box.closest("div").previousElementSibling;
+    if (prev) parts.push(prev.textContent.slice(0, 200));
+    return parts.filter(Boolean).join(" ").toLowerCase();
+  }
+  async function fillChoices(d) {
+    let count = 0;
+    for (const box of document.querySelectorAll("ng-select")) {
+      if (done.has(box) || !box.getBoundingClientRect().width) continue;
+      if (box.querySelector(".ng-value")) { done.add(box); continue; }  // schon gewählt: nichts ändern
+      const text = boxLabel(box);
+      const rule = CHOICES.find(([re]) => re.test(text));
+      if (!rule) continue;
+      const want = (rule[1](d) || "").toLowerCase();
+      if (!want) continue;
+      done.add(box);
+      const opener = box.querySelector(".ng-select-container") || box;
+      opener.dispatchEvent(new MouseEvent("mousedown", { bubbles: true }));
+      await wait(250);
+      const opt = [...document.querySelectorAll(".ng-dropdown-panel .ng-option")]
+        .find((o) => o.textContent.trim().toLowerCase().includes(want));
+      if (opt) { opt.click(); count++; await wait(150); }
+      else document.body.dispatchEvent(new MouseEvent("mousedown", { bubbles: true }));  // Liste wieder zu
+    }
+    return count;
+  }
+
   // Kleiner Knopf unten rechts: zeigt, was passiert ist; Tippen füllt nochmal aus,
   // langes Drücken ändert die Daten.
   function badge() {
@@ -173,7 +215,14 @@
   function run() {
     if (!daten) daten = ask(null);
     if (!daten) return;
-    const n = fill(daten);
+    report(fill(daten));
+    if (!choosing) {
+      choosing = true;
+      fillChoices(daten).then(report).finally(() => { choosing = false; });
+    }
+  }
+  let choosing = false;
+  function report(n) {
     if (btn) show(n);
     else if (n) window.top.postMessage({ wohnungsbot: n }, "*");  // eingebettetes Formular: dem Knopf oben Bescheid geben
   }
