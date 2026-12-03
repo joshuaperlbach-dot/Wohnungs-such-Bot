@@ -3429,7 +3429,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T13:57:55Z",
    "photos_kept": true,
-   "photo_tries": 8
+   "photo_tries": 9
   },
   "ibw-24940": {
    "source": "ibw",
@@ -3607,7 +3607,7 @@
    "requested_at": "2026-11-28T11:59:55Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-24954": {
    "source": "ibw",
@@ -3688,7 +3688,7 @@
     52.53825463,
     13.50420492
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-24956": {
    "source": "ibw",
@@ -3883,12 +3883,17 @@
    "address": "Marienwerderweg 14, 12587 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796029088-PBof0dXUBR.webp?q=80&w=900&fm=jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6814-degewo_c45bf568-5e4b-4be9-af60-188d0f15d61b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/2/4/csm_6814-degewo_8d230bdf-0a02-459f-8893-ffbba3873dd2_cd66f31882.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/0/csm_6814-degewo_531953e1-8720-4d69-bafa-ae2eb3e016e7_e3bd488b93.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/a/csm_6814-degewo_73e5b7ee-8a78-4a55-8e86-71ee4c6d5cf6_539ab7cd00.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6814-degewo_f99fa969-b61b-4ec4-b4cb-3d0b55b35e3f.jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6986-degewo_c894a9af-e4e7-44e5-a9f4-e775bf2d4f90.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/2/csm_6986-degewo_2180864f-dbe9-4b8d-8252-56ae4415fde9_e5f3be6ef1.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/9/csm_6986-degewo_eb86ee28-1a45-47b8-8608-b2992d52aa62_78715c6747.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/1/csm_6986-degewo_80abd55d-f558-4a5a-be82-ceff3b20eaec_ab331334cb.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6986-degewo_b9b281e9-8709-4a35-9011-ba6ee69483cf.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/7/2/csm_6986-degewo_cb24044e-0485-4693-8893-d11e1dbc137b_817a252aef.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6986-degewo_9cc30e1a-463a-41df-935c-37307370ad12.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6986-degewo_0d7b98d9-9dfe-4383-a24f-346e763bdb71.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6986-degewo_494ff7fa-98ee-4d3d-a6ca-287f998a1cc9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6986-degewo_f7eca6d7-13e1-4c6e-9cc4-367f808c6de0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6986-degewo_3543d276-9130-47be-9b1e-49610a077cab.jpg"
    ],
    "rooms": 2,
    "price": 779.59,
@@ -3956,7 +3961,10 @@
     13.60693092
    ],
    "photo_tries": 0,
-   "photos_checked": 6
+   "photos_checked": 8,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/4/csm_6986-degewo_1492469e-15d5-43d8-82e5-701067fa34b0_f48050dcdd.jpg"
+   ]
   },
   "ibw-25013": {
    "source": "ibw",
@@ -3966,14 +3974,13 @@
    "address": "Igelsteig 5, 12557 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796040133-V6aCmqRHbZ.webp?q=80&w=900&fm=jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_df6e6085-cbc8-42a6-ad10-bb72593350ce.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/d/csm_6828-degewo_67fa3990-508c-4e24-9622-b04d4473a569_6d35343321.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_f9ba4ba7-4da3-42bf-8bc2-720b5825b967.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_1352f422-1646-4a7a-ab9b-bcfa039abfa1.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_58944ec8-9100-4c06-8ecf-6d2e56512797.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_e2f6be44-c67a-4ee4-b841-d16020c5aa90.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6828-degewo_fc089796-72b5-4801-a6f1-4616f02444e0.jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6981-degewo_3480fa30-7878-4481-a6da-70387b5e7e6b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/2/f/csm_6981-degewo_cb48e72b-e452-4fef-95f4-a1b88942ed0d_10470b86f4.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6981-degewo_f9ba4ba7-4da3-42bf-8bc2-720b5825b967.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6981-degewo_1352f422-1646-4a7a-ab9b-bcfa039abfa1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6981-degewo_58944ec8-9100-4c06-8ecf-6d2e56512797.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6981-degewo_e2f6be44-c67a-4ee4-b841-d16020c5aa90.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6981-degewo_fc089796-72b5-4801-a6f1-4616f02444e0.jpg"
    ],
    "rooms": 2,
    "price": 615.87,
@@ -4041,9 +4048,9 @@
     13.58908804
    ],
    "photo_tries": 0,
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/6/csm_6828-degewo_51c15428-a16c-43fb-82d4-8a7005f5349a_222ba9fe67.jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/3/3/csm_6981-degewo_62108799-dea8-4f46-9936-d7fa9eea2d21_0dfe0f6105.jpg"
    ]
   },
   "ibw-25016": {
@@ -7337,7 +7344,7 @@
    ]
   }
  },
- "updated": "2026-12-03T15:46:30Z",
+ "updated": "2026-12-03T15:48:42Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7402,7 +7409,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:46:30Z",
+ "last_auto": "2026-12-03T15:48:42Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
