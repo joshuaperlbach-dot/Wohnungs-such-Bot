@@ -6926,7 +6926,7 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-25187": {
    "source": "ibw",
@@ -7003,10 +7003,10 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 4
+   "photo_tries": 5
   }
  },
- "updated": "2026-12-03T08:04:27Z",
+ "updated": "2026-12-03T08:06:42Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7071,7 +7071,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T08:04:27Z",
+ "last_auto": "2026-12-03T08:06:42Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
