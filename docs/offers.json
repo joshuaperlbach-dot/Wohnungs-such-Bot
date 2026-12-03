@@ -7010,9 +7010,86 @@
     52.4954608,
     13.50453899
    ]
+  },
+  "ibw-25194": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00277-0105-0050",
+   "title": "Singlewohnung ohne WBS am U Vinetastraße",
+   "address": "Berliner Straße 62, 13189 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796289126-YvlTOD4sRt.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 1,
+   "price": 555.95,
+   "cold": 386.95,
+   "size": 39.26,
+   "floor": 0,
+   "levels": 6,
+   "year": 1985,
+   "stars": 3,
+   "why": "39.26 m², zur Arbeit (Luftlinie) Kreuzberg ~5.8 km, Hohenschönhausen ~5.9 km, Kiez mittel (113 Lokale/Läden), 0,8 km außerhalb S-Bahn-Ring, EG, Baujahr 1985",
+   "points": 60,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     10.2,
+     16
+    ],
+    "Lage": [
+     2.9,
+     8
+    ],
+    "Zentrum": [
+     8.1,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     2.1,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     1.2,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-03T09:12:06Z",
+   "coord": [
+    52.55683602,
+    13.41375873
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-03T09:13:12Z",
+ "updated": "2026-12-03T09:15:30Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7077,7 +7154,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T09:13:12Z",
+ "last_auto": "2026-12-03T09:15:30Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
