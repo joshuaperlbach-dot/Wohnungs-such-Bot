@@ -3607,7 +3607,7 @@
    "requested_at": "2026-11-28T11:59:55Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 7
+   "photo_tries": 8
   },
   "ibw-24954": {
    "source": "ibw",
@@ -3688,7 +3688,7 @@
     52.53825463,
     13.50420492
    ],
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-24956": {
    "source": "ibw",
@@ -4141,7 +4141,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-30T12:22:27Z",
    "photos_kept": true,
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25018": {
    "source": "ibw",
@@ -4418,7 +4418,7 @@
     "img/bff3f5162950/02.jpg",
     "img/bff3f5162950/03.webp"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "rooms": 2,
    "price": 834.44,
    "cold": 627.9,
@@ -4487,7 +4487,11 @@
    "requested": "gesendet",
    "requested_at": "2026-11-30T17:15:25Z",
    "confirm": "formular",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 0,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/d/csm_6935-degewo_a0cbce94-0ab8-4005-9431-7c30eaf24c6e_dbda67ca53.jpg"
+   ]
   },
   "ibw-25039": {
    "source": "ibw",
@@ -4564,8 +4568,8 @@
     52.45585849,
     13.43428801
    ],
-   "photo_tries": 10,
-   "photos_checked": 6
+   "photo_tries": 11,
+   "photos_checked": 8
   },
   "ibw-25046": {
    "source": "ibw",
@@ -7429,7 +7433,7 @@
    ]
   }
  },
- "updated": "2026-12-03T15:53:03Z",
+ "updated": "2026-12-03T15:55:08Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7494,7 +7498,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:53:03Z",
+ "last_auto": "2026-12-03T15:55:08Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
