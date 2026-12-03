@@ -1,91 +1,5 @@
 {
  "offers": {
-  "ibw-23798": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00156-0504-0441",
-   "title": "Großzügige1 Zimmerwohnung im Bötzowviertel ab sofort!",
-   "address": "John-Schehr-Straße 56, 10407 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "img/8c714b64817d/01.jpg",
-    "img/8c714b64817d/02.jpg",
-    "img/8c714b64817d/03.jpg",
-    "img/8c714b64817d/04.jpg",
-    "img/8c714b64817d/05.jpg",
-    "img/8c714b64817d/06.jpg",
-    "img/8c714b64817d/07.jpg"
-   ],
-   "photos_checked": 8,
-   "rooms": 1,
-   "price": 767.57,
-   "cold": 551.57,
-   "size": 48.92,
-   "floor": 3,
-   "levels": 5,
-   "year": 1956,
-   "stars": 3,
-   "why": "48.92 m², ~4.0 km zur Arbeit (Luftlinie), Kiez wenig los (59 Lokale/Läden), Park nah, Ringbahn nah, 3. Etage, Baujahr 1956",
-   "points": 63,
-   "parts": {
-    "Kosten": [
-     18.6,
-     20
-    ],
-    "Kiez": [
-     9.0,
-     16
-    ],
-    "Lage": [
-     6.7,
-     10
-    ],
-    "Ringbahn": [
-     6.0,
-     6
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     3.6,
-     9
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     4.0,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     6
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-11-03T20:43:06Z",
-   "requested": "gesendet",
-   "requested_at": "2026-11-03T21:56:31Z",
-   "via": "mail",
-   "photo_tries": 12,
-   "reply": "absage",
-   "reply_at": "2026-11-08T20:56:25Z",
-   "photos_kept": true
-  },
   "ibw-23799": {
    "source": "ibw",
    "company": "gewobag",
@@ -7296,7 +7210,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T20:41:29Z",
+ "updated": "2026-12-03T20:43:30Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7361,7 +7275,7 @@
    "chars": 1913
   }
  ],
- "last_auto": "2026-12-03T20:41:29Z",
+ "last_auto": "2026-12-03T20:43:30Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
