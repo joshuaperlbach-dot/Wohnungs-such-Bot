@@ -1238,7 +1238,7 @@
    "photos_kept": true,
    "reply": "absage",
    "reply_at": "2026-11-18T15:59:34Z",
-   "photo_tries": 8,
+   "photo_tries": 9,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02520-0905-0617/gewobag_1a7ac2b0-b10e-453e-b533-cd5985eacc43.gif"
    ]
@@ -1926,7 +1926,7 @@
    "requested_at": "2026-11-17T22:49:18Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 5,
+   "photo_tries": 6,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00273-0103-0030/gewobag_bb974cc7-4913-46d2-95d2-81bf5ba36211.gif"
    ]
@@ -2289,7 +2289,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-26T10:26:49Z",
    "photos_kept": true,
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-24876": {
    "source": "ibw",
@@ -2312,7 +2312,7 @@
     "img/085adb32c011/11.jpg",
     "img/085adb32c011/12.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "img/085adb32c011/grundriss-01.jpg"
    ],
@@ -2384,7 +2384,8 @@
    "requested": "gesendet",
    "requested_at": "2026-11-26T17:42:28Z",
    "confirm": "formular",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 0
   },
   "https://www.wbm.de/wohnungen-berlin/angebote/details/?tx_openimmo_immobilie%5Baction%5D=show&tx_openimmo_immobilie%5Bcontroller%5D=Immobilie&tx_openimmo_immobilie%5Bimmobilie%5D=79120&cHash=bd7e9ae01b474ff4e69b95f490590d12": {
    "source": "wbm",
@@ -2478,7 +2479,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_fcc8346e-dfb5-41c2-b88e-52b1de17d00a.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_8361c053-7b00-4455-a0cd-52050dc69880.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/4/0/csm_6789-degewo_85fdba0c-e8b2-4a6f-89d3-0cb95e5190e0_1ae6621727.jpg"
    ],
@@ -7266,7 +7267,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T15:16:16Z",
+ "updated": "2026-12-03T15:18:28Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7331,7 +7332,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:16:16Z",
+ "last_auto": "2026-12-03T15:18:28Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
