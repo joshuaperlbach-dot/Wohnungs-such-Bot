@@ -7019,7 +7019,11 @@
    "address": "Berliner Straße 62, 13189 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796289126-YvlTOD4sRt.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796289126-YvlTOD4sRt.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00277-0105-0050/gewobag_ba52a904-13fb-4a61-bbc8-1ee952a5d368.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00277-0105-0050/gewobag_f70d72df-cfe9-45ac-a961-95a6e831a96a.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00277-0105-0050/gewobag_9407ef8d-d337-4cc0-9100-56ff87fec935.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00277-0105-0050/gewobag_a4d43f97-db40-4164-a59a-0db67983d3b9.jpg"
    ],
    "rooms": 1,
    "price": 555.95,
@@ -7086,10 +7090,14 @@
     52.55683602,
     13.41375873
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 6,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00277-0105-0050/gewobag_ecd9158a-5153-4f80-860b-f5bfac7b0d0c.gif"
+   ]
   }
  },
- "updated": "2026-12-03T09:15:30Z",
+ "updated": "2026-12-03T09:17:32Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7154,7 +7162,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T09:15:30Z",
+ "last_auto": "2026-12-03T09:17:32Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
