@@ -2758,7 +2758,7 @@
    "images": [
     "https://www.inberlinwohnen.de/img/images/apartments/1795767968-9E7iyomN2X.webp?q=80&w=900&fm=jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/4/9/csm_7fae7eb5447c7e8b313e2e63ecd1384c_819c458405.webp"
    ],
@@ -2827,7 +2827,7 @@
     52.56908958,
     13.5185009
    ],
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-24905": {
    "source": "ibw",
@@ -2941,7 +2941,7 @@
     "img/5e84ceeff4ed/04.webp",
     "img/5e84ceeff4ed/05.webp"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "img/5e84ceeff4ed/grundriss-01.webp"
    ],
@@ -3014,7 +3014,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T09:17:26Z",
    "photos_kept": true,
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "https://www.wbm.de/wohnungen-berlin/angebote/details/?tx_openimmo_immobilie%5Baction%5D=show&tx_openimmo_immobilie%5Bcontroller%5D=Immobilie&tx_openimmo_immobilie%5Bimmobilie%5D=79125&cHash=f7ee2c0f923528286ae40f5664c1e1f6": {
    "source": "wbm",
@@ -3250,7 +3250,7 @@
     52.572141,
     13.50090508
    ],
-   "photo_tries": 7
+   "photo_tries": 8
   },
   "ibw-24927": {
    "source": "ibw",
@@ -3429,7 +3429,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T13:57:55Z",
    "photos_kept": true,
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-24940": {
    "source": "ibw",
@@ -3607,7 +3607,7 @@
    "requested_at": "2026-11-28T11:59:55Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-24954": {
    "source": "ibw",
@@ -7264,7 +7264,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T15:39:59Z",
+ "updated": "2026-12-03T15:42:01Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7329,7 +7329,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:39:59Z",
+ "last_auto": "2026-12-03T15:42:01Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
