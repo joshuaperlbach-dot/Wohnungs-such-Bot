@@ -4141,7 +4141,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-30T12:22:27Z",
    "photos_kept": true,
-   "photo_tries": 8
+   "photo_tries": 9
   },
   "ibw-25018": {
    "source": "ibw",
@@ -5181,7 +5181,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-01T15:19:40Z",
    "photos_kept": true,
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-25114": {
    "source": "ibw",
@@ -5262,7 +5262,7 @@
     52.57712116,
     13.51023936
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25121": {
    "source": "ibw",
@@ -5627,7 +5627,8 @@
    "requested": "gesendet",
    "requested_at": "2026-12-02T16:34:12Z",
    "via": "mail",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 1
   },
   "ibw-25136": {
    "source": "ibw",
@@ -5637,11 +5638,7 @@
    "address": "Grevesmühlener Straße 18, 13059 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796207345-PTrgAm1nZs.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/a/b/csm_ba68b84cec841121b1c3ea97d3e5147d_779baba567.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/1/f/csm_01834b4607f3c310e026c2bc1b762f39_f373d8a0b2.webp"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796207345-PTrgAm1nZs.webp?q=80&w=900&fm=jpg"
    ],
    "photos_checked": 6,
    "plans": [
@@ -5711,7 +5708,8 @@
    "coord": [
     52.56888115,
     13.51570292
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-25144": {
    "source": "ibw",
@@ -7433,7 +7431,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:05:51Z",
+ "updated": "2026-12-03T16:08:17Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7498,7 +7496,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:05:51Z",
+ "last_auto": "2026-12-03T16:08:17Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
