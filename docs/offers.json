@@ -531,7 +531,7 @@
    "requested": "gesendet",
    "requested_at": "2026-11-04T17:28:36Z",
    "via": "mail",
-   "photo_tries": 5,
+   "photo_tries": 6,
    "photos_kept": true,
    "reply": "absage",
    "reply_at": "2026-11-19T12:13:23Z",
@@ -782,7 +782,7 @@
     ]
    },
    "online_since": "2026-11-06T15:13:08Z",
-   "photo_tries": 5,
+   "photo_tries": 6,
    "photos_checked": 6,
    "requested": "gesendet",
    "requested_at": "2026-11-07T11:28:23Z",
@@ -1238,7 +1238,7 @@
    "photos_kept": true,
    "reply": "absage",
    "reply_at": "2026-11-18T15:59:34Z",
-   "photo_tries": 3,
+   "photo_tries": 4,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02520-0905-0617/gewobag_1a7ac2b0-b10e-453e-b533-cd5985eacc43.gif"
    ]
@@ -1770,7 +1770,7 @@
     "img/317fb64d63e5/04.webp",
     "img/317fb64d63e5/05.webp"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "rooms": 1,
    "price": 562.88,
    "cold": 413.92,
@@ -1840,7 +1840,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-17T17:21:24Z",
    "photos_kept": true,
-   "photo_tries": 10
+   "photo_tries": 11
   },
   "ibw-24541": {
    "source": "ibw",
@@ -1926,7 +1926,7 @@
    "requested_at": "2026-11-17T22:49:18Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 0,
+   "photo_tries": 1,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00273-0103-0030/gewobag_bb974cc7-4913-46d2-95d2-81bf5ba36211.gif"
    ]
@@ -7265,7 +7265,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T15:05:33Z",
+ "updated": "2026-12-03T15:07:46Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7330,7 +7330,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:05:33Z",
+ "last_auto": "2026-12-03T15:07:46Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
