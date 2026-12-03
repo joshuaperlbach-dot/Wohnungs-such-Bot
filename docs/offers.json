@@ -6927,7 +6927,7 @@
     52.4954608,
     13.50453899
    ],
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-25194": {
    "source": "ibw",
@@ -7363,7 +7363,7 @@
    ]
   }
  },
- "updated": "2026-12-03T16:41:59Z",
+ "updated": "2026-12-03T16:44:04Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7428,7 +7428,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T16:41:59Z",
+ "last_auto": "2026-12-03T16:44:04Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
