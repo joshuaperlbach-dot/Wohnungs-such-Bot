@@ -6927,9 +6927,92 @@
    ],
    "photo_tries": 10,
    "photos_checked": 6
+  },
+  "ibw-25192": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20532-223.html?t=ibw",
+   "title": "Gut geschnittene 3 Zimmerwohnung in Lichtenberg",
+   "address": "Dolgenseestraße 54, 10319 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796288587-1COumvFzq3.webp?q=80&w=900&fm=jpg",
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/b/d/csm_231503c0a63831205a3a316e4674c75e_dc3c90793e.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+   ],
+   "photos_checked": 6,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/b/d/csm_368f168ec5c648c65bd4d5ef7ad7ce7f_ffc189e816.webp"
+   ],
+   "rooms": 3,
+   "price": 845.41,
+   "cold": 611.41,
+   "size": 73.62,
+   "floor": 5,
+   "levels": 10,
+   "year": 1970,
+   "stars": 2,
+   "why": "73.62 m², zur Arbeit (Luftlinie) Kreuzberg ~6.1 km, Hohenschönhausen ~6.1 km, Kiez wenig los (33 Lokale/Läden), Park nah, 2,5 km außerhalb S-Bahn-Ring, Aufzug, 5. Etage, Baujahr 1970, Hochhaus (10 Etagen)",
+   "points": 54,
+   "parts": {
+    "Kosten": [
+     12.4,
+     20
+    ],
+    "Kiez": [
+     6.5,
+     16
+    ],
+    "Lage": [
+     2.6,
+     8
+    ],
+    "Zentrum": [
+     4.4,
+     10
+    ],
+    "ÖPNV": [
+     2.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-03T09:03:07Z",
+   "coord": [
+    52.4954608,
+    13.50453899
+   ]
   }
  },
- "updated": "2026-12-03T09:02:49Z",
+ "updated": "2026-12-03T09:04:55Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6994,7 +7077,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T09:02:49Z",
+ "last_auto": "2026-12-03T09:04:55Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
