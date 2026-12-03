@@ -7095,9 +7095,86 @@
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00277-0105-0050/gewobag_ecd9158a-5153-4f80-860b-f5bfac7b0d0c.gif"
    ]
+  },
+  "ibw-25198": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00157-0404-0016",
+   "title": "Gemütliche 2 Zimmerwohnung zum 01.2.27!",
+   "address": "Hans-Otto-Straße 34, 10407 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796291945-pnUnXPbPEQ.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 653.68,
+   "cold": 469.44,
+   "size": 47.95,
+   "floor": 0,
+   "levels": 5,
+   "year": 1955,
+   "stars": 4,
+   "why": "47.95 m², zur Arbeit (Luftlinie) Kreuzberg ~3.4 km, Hohenschönhausen ~4.7 km, Kiez mittel (152 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, EG, Baujahr 1955",
+   "points": 77,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     13.0,
+     16
+    ],
+    "Lage": [
+     5.6,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     3.7,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-03T09:59:05Z",
+   "coord": [
+    52.53220139,
+    13.43761874
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-03T09:59:35Z",
+ "updated": "2026-12-03T10:01:42Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7162,7 +7239,7 @@
    "chars": 1918
   }
  ],
- "last_auto": "2026-12-03T09:59:35Z",
+ "last_auto": "2026-12-03T10:01:42Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
