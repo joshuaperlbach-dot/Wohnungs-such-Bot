@@ -1926,7 +1926,7 @@
    "requested_at": "2026-11-17T22:49:18Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 7,
+   "photo_tries": 8,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00273-0103-0030/gewobag_bb974cc7-4913-46d2-95d2-81bf5ba36211.gif"
    ]
@@ -2289,7 +2289,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-26T10:26:49Z",
    "photos_kept": true,
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-24876": {
    "source": "ibw",
@@ -2756,12 +2756,7 @@
    "address": "Grevesmühlener Straße 32, 13059 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1795767968-9E7iyomN2X.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/e/5/csm_dba355c713038310af88d3635ab17b12_3a2d6c6fc8.webp",
-    "https://www.howoge.de/fileadmin/_processed_/2/5/csm_b7920aada8794ed4baeee840d93d115c_56947555c6.webp",
-    "https://www.howoge.de/fileadmin/_processed_/c/f/csm_6d80555ae8543e3e3b574af74599b7e8_d3c8133566.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+    "https://www.inberlinwohnen.de/img/images/apartments/1795767968-9E7iyomN2X.webp?q=80&w=900&fm=jpg"
    ],
    "photos_checked": 6,
    "plans": [
@@ -2831,7 +2826,8 @@
    "coord": [
     52.56908958,
     13.5185009
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-24905": {
    "source": "ibw",
@@ -2854,7 +2850,7 @@
     "img/7f3cea9db3ed/11.jpg",
     "img/7f3cea9db3ed/12.jpg"
    ],
-   "photos_checked": 6,
+   "photos_checked": 8,
    "plans": [
     "img/7f3cea9db3ed/grundriss-01.gif"
    ],
@@ -2928,7 +2924,8 @@
    "via": "mail",
    "photos_kept": true,
    "reply": "absage",
-   "reply_at": "2026-12-02T17:05:32Z"
+   "reply_at": "2026-12-02T17:05:32Z",
+   "photo_tries": 0
   },
   "ibw-24906": {
    "source": "ibw",
@@ -3016,7 +3013,8 @@
    "requested": "gesendet",
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T09:17:26Z",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 1
   },
   "https://www.wbm.de/wohnungen-berlin/angebote/details/?tx_openimmo_immobilie%5Baction%5D=show&tx_openimmo_immobilie%5Bcontroller%5D=Immobilie&tx_openimmo_immobilie%5Bimmobilie%5D=79125&cHash=f7ee2c0f923528286ae40f5664c1e1f6": {
    "source": "wbm",
@@ -7267,7 +7265,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-03T15:20:42Z",
+ "updated": "2026-12-03T15:22:55Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7332,7 +7330,7 @@
    "chars": 2325
   }
  ],
- "last_auto": "2026-12-03T15:20:42Z",
+ "last_auto": "2026-12-03T15:22:55Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
