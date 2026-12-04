@@ -7462,86 +7462,9 @@
     ]
    },
    "online_since": "2026-12-04T13:04:06Z"
-  },
-  "ibw-25281": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00474-0508-0100",
-   "title": "Einkommensgrenzen beachten...",
-   "address": "Ostseestraße 101, 10409 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796394244-uclYnoxA4p.webp?q=80&w=900&fm=jpg"
-   ],
-   "rooms": 2,
-   "price": 795.52,
-   "cold": 539.52,
-   "size": 58.32,
-   "floor": 2,
-   "levels": 5,
-   "year": 1953,
-   "stars": 4,
-   "why": "58.32 m², zur Arbeit (Luftlinie) Kreuzberg ~5.0 km, Hohenschönhausen ~4.0 km, Kiez mittel (86 Lokale/Läden), Park nah, 0,7 km außerhalb S-Bahn-Ring, 2. Etage, Baujahr 1953",
-   "points": 71,
-   "parts": {
-    "Kosten": [
-     16.4,
-     20
-    ],
-    "Kiez": [
-     10.6,
-     16
-    ],
-    "Lage": [
-     4.5,
-     8
-    ],
-    "Zentrum": [
-     8.4,
-     10
-    ],
-    "ÖPNV": [
-     2.4,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     3.2,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.7,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-04T14:24:04Z",
-   "coord": [
-    52.54716908,
-    13.44171269
-   ],
-   "photo_tries": 1
   }
  },
- "updated": "2026-12-04T14:26:14Z",
+ "updated": "2026-12-04T14:28:20Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7606,7 +7529,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T14:26:14Z",
+ "last_auto": "2026-12-04T14:28:20Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
