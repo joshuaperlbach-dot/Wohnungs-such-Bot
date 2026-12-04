@@ -7121,9 +7121,86 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-03T17:43:35Z",
    "photos_kept": true
+  },
+  "ibw-25241": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-63818-0062-0905.html",
+   "title": "Wald- und Wassernähe",
+   "address": "Müggelschlößchenweg 36, 12559 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796368925-REQ1fNpfdr.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 512.93,
+   "cold": 346.08,
+   "size": 46.61,
+   "floor": 9,
+   "levels": 21,
+   "year": 1982,
+   "stars": 2,
+   "why": "46.61 m², zur Arbeit (Luftlinie) Kreuzberg ~14.3 km, Hohenschönhausen ~13.9 km, Kiez wenig los (8 Lokale/Läden), Park nah, 10,4 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 9. Etage, Baujahr 1982, Hochhaus (21 Etagen)",
+   "points": 42,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     3.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T07:22:05Z",
+   "coord": [
+    52.44134524,
+    13.60038615
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-04T07:22:49Z",
+ "updated": "2026-12-04T07:24:50Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7188,7 +7265,7 @@
    "chars": 2777
   }
  ],
- "last_auto": "2026-12-04T07:22:49Z",
+ "last_auto": "2026-12-04T07:24:50Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
