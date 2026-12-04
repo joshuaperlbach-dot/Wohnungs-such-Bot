@@ -7632,9 +7632,97 @@
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00281-0101-0036/gewobag_b805a44a-14a2-4cd0-842c-ead1431a39b4.gif"
    ]
+  },
+  "ibw-25290": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-66223-0136-0101.html",
+   "title": "2 Zimmer Wohnung mit Balkon an der Spree",
+   "address": "Gartenstraße 51, 12557 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7188-degewo_1452cced-2027-44d6-89f2-1e01db282ef1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/6/8/csm_7188-degewo_9c5a4710-3c80-496e-9d08-d75726710f54_2b43882b87.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7188-degewo_524b85d8-c197-4510-ab2d-dde66a9dccfa.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7188-degewo_a2c81188-2ec8-4d68-b347-276b4a8fe99f.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7188-degewo_d49ce482-e29a-4f46-976f-d2196b0f42c9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7188-degewo_fc52f2ef-cd83-41ec-912b-6b581c690eb0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7188-degewo_a0f3fd56-39b4-47e2-bc11-1e0ad3e604d4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7188-degewo_04bc928a-5b19-4973-b50c-e1bfe361cb3a.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7188-degewo_9fa2ab82-2a19-4cd3-aff1-4c306d6e88f5.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/a/3/csm_7188-degewo_9e249f83-dede-4457-94b0-f1aa386ba35f_b90928e7c9.jpg"
+   ],
+   "rooms": 2,
+   "price": 526.46,
+   "cold": 357.31,
+   "size": 46.47,
+   "floor": 1,
+   "levels": 5,
+   "year": 1988,
+   "stars": 2,
+   "why": "46.47 m², zur Arbeit (Luftlinie) Kreuzberg ~13.0 km, Hohenschönhausen ~13.2 km, Kiez wenig los (33 Lokale/Läden), Park nah, 9,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1988",
+   "points": 56,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     6.5,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     3.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T15:40:05Z",
+   "coord": [
+    52.44033365,
+    13.57654151
+   ]
   }
  },
- "updated": "2026-12-04T15:40:25Z",
+ "updated": "2026-12-04T15:42:33Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7699,7 +7787,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T15:40:25Z",
+ "last_auto": "2026-12-04T15:42:33Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
