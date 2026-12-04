@@ -7299,9 +7299,95 @@
     52.57288142,
     13.50679173
    ]
+  },
+  "ibw-25247": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14555-262.html?t=ibw",
+   "title": "2-Zimmer-Wohnung ohne WBS ",
+   "address": "Im Lindenhof 28, 10365 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/1/2/csm_f8b117e9985aa656f33b3a1b6e053615_0346e5e4ed.webp",
+    "https://www.howoge.de/fileadmin/_processed_/1/2/csm_ffa2ee92fe3f53fcaa353cec0358822a_26c95a5009.webp",
+    "https://www.howoge.de/fileadmin/_processed_/8/9/csm_2759a09b23a137297b5585a46661e162_105a2934d4.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/3/5/csm_9f4776c4e06cd2ad708c85b5a908d1ae_89d9ee1734.webp",
+    "https://www.howoge.de/fileadmin/_processed_/f/b/csm_70bad67043aa742c9a102deee8ce5e90_4190354dd4.webp"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/c/3/csm_27e801f52d81e4818f43a490962cc9ae_37d5b78228.webp"
+   ],
+   "rooms": 2,
+   "price": 950.0,
+   "cold": 750.0,
+   "size": 50.0,
+   "floor": 1,
+   "levels": 5,
+   "year": 2018,
+   "stars": 2,
+   "why": "50 m², zur Arbeit (Luftlinie) Kreuzberg ~6.4 km, Hohenschönhausen ~3.7 km, Kiez wenig los (0 Lokale/Läden), Park nah, 2,3 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 1. Etage, Baujahr 2018",
+   "points": 45,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     3.3,
+     8
+    ],
+    "Zentrum": [
+     4.9,
+     10
+    ],
+    "ÖPNV": [
+     0.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     4.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T09:08:07Z",
+   "coord": [
+    52.51724182,
+    13.50888039
+   ]
   }
  },
- "updated": "2026-12-04T09:09:38Z",
+ "updated": "2026-12-04T09:11:47Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7366,7 +7452,7 @@
    "chars": 2777
   }
  ],
- "last_auto": "2026-12-04T09:09:38Z",
+ "last_auto": "2026-12-04T09:11:47Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
