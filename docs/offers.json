@@ -7547,9 +7547,86 @@
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0703-0183/gewobag_f0e5ad93-3809-4b10-af9b-c66eee6010f6.gif"
    ]
+  },
+  "ibw-25284": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00281-0101-0036",
+   "title": "Singlewohnung ohne WBS...",
+   "address": "Einsteinstraße 4A, 10409 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796396285-HlSGgrnsTO.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 1,
+   "price": 546.5,
+   "cold": 349.5,
+   "size": 36.27,
+   "floor": 2,
+   "levels": 6,
+   "year": 1986,
+   "stars": 3,
+   "why": "36.27 m², zur Arbeit (Luftlinie) Kreuzberg ~4.4 km, Hohenschönhausen ~3.8 km, Kiez wenig los (34 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 2. Etage, Baujahr 1986",
+   "points": 66,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     6.6,
+     16
+    ],
+    "Lage": [
+     5.1,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     2.8,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.4,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T14:58:05Z",
+   "coord": [
+    52.53972801,
+    13.44619005
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-04T14:58:44Z",
+ "updated": "2026-12-04T15:00:54Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7614,7 +7691,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T14:58:44Z",
+ "last_auto": "2026-12-04T15:00:54Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
