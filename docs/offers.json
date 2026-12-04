@@ -7397,9 +7397,92 @@
     52.48934555,
     13.51427779
    ]
+  },
+  "ibw-25267": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-26761-11.html?t=ibw",
+   "title": "Gepflegte Wohnung am grünen Park",
+   "address": "Traberweg 40, 10318 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/b/5/csm_6c6909563fba25228bc379250cdcbf6f_4646c4e9b7.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/f/e/csm_8cfa4b765f1ba149b6eb166fa13fd9ce_59b29ec9ef.webp"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/d/a/csm_2d98483fe5faaef08e372b17e2609038_9700d49518.webp"
+   ],
+   "rooms": 2,
+   "price": 895.0,
+   "cold": 712.34,
+   "size": 55.16,
+   "floor": 3,
+   "levels": 3,
+   "year": 1937,
+   "stars": 2,
+   "why": "55.16 m², zur Arbeit (Luftlinie) Kreuzberg ~7.4 km, Hohenschönhausen ~7.9 km, Kiez wenig los (13 Lokale/Läden), Park nah, 4,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 3. Etage, Baujahr 1937",
+   "points": 47,
+   "parts": {
+    "Kosten": [
+     6.6,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.6,
+     8
+    ],
+    "Zentrum": [
+     1.1,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.8,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T11:51:05Z",
+   "coord": [
+    52.48002621,
+    13.51729213
+   ]
   }
  },
- "updated": "2026-12-04T11:52:02Z",
+ "updated": "2026-12-04T11:54:10Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7464,7 +7547,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T11:52:02Z",
+ "last_auto": "2026-12-04T11:54:10Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
