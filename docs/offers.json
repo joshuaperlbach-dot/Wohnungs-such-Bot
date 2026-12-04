@@ -7630,9 +7630,95 @@
     52.44033365,
     13.57654151
    ]
+  },
+  "ibw-25292": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-60910-0103-0402.html",
+   "title": "Geräumige 3-Zimmerwohnung in Köpenick ab sofort frei",
+   "address": "Grüne Trift 12, 12557 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7190-degewo_0d0effe1-05f8-4ebe-be7a-3534212e339b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7190-degewo_57e1f426-131c-460a-bd09-f95db7fcce7d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7190-degewo_779bef99-0a1a-45b6-9116-e7ca137fcf08.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7190-degewo_2cd95e73-cc66-42d8-bd12-80a5da1b1ee5.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7190-degewo_17f36732-ab3c-4c26-9de4-661454718963.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7190-degewo_b0bd892a-400e-49c7-818d-fb1273319b76.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7190-degewo_fe945568-0ca1-439e-87e1-5acfd0dc0772.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/4/b/csm_7190-degewo_064d5c00-d2e9-4121-a4ba-15c2fa8b7d28_6052aaef05.jpg"
+   ],
+   "rooms": 3,
+   "price": 704.88,
+   "cold": 482.42,
+   "size": 70.85,
+   "floor": 4,
+   "levels": 6,
+   "year": 1987,
+   "stars": 2,
+   "why": "70.85 m², zur Arbeit (Luftlinie) Kreuzberg ~13.6 km, Hohenschönhausen ~13.6 km, Kiez wenig los (20 Lokale/Läden), Park nah, 9,6 km außerhalb S-Bahn-Ring (weit draußen), 4. Etage, Baujahr 1987",
+   "points": 52,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     4.4,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T15:59:05Z",
+   "coord": [
+    52.43991201,
+    13.58663741
+   ]
   }
  },
- "updated": "2026-12-04T16:00:38Z",
+ "updated": "2026-12-04T16:02:49Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7697,7 +7783,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T16:00:38Z",
+ "last_auto": "2026-12-04T16:02:49Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
