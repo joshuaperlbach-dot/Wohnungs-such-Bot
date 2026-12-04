@@ -2417,87 +2417,6 @@
    "confirm": "formular",
    "photos_kept": true
   },
-  "ibw-24904": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-13287-54.html?t=ibw",
-   "title": "schöne kleine 2- Zimmerwohnung ohne WBS über den Dächern Berlin. ",
-   "address": "Grevesmühlener Straße 32, 13059 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1795767968-9E7iyomN2X.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": 8,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/4/9/csm_7fae7eb5447c7e8b313e2e63ecd1384c_819c458405.webp"
-   ],
-   "rooms": 2,
-   "price": 590.23,
-   "cold": 386.93,
-   "size": 47.47,
-   "floor": 7,
-   "levels": 11,
-   "year": 1989,
-   "stars": 2,
-   "why": "47.47 m², ~2.5 km zur Arbeit (Luftlinie), Kiez wenig los (34 Lokale/Läden), Park nah, 6,1 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 7. Etage, Baujahr 1989, Hochhaus (11 Etagen)",
-   "points": 61,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     6.6,
-     16
-    ],
-    "Lage": [
-     7.4,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     3.6,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-27T08:26:08Z",
-   "coord": [
-    52.56908958,
-    13.5185009
-   ],
-   "photo_tries": 10
-  },
   "ibw-24905": {
    "source": "ibw",
    "company": "gewobag",
@@ -7298,7 +7217,7 @@
    ]
   }
  },
- "updated": "2026-12-04T08:25:23Z",
+ "updated": "2026-12-04T08:27:25Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7363,7 +7282,7 @@
    "chars": 2777
   }
  ],
- "last_auto": "2026-12-04T08:25:23Z",
+ "last_auto": "2026-12-04T08:27:25Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
