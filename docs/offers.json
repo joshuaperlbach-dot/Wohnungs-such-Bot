@@ -7232,9 +7232,86 @@
     52.53696988,
     13.43449122
    ]
+  },
+  "ibw-25264": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-71803-0024-0203.html",
+   "title": "Nachmieter zum 01.01.2027 gesucht",
+   "address": "Löbauer Weg 6, 12587 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796384824-5QOdxMYVfr.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 673.0,
+   "cold": 454.65,
+   "size": 51.99,
+   "floor": 2,
+   "levels": 3,
+   "year": 1957,
+   "stars": 2,
+   "why": "51.99 m², zur Arbeit (Luftlinie) Kreuzberg ~14.5 km, Hohenschönhausen ~13.0 km, Kiez wenig los (3 Lokale/Läden), Park nah, 10,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 2. Etage, Baujahr 1957",
+   "points": 55,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     4.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T11:47:04Z",
+   "coord": [
+    52.45575016,
+    13.61412975
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-04T11:47:55Z",
+ "updated": "2026-12-04T11:49:58Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7299,7 +7376,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T11:47:55Z",
+ "last_auto": "2026-12-04T11:49:58Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
