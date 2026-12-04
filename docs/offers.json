@@ -7319,7 +7319,7 @@
    ]
   }
  },
- "updated": "2026-12-04T11:33:10Z",
+ "updated": "2026-12-04T11:35:35Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7384,7 +7384,7 @@
    "chars": 2777
   }
  ],
- "last_auto": "2026-12-04T11:33:10Z",
+ "last_auto": "2026-12-04T11:35:35Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -10605,6 +10605,94 @@
    "dream": 62,
    "why_not": [
     "Tempelhof-Schöneberg"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25263": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-26305-9.html?t=ibw",
+   "title": "2-Zimmer-Wohnung im Herzen von Karlshorst",
+   "address": "Dönhoffstraße 29, 10318 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796383987-NqgTYEGtZG.webp?q=80&w=900&fm=jpg",
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/4/a/csm_18d4c95f3c9591464d120cf96af0c137_8135e8b6ed.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/2/7/csm_88c5e8d882672dd6bf8ce7b23ce0125f_274344ca3c.webp"
+   ],
+   "rooms": 2,
+   "price": 994.0,
+   "cold": 775.16,
+   "size": 68.55,
+   "floor": 3,
+   "levels": 3,
+   "year": 1909,
+   "stars": 2,
+   "why": "68.55 m², zur Arbeit (Luftlinie) Kreuzberg ~7.4 km, Hohenschönhausen ~7.4 km, Kiez wenig los (55 Lokale/Läden), 4,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 3. Etage, Baujahr 1909",
+   "points": 50,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     7.1,
+     16
+    ],
+    "Lage": [
+     0.8,
+     8
+    ],
+    "Zentrum": [
+     1.1,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     9.6,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T11:33:07.000000Z",
+   "coord": [
+    52.48424945,
+    13.5200805
+   ],
+   "dream": 62,
+   "why_not": [
+    "994 € warm"
    ],
    "dream_checked": true
   }
