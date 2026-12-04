@@ -7130,7 +7130,14 @@
    "address": "Müggelschlößchenweg 36, 12559 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796368925-REQ1fNpfdr.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_3551cf32-ad05-46f0-b415-13644a696009.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_7bde2ffa-7a84-4f1f-90af-74de790e4f8b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_5b582a91-1f40-4477-a52e-91bb3f58d8c6.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_b5ddabf5-12e8-4945-bfb2-bfc7382c29cb.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_2455df0a-c329-40a7-9ace-85b1197a3d62.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_69b154f2-2971-4a39-888a-a7976dcbfe59.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_ce5a0fb0-fdad-4996-975f-7cbf68b68ece.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_54efa40f-fce6-4ccd-b395-e236a0de11b9.jpg"
    ],
    "rooms": 2,
    "price": 512.93,
@@ -7197,10 +7204,14 @@
     52.44134524,
     13.60038615
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 8,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/e/csm_7177-degewo_1fff9988-09fc-4f99-99ad-9e006b7c819c_5267c3667b.jpg"
+   ]
   }
  },
- "updated": "2026-12-04T07:24:50Z",
+ "updated": "2026-12-04T07:27:01Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7265,7 +7276,7 @@
    "chars": 2777
   }
  ],
- "last_auto": "2026-12-04T07:24:50Z",
+ "last_auto": "2026-12-04T07:27:01Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
