@@ -7317,9 +7317,90 @@
     52.51724182,
     13.50888039
    ]
+  },
+  "ibw-25254": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00329-0103-0013",
+   "title": "2 Zimmerwohnung im Seitenflügel sucht neuen Mieter ab sofort!",
+   "address": "Greifswalder Straße 50, 10405 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796379963-S0oIL7KdHz.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00329-0103-0013/gewobag_ee537848-2ef6-4d1a-8f4a-2e856621239d.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00329-0103-0013/gewobag_ea10874e-23d5-4484-9313-d2892333aac6.gif"
+   ],
+   "rooms": 2,
+   "price": 625.85,
+   "cold": 508.85,
+   "size": 53.79,
+   "floor": 1,
+   "levels": 5,
+   "year": 1890,
+   "stars": 4,
+   "why": "53.79 m², zur Arbeit (Luftlinie) Kreuzberg ~3.8 km, Hohenschönhausen ~4.7 km, Kiez mittel (109 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, 1. Etage, Baujahr 1890",
+   "points": 81,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     11.6,
+     16
+    ],
+    "Lage": [
+     5.2,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T10:26:04Z",
+   "coord": [
+    52.53696988,
+    13.43449122
+   ]
   }
  },
- "updated": "2026-12-04T10:26:52Z",
+ "updated": "2026-12-04T10:28:58Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7384,7 +7465,7 @@
    "chars": 2777
   }
  ],
- "last_auto": "2026-12-04T10:26:52Z",
+ "last_auto": "2026-12-04T10:28:58Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
