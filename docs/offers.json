@@ -7462,9 +7462,86 @@
     ]
    },
    "online_since": "2026-12-04T13:04:06Z"
+  },
+  "ibw-25283": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00262-0703-0183",
+   "title": "Vorfristig zum 01.01.2026... 2 Zimmer ohne WBS",
+   "address": "Hosemannstraße 4, 10409 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796395625-j1ag5XquuY.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 731.6,
+   "cold": 483.6,
+   "size": 54.01,
+   "floor": 3,
+   "levels": 4,
+   "year": 1930,
+   "stars": 4,
+   "why": "54.01 m², zur Arbeit (Luftlinie) Kreuzberg ~4.5 km, Hohenschönhausen ~4.4 km, Kiez mittel (101 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 3. Etage, Baujahr 1930",
+   "points": 84,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     11.3,
+     16
+    ],
+    "Lage": [
+     4.7,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     2.2,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T14:47:05Z",
+   "coord": [
+    52.54319632,
+    13.4353993
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-04T14:48:37Z",
+ "updated": "2026-12-04T14:50:39Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7529,7 +7606,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T14:48:37Z",
+ "last_auto": "2026-12-04T14:50:39Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
