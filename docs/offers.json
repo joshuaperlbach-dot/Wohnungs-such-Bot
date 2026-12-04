@@ -1,102 +1,5 @@
 {
  "offers": {
-  "ibw-23870": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1150-00268-0013-8222.html",
-   "title": "Altbau-Wohnung im angesagten Moabit",
-   "address": "Lübecker Straße 14, 10559 Berlin",
-   "bezirk": "Mitte",
-   "images": [
-    "img/e2e760314915/01.jpg",
-    "img/e2e760314915/02.jpg",
-    "img/e2e760314915/03.jpg",
-    "img/e2e760314915/04.jpg",
-    "img/e2e760314915/05.jpg",
-    "img/e2e760314915/06.jpg",
-    "img/e2e760314915/07.jpg",
-    "img/e2e760314915/08.jpg",
-    "img/e2e760314915/09.jpg",
-    "img/e2e760314915/10.jpg",
-    "img/e2e760314915/11.jpg",
-    "img/e2e760314915/12.jpg",
-    "img/e2e760314915/13.jpg",
-    "img/e2e760314915/14.jpg",
-    "img/e2e760314915/15.jpg"
-   ],
-   "photos_checked": 8,
-   "rooms": 1,
-   "price": 734.08,
-   "cold": 585.49,
-   "size": 43.45,
-   "floor": 2,
-   "levels": 5,
-   "year": 1886,
-   "stars": 3,
-   "why": "43.45 m², ~5.2 km zur Arbeit (Luftlinie), Kiez lebendig (214 Lokale/Läden), Ringbahn mittel, 2. Etage, Baujahr 1886",
-   "points": 69,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     12.9,
-     16
-    ],
-    "Lage": [
-     4.7,
-     10
-    ],
-    "Ringbahn": [
-     3.0,
-     6
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     2.1,
-     3
-    ],
-    "Baujahr": [
-     9.0,
-     9
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     2.4,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     6
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-04T13:55:03Z",
-   "requested": "gesendet",
-   "requested_at": "2026-11-04T17:50:42Z",
-   "confirm": "formular",
-   "photo_tries": 0,
-   "reply": "absage",
-   "reply_at": "2026-11-16T08:32:49Z",
-   "photos_kept": true,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/9/d/csm_5940-degewo_1365788b-78cd-407a-8054-4818c418306e_e7d9a6317a.jpg"
-   ]
-  },
   "ibw-23885": {
    "source": "ibw",
    "company": "gewobag",
@@ -7561,7 +7464,7 @@
    "online_since": "2026-12-04T13:04:06Z"
   }
  },
- "updated": "2026-12-04T13:53:42Z",
+ "updated": "2026-12-04T13:55:44Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7626,7 +7529,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T13:53:42Z",
+ "last_auto": "2026-12-04T13:55:44Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
