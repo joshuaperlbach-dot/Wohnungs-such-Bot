@@ -6944,7 +6944,9 @@
    "photos_kept": true,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6140_GE_001_MO_00010_GR01_1001_6140_00010.jpg.jpg"
-   ]
+   ],
+   "reply": "absage",
+   "reply_at": "2026-12-04T06:24:20Z"
   },
   "ibw-25234": {
    "source": "ibw",
@@ -7121,16 +7123,10 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-04T06:23:56Z",
+ "updated": "2026-12-04T06:25:58Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-02T16:23:16Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1912
-  },
   {
    "at": "2026-12-02T16:34:12Z",
    "kind": "eingang",
@@ -7184,9 +7180,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 1913
+  },
+  {
+   "at": "2026-12-04T06:24:20Z",
+   "kind": "absage",
+   "matched": true,
+   "chars": 2777
   }
  ],
- "last_auto": "2026-12-04T06:23:56Z",
+ "last_auto": "2026-12-04T06:25:58Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
