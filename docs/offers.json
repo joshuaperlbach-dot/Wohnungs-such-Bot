@@ -7556,7 +7556,11 @@
    "address": "Einsteinstraße 4A, 10409 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796396285-HlSGgrnsTO.webp?q=80&w=900&fm=jpg"
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00281-0101-0036/gewobag_568ceb44-4137-4a36-b778-9fb7dbe4f771.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00281-0101-0036/gewobag_70249460-b8c3-4039-9496-8a7c3697e457.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00281-0101-0036/gewobag_b9b291ab-c313-4615-9d70-8dd60ebc9185.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00281-0101-0036/gewobag_4e91a582-875a-478b-ae20-a9f0ec02753e.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00281-0101-0036/gewobag_fe202536-a40f-46ed-bf91-4a881185ca32.jpg"
    ],
    "rooms": 1,
    "price": 546.5,
@@ -7623,10 +7627,14 @@
     52.53972801,
     13.44619005
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 8,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00281-0101-0036/gewobag_b805a44a-14a2-4cd0-842c-ead1431a39b4.gif"
+   ]
   }
  },
- "updated": "2026-12-04T15:00:54Z",
+ "updated": "2026-12-04T15:02:55Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7691,7 +7699,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T15:00:54Z",
+ "last_auto": "2026-12-04T15:02:55Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
