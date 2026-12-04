@@ -7241,7 +7241,8 @@
    "address": "Löbauer Weg 6, 12587 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796384824-5QOdxMYVfr.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796384824-5QOdxMYVfr.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7183-degewo_9b15a6dd-c983-45d0-8de4-c517c86225f1.jpg"
    ],
    "rooms": 2,
    "price": 673.0,
@@ -7308,10 +7309,97 @@
     52.45575016,
     13.61412975
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 8,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/0/csm_7183-degewo_ac743451-b0b1-4e59-8109-d8fc9565a257_7dc71014e1.jpg"
+   ]
+  },
+  "ibw-25265": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-26314-10.html?t=ibw",
+   "title": "Pärchenwohnung in gepflegter Anlage",
+   "address": "Odinstraße 12, 10318 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/c/3/csm_b91986f83cd4ae564deeff713576bfb8_dbc189afc1.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/5/b/csm_48aade12786bf62deb743fad958dc1b6_f267790072.webp"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/f/a/csm_051a30bb41b8768a5dac9012685f590f_5c58fcce75.webp"
+   ],
+   "rooms": 2,
+   "price": 825.0,
+   "cold": 618.66,
+   "size": 57.39,
+   "floor": 2,
+   "levels": 3,
+   "year": 1933,
+   "stars": 2,
+   "why": "57.39 m², zur Arbeit (Luftlinie) Kreuzberg ~6.9 km, Hohenschönhausen ~6.8 km, Kiez wenig los (2 Lokale/Läden), Park nah, 3,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 2. Etage, Baujahr 1933",
+   "points": 59,
+   "parts": {
+    "Kosten": [
+     14.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     1.5,
+     8
+    ],
+    "Zentrum": [
+     2.4,
+     10
+    ],
+    "ÖPNV": [
+     1.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T11:49:06Z",
+   "coord": [
+    52.48934555,
+    13.51427779
+   ]
   }
  },
- "updated": "2026-12-04T11:49:58Z",
+ "updated": "2026-12-04T11:52:02Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7376,7 +7464,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T11:49:58Z",
+ "last_auto": "2026-12-04T11:52:02Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
