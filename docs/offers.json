@@ -1,95 +1,5 @@
 {
  "offers": {
-  "ibw-23885": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02520-0407-0249",
-   "title": "Wohnung mit Balkon in Alt-Hohenschönhausen neu zu vermieten",
-   "address": "Simon-Bolivar-Straße 13, 13055 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/17cc76767ccd/01.jpg",
-    "img/17cc76767ccd/02.jpg",
-    "img/17cc76767ccd/03.jpg",
-    "img/17cc76767ccd/04.jpg",
-    "img/17cc76767ccd/05.jpg",
-    "img/17cc76767ccd/06.jpg",
-    "img/17cc76767ccd/07.jpg",
-    "img/17cc76767ccd/08.jpg",
-    "img/17cc76767ccd/09.jpg",
-    "img/17cc76767ccd/10.jpg",
-    "img/17cc76767ccd/11.jpg"
-   ],
-   "photos_checked": 8,
-   "rooms": 2,
-   "price": 574.68,
-   "cold": 412.68,
-   "size": 39.49,
-   "floor": 2,
-   "levels": 4,
-   "year": 1933,
-   "stars": 3,
-   "why": "39.49 m², ~6.4 km zur Arbeit (Luftlinie), Kiez wenig los (27 Lokale/Läden), Park nah, Ringbahn weit, Balkon/Terrasse, 2. Etage, Baujahr 1933",
-   "points": 62,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     5.6,
-     16
-    ],
-    "Lage": [
-     2.6,
-     10
-    ],
-    "Ringbahn": [
-     0.0,
-     6
-    ],
-    "ÖPNV": [
-     0.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     9.0,
-     9
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     1.3,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     6.0,
-     6
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-04T15:50:06Z",
-   "requested": "gesendet",
-   "requested_at": "2026-11-04T17:40:36Z",
-   "via": "mail",
-   "photo_tries": 12,
-   "reply": "absage",
-   "reply_at": "2026-11-10T16:50:41Z",
-   "photos_kept": true
-  },
   "ibw-23894": {
    "source": "ibw",
    "company": "gewobag",
@@ -7722,7 +7632,7 @@
    ]
   }
  },
- "updated": "2026-12-04T15:48:39Z",
+ "updated": "2026-12-04T15:50:40Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7787,7 +7697,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T15:48:39Z",
+ "last_auto": "2026-12-04T15:50:40Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
