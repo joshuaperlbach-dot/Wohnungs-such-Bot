@@ -7480,9 +7480,86 @@
     52.48002621,
     13.51729213
    ]
+  },
+  "ibw-25269": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00168-0603-0272",
+   "title": "Einkommensgrenzen beachten…",
+   "address": "Prenzlauer Allee 124, 10409 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796387585-MfZ18ayzad.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2.5,
+   "price": 702.3,
+   "cold": 471.3,
+   "size": 57.05,
+   "floor": 0,
+   "levels": 5,
+   "year": 1960,
+   "stars": 4,
+   "why": "57.05 m², zur Arbeit (Luftlinie) Kreuzberg ~5.0 km, Hohenschönhausen ~4.7 km, Kiez mittel (92 Lokale/Läden), Park nah, 0,5 km außerhalb S-Bahn-Ring, EG, Baujahr 1960",
+   "points": 73,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     10.9,
+     16
+    ],
+    "Lage": [
+     4.1,
+     8
+    ],
+    "Zentrum": [
+     8.8,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T12:33:05Z",
+   "coord": [
+    52.54939755,
+    13.4298986
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-04T12:33:22Z",
+ "updated": "2026-12-04T12:35:23Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7547,7 +7624,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T12:33:22Z",
+ "last_auto": "2026-12-04T12:35:23Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
