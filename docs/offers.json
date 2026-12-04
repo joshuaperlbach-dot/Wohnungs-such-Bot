@@ -1,94 +1,5 @@
 {
  "offers": {
-  "ibw-23894": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00349-0103-0026",
-   "title": "2 Zimmer in ruhiger Lage im Quergebäude",
-   "address": "Kopenhagener Straße 73, 10437 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "img/69c4c666d4e6/01.jpg",
-    "img/69c4c666d4e6/02.jpg",
-    "img/69c4c666d4e6/03.jpg",
-    "img/69c4c666d4e6/04.jpg",
-    "img/69c4c666d4e6/05.jpg",
-    "img/69c4c666d4e6/06.jpg",
-    "img/69c4c666d4e6/07.jpg"
-   ],
-   "photos_checked": 8,
-   "rooms": 2,
-   "price": 691.77,
-   "cold": 529.77,
-   "size": 49.96,
-   "floor": 2,
-   "levels": 5,
-   "year": 1903,
-   "stars": 4,
-   "why": "49.96 m², ~5.0 km zur Arbeit (Luftlinie), Kiez lebendig (377 Lokale/Läden), Park nah, Ringbahn nah, 2. Etage, Baujahr 1903",
-   "points": 82,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     16.0,
-     16
-    ],
-    "Lage": [
-     5.0,
-     10
-    ],
-    "Ringbahn": [
-     6.0,
-     6
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     9.0,
-     9
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     4.3,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     6
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-04T16:57:04Z",
-   "requested": "gesendet",
-   "requested_at": "2026-11-04T17:28:36Z",
-   "via": "mail",
-   "photo_tries": 10,
-   "photos_kept": true,
-   "reply": "absage",
-   "reply_at": "2026-11-19T12:13:23Z",
-   "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00349-0103-0026/gewobag_d0d19120-6cae-45c7-882c-de493aa75a22.gif"
-   ]
-  },
   "https://www.wbm.de/wohnungen-berlin/angebote/details/2-zimmer-wohnung-in-friedrichshain-naehe-ostbahnhof/": {
    "source": "wbm",
    "company": "wbm",
@@ -7718,7 +7629,7 @@
    ]
   }
  },
- "updated": "2026-12-04T16:55:50Z",
+ "updated": "2026-12-04T16:57:49Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7783,7 +7694,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T16:55:50Z",
+ "last_auto": "2026-12-04T16:57:49Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
