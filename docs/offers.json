@@ -7209,9 +7209,96 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/e/csm_7177-degewo_1fff9988-09fc-4f99-99ad-9e006b7c819c_5267c3667b.jpg"
    ]
+  },
+  "ibw-25242": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-64203-0007-0301.html",
+   "title": "Schöne Familienwohnung muss nur noch \"geschminkt\" werden",
+   "address": "Pablo-Neruda-Straße 21, 12559 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7180-degewo_b1f5c1be-66bf-482e-b792-4e2167202639.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7180-degewo_ad203b2e-e4d1-4175-81ef-84f163b47f8d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7180-degewo_b235c5b2-1426-41ef-b85f-12cf2b255fa3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7180-degewo_f97810af-5720-4f25-85a5-d6caf9d5caf1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7180-degewo_f5568201-cb6a-43eb-97c6-6432ed5c49e7.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7180-degewo_25a65224-7e4c-40b3-98d1-94175acdd487.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7180-degewo_bdc31272-d484-4abc-bfcd-b5a6c26614e9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7180-degewo_357a53c5-88e8-4e09-b756-146db0db6fc2.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/6/csm_7180-degewo_7ecf2b68-82fe-4e5e-b16c-17566beafc0a_607959479d.jpg"
+   ],
+   "rooms": 3,
+   "price": 893.93,
+   "cold": 692.63,
+   "size": 75.68,
+   "floor": 3,
+   "levels": 10,
+   "year": 1972,
+   "stars": 2,
+   "why": "75.68 m², zur Arbeit (Luftlinie) Kreuzberg ~13.7 km, Hohenschönhausen ~13.5 km, Kiez wenig los (22 Lokale/Läden), Park nah, 9,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 1972, Hochhaus (10 Etagen)",
+   "points": 45,
+   "parts": {
+    "Kosten": [
+     6.7,
+     20
+    ],
+    "Kiez": [
+     4.8,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T07:35:03Z",
+   "coord": [
+    52.44150067,
+    13.59015941
+   ]
   }
  },
- "updated": "2026-12-04T07:34:58Z",
+ "updated": "2026-12-04T07:37:02Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7276,7 +7363,7 @@
    "chars": 2777
   }
  ],
- "last_auto": "2026-12-04T07:34:58Z",
+ "last_auto": "2026-12-04T07:37:02Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
