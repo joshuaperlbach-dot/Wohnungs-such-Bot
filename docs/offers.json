@@ -7464,7 +7464,7 @@
    "online_since": "2026-12-04T13:04:06Z"
   }
  },
- "updated": "2026-12-04T14:38:28Z",
+ "updated": "2026-12-04T14:40:31Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7529,11 +7529,102 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T14:38:28Z",
+ "last_auto": "2026-12-04T14:40:31Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
  "dream": {
+  "ibw-25282": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00104-0101-0006",
+   "title": "2 Zimmer mit Durchgangszimmer… Ohne WBS…",
+   "address": "Schliemannstraße 24, 10437 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796395084-eAQNO4xzbX.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00104-0101-0006/gewobag_3de065da-5754-442c-8ccd-e3d13e18a2b2.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00104-0101-0006/gewobag_a931f656-cc0e-48b3-8f68-fccdf0abb25d.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00104-0101-0006/gewobag_cb2fc2e5-a3a6-414f-b434-b114618e1449.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00104-0101-0006/gewobag_e7ea5912-66b9-40e2-add4-a2086f2271f2.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00104-0101-0006/gewobag_7e1cac77-b627-4989-b29f-5edb3acae8f0.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00104-0101-0006/gewobag_4c091fef-c4c5-45c2-9189-4b0051860578.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00104-0101-0006/gewobag_da8c1c74-3e4d-443e-a1c6-cf1d8a5f2cec.gif"
+   ],
+   "rooms": 2,
+   "price": 1049.79,
+   "cold": 846.79,
+   "size": 60.52,
+   "floor": 3,
+   "levels": 5,
+   "year": 1896,
+   "stars": 4,
+   "why": "60.52 m², zur Arbeit (Luftlinie) Kreuzberg ~4.5 km, Hohenschönhausen ~5.4 km, Kiez lebendig (352 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 3. Etage, Baujahr 1896",
+   "points": 70,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     16.0,
+     16
+    ],
+    "Lage": [
+     4.3,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     2.2,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     7.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T14:38:04.000000Z",
+   "coord": [
+    52.54490744,
+    13.42120146
+   ],
+   "dream": 88,
+   "why_not": [
+    "1050 € warm"
+   ],
+   "dream_checked": true
+  },
   "ibw-25040": {
    "source": "ibw",
    "company": "howoge",
