@@ -7632,9 +7632,86 @@
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00281-0101-0036/gewobag_b805a44a-14a2-4cd0-842c-ead1431a39b4.gif"
    ]
+  },
+  "ibw-25287": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00254-0106-0076",
+   "title": "Einkommensgrenzen beachten...",
+   "address": "Ostseestraße 122, 10409 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796397724-JAZEZ5x3fx.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 799.01,
+   "cold": 554.72,
+   "size": 56.22,
+   "floor": 4,
+   "levels": 5,
+   "year": 1930,
+   "stars": 4,
+   "why": "56.22 m², zur Arbeit (Luftlinie) Kreuzberg ~4.9 km, Hohenschönhausen ~3.9 km, Kiez mittel (95 Lokale/Läden), Park nah, 0,7 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1930",
+   "points": 77,
+   "parts": {
+    "Kosten": [
+     16.1,
+     20
+    ],
+    "Kiez": [
+     11.0,
+     16
+    ],
+    "Lage": [
+     4.6,
+     8
+    ],
+    "Zentrum": [
+     8.5,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T15:22:04Z",
+   "coord": [
+    52.54565254,
+    13.44325651
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-04T15:23:08Z",
+ "updated": "2026-12-04T15:25:58Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7699,7 +7776,7 @@
    "chars": 2374
   }
  ],
- "last_auto": "2026-12-04T15:23:08Z",
+ "last_auto": "2026-12-04T15:25:58Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
