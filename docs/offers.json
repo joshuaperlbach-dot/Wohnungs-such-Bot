@@ -7215,9 +7215,93 @@
     52.44150067,
     13.59015941
    ]
+  },
+  "ibw-25246": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12696-25.html?t=ibw",
+   "title": "Wohnung mit Dusche",
+   "address": "Egon-Erwin-Kisch-Straße 41, 13059 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/3/b/csm_9fef91e14a74844da8fbcd6b5391e1ce_74b4412bf1.webp",
+    "https://www.howoge.de/fileadmin/_processed_/9/6/csm_2ddadbccad16cb39bce3b5887805365c_69c8cf022a.webp",
+    "https://www.howoge.de/fileadmin/_processed_/2/f/csm_dc1c8399e38fe671f141103d34ea10dd_bdc0d5f198.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/8/7/csm_74e38787399f126a2473db76d9e3aa83_f958373b12.webp"
+   ],
+   "rooms": 3,
+   "price": 737.29,
+   "cold": 470.77,
+   "size": 69.93,
+   "floor": 1,
+   "levels": 6,
+   "year": 1986,
+   "stars": 2,
+   "why": "69.93 m², zur Arbeit (Luftlinie) Kreuzberg ~9.7 km, Hohenschönhausen ~2.6 km, Kiez wenig los (25 Lokale/Läden), Park nah, 5,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1986",
+   "points": 62,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.3,
+     16
+    ],
+    "Lage": [
+     2.4,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-04T09:03:09Z",
+   "coord": [
+    52.57288142,
+    13.50679173
+   ]
   }
  },
- "updated": "2026-12-04T09:03:32Z",
+ "updated": "2026-12-04T09:05:42Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7282,7 +7366,7 @@
    "chars": 2777
   }
  ],
- "last_auto": "2026-12-04T09:03:32Z",
+ "last_auto": "2026-12-04T09:05:42Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
