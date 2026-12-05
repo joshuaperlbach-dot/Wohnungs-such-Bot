@@ -53,6 +53,9 @@ RECEIPT = (r"Formularbestätigung|für das Ausfüllen des Formulars"
            r"|Terminbestätigung|Besichtigungstermin \(\w+\) bestätigen zu können"
            # HOWOGE: Erinnerung an einen schon gebuchten Termin
            r"|Erinnerung Besichtigungstermin|in Kürze findet Ihr Wohnungsbesichtigungstermin")
+# Echte Einladung der HOWOGE. Sie enthält unten "Terminbestätigung: Link zu Termin buchen" und wurde deshalb
+# am 1.12.2026 (Joachimsthaler Str. 20) als Eingang gewertet, ohne Push. Darum VOR dem Eingang prüfen.
+REAL_INVITE = r"Besichtigungstermin anbieten|Einladung Terminbuchung|bestätigen Sie innerhalb der nächsten 24 Stunden"
 # degewo will nach der Anfrage noch ein zweites Formular; erst dann wird die Anfrage aufgenommen
 FORM_NEEDED = r"füllen Sie das beigefügte Formular aus"
 FORM_LINK = re.compile(r"https://[a-z.]*degewo\.de/\S*/application/form/\S+")
@@ -271,7 +274,7 @@ def kind_of(text):
         return "bestaetigung"
     if re.search(FORM_NEEDED, text, re.I):
         return "formular"
-    if re.search(RECEIPT, text, re.I):
+    if re.search(RECEIPT, text, re.I) and not re.search(REAL_INVITE, text, re.I):
         return "eingang"
     return classify(text)
 
@@ -341,7 +344,7 @@ def process(messages, store, seen, now, passphrase=None):
             elif not link:
                 notes.append(f"degewo will für {where} noch ein zweites Formular, sonst zählt die Anfrage nicht!\n"
                              "Link steht in der Mail von degewo.")
-        elif re.search(RECEIPT, text, re.I):
+        elif re.search(RECEIPT, text, re.I) and not re.search(REAL_INVITE, text, re.I):
             # Eingangsbestätigung: von Hand angefragt -> in der Handy-Ansicht als angefragt eintragen
             kind, key = "eingang", find_offer(store, text, any_offer=True)
             if key and store["offers"][key].get("requested") not in offers.REQUESTED:
@@ -447,6 +450,13 @@ def main():
         store["fix_selbstauskunft"] = 1
         offers.save(store, now)
     if promote_requested_dream(store):
+        offers.save(store, now)
+    if store.get("fix_joachimsthaler") != 1:
+        # Einladung vom 1.12.2026 wurde als Eingang gewertet (siehe REAL_INVITE): nachtragen, damit sie zählt
+        for o in store["offers"].values():
+            if str(o.get("address", "")).startswith("Joachimsthaler Straße 20") and not o.get("reply"):
+                o.update(reply="einladung", reply_at="2026-12-01T14:47:27Z")
+        store["fix_joachimsthaler"] = 1
         offers.save(store, now)
     if store.get("fix_duncker_photos") != 1 and "ibw-24870" in store["offers"]:
         # 27.11.2026: Beim Sichern der Fotos gingen 14 Bilder verloren (nicht kopierbare wurden verworfen)
