@@ -20,6 +20,7 @@ from urllib.parse import parse_qs, urljoin, urlsplit
 import requests
 from bs4 import BeautifulSoup
 
+import browser
 import howoge
 import offers
 import rating
@@ -451,9 +452,11 @@ def request_link(html, base, company=""):
 
 def company_page(l):
     """Seite der Gesellschaft (nur für Treffer): (WBS-Etikett gefunden?, Fotos der Wohnung, Grundrisse)."""
+    # HOWOGE weiter über requests (dort fragt der Bot per POST an), alle anderen im echten Browser
+    get = wbm_bot.HTTP.get if l.get("company") == "howoge" else browser.get
     try:
-        resp = wbm_bot.HTTP.get(l["url"], timeout=20)
-    except requests.RequestException:
+        resp = get(l["url"], timeout=20)
+    except (requests.RequestException, browser.BrowserError):
         return False, [], []
     if resp.status_code != 200:  # z.B. Angebot schon weg: Fehlerseite hat keine Wohnungsfotos
         return False, [], []
@@ -472,11 +475,14 @@ def fetch_new(seen, first_run):
     new = {}
     for page in range(1, MAX_PAGES + 1):
         try:
-            resp = wbm_bot.HTTP.get(URL, params={"page": page}, timeout=30)
-        except requests.RequestException as e:
-            return list(new.values()), type(e).__name__
+            resp = browser.get(URL, params={"page": page}, timeout=30)
+        except (requests.RequestException, browser.BrowserError) as e:
+            return list(new.values()), str(e) or type(e).__name__
         if resp.status_code != 200:
             return list(new.values()), f"HTTP {resp.status_code}"
+        blocked = browser.blockers(resp.visible)
+        if blocked:
+            return list(new.values()), "Sperrseite (" + ", ".join(blocked) + ")"
         listings = parse_page(resp.text)
         if not listings:
             # Seite 1 ohne Karten: Aufbau geändert (oder wirklich leer, bei 6 Gesellschaften unwahrscheinlich)

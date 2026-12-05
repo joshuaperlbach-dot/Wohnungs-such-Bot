@@ -20,6 +20,7 @@ from datetime import datetime
 from pathlib import Path
 
 import offers
+from browser import launch as launch_browser
 import wbm_bot
 
 PENDING = Path(__file__).with_name(".degewo_forms.json")
@@ -81,7 +82,7 @@ def main():
         return
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
-        browser = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or None)
+        browser = launch_browser(p)
         results = run(pending, person["telefon"], income, send, browser)
         browser.close()
     now = datetime.now(wbm_bot.TZ)

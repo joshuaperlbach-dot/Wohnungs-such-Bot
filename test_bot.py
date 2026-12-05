@@ -7,6 +7,17 @@ from unittest import mock
 import offers
 import rating
 import wbm_bot
+import browser
+
+
+
+def _browser_get(url, **kw):
+    """Tests starten keinen echten Browser: browser.get geht über das in jedem Test gemockte HTTP.get."""
+    r = wbm_bot.HTTP.get(url, **kw)
+    return browser.Page(r.status_code, r.text, url, r.text)
+
+
+browser.get = _browser_get
 
 offers.FILE = Path(tempfile.mkdtemp()) / "offers.json"  # Tests schreiben nie in die echte Liste
 offers.PHOTO_DIR = offers.FILE.parent / "img"  # ... und löschen nie die echten gesicherten Fotos

@@ -14,6 +14,7 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
+import browser
 import offers
 import wbm_bot
 
@@ -40,8 +41,8 @@ def check(name, url, state, now):
     if last and now - last < EVERY:
         return None
     try:
-        resp = wbm_bot.HTTP.get(url, timeout=20)
-    except requests.RequestException:
+        resp = browser.get(url, timeout=20)
+    except (requests.RequestException, browser.BrowserError):
         return None
     text = page_text(resp.text) if resp.status_code == 200 else ""
     if len(text) < 40:  # Fehlerseite oder leer: nicht als Änderung werten

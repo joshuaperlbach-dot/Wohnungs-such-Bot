@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 .env
 .degewo_forms.json
+.browser_state.json

@@ -40,6 +40,14 @@ jobs:
           RUN_SOURCE: ${{ inputs.source }}
           POLL_SECONDS: 0
         run: python wbm_bot.py
+      - name: Browser installieren (Playwright, Chromium)
+        # erst nach dem Sofort-Check, damit der Download den WBM-Takt nicht bremst.
+        # Gebraucht von inberlinwohnen-Bot, Seiten-Wächter und degewo-Formular (alles außer WBM/HOWOGE)
+        if: always()
+        timeout-minutes: 3
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
       - name: inberlinwohnen-Bot ausführen
         if: always()            # unabhängig vom WBM-Bot
         timeout-minutes: 4
@@ -79,7 +87,6 @@ jobs:
           POLL_SECONDS: 75     # passt in den 2-Minuten-Takt ohne Warteschlange
         run: python wbm_bot.py
       - name: Zweites degewo-Formular ausfüllen
-        # läuft nach WBM, damit der Playwright-Download nie den WBM-Takt bremst
         if: always() && hashFiles('.degewo_forms.json') != ''
         continue-on-error: true
         timeout-minutes: 5
@@ -88,10 +95,7 @@ jobs:
           WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
           HAUSHALT_EINKOMMEN: ${{ secrets.HAUSHALT_EINKOMMEN }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: |
-          pip install playwright
-          python -m playwright install --with-deps chromium
-          python degewo_form.py
+        run: python degewo_form.py
       - name: Gesehene Angebote speichern
         if: always()            # auch nach Absturz/Timeout, sonst gehen Anfragen doppelt raus
         run: |
