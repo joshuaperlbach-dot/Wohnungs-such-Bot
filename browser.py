@@ -17,8 +17,10 @@ from urllib.parse import urlencode
 
 STATE = Path(__file__).with_name(".browser_state.json")
 
+# Chrome-Version kommt aus dem laufenden Chromium, damit UA und Engine immer zusammenpassen.
+# Wie echtes Chrome nur die Hauptversion, Rest 0.0.0 (z.B. "Chrome/158.0.0.0").
 USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-              "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+              "(KHTML, like Gecko) Chrome/{major}.0.0.0 Safari/537.36")
 ARGS = ["--disable-blink-features=AutomationControlled", "--no-sandbox"]
 INIT_SCRIPT = "Object.defineProperty(navigator, 'webdriver', { get: () => false });"
 IDLE_MS = 5000  # auf Nachladen warten, aber nicht ewig: manche Seiten werden nie ganz ruhig
@@ -49,8 +51,9 @@ def launch(p, headless=True):
 
 
 def new_context(browser, state=STATE):
+    major = browser.version.split(".")[0]  # "158.0.8127.88" -> "158"
     context = browser.new_context(
-        user_agent=USER_AGENT,
+        user_agent=USER_AGENT.format(major=major),
         locale="de-DE",
         timezone_id="Europe/Berlin",
         viewport={"width": 1920, "height": 1080},
