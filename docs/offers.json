@@ -7556,16 +7556,10 @@
    ]
   }
  },
- "updated": "2026-12-05T19:07:41Z",
+ "updated": "2026-12-05T19:09:41Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-03T14:46:07Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 2324
-  },
   {
    "at": "2026-12-03T14:46:07Z",
    "kind": "eingang",
@@ -7619,9 +7613,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 2337
+  },
+  {
+   "at": "2026-12-05T19:08:30Z",
+   "kind": "antwort",
+   "matched": false,
+   "chars": 446
   }
  ],
- "last_auto": "2026-12-05T19:07:41Z",
+ "last_auto": "2026-12-05T19:09:41Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
