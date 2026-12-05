@@ -21,6 +21,7 @@ import requests
 from bs4 import BeautifulSoup
 
 import browser
+import degewo_anfrage
 import howoge
 import offers
 import rating
@@ -213,17 +214,17 @@ def describe(l, stars, why, request=None):
     return line
 
 
-# degewo: Formular ist mit einem Captcha geschützt, deshalb fragt der Bot dort nicht selbst an.
-# Der Link in der Meldung öffnet direkt das Formular, den Rest erledigt das Autofill des Handys.
+# degewo: Der Link in der Meldung öffnet direkt das Formular (falls der Bot nicht selbst anfragt).
 FORM_ANCHOR = {"degewo": "#accordion-nl-rent-details"}
 
 # Gesellschaften, bei denen der Bot selbst anfragen kann
 SENDERS = {"howoge": howoge.send_request,
            "gewobag": wohnungshelden.send_request,     # Formular im echten Browser (Wunsch 05.12.2026)
            "berlinovo": wohnungshelden.send_request,
-           "stadtundland": wohnungshelden.send_request}
+           "stadtundland": wohnungshelden.send_request,
+           "degewo": degewo_anfrage.send_request}      # Friendly Captcha rechnet im Browser selbst
 # Eigene Sternegrenze je Gesellschaft (sonst wbm_bot.MIN_STARS_SEND): Browser-Formulare erst ab 4
-SEND_MIN_STARS = {"gewobag": 4, "berlinovo": 4, "stadtundland": 4}
+SEND_MIN_STARS = {"gewobag": 4, "berlinovo": 4, "stadtundland": 4, "degewo": 4}
 
 
 def can_request(l, r):

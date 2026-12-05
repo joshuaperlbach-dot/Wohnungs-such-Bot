@@ -20,6 +20,13 @@ def _browser_get(url, **kw):
 
 browser.get = _browser_get
 
+
+def _no_browser():
+    raise RuntimeError("Tests öffnen keinen echten Browser")
+
+
+browser.new_page = _no_browser  # Formular-Absender (Gewobag, degewo ...) laufen in Tests nie echt
+
 offers.FILE = Path(tempfile.mkdtemp()) / "offers.json"  # Tests schreiben nie in die echte Liste
 offers.PHOTO_DIR = offers.FILE.parent / "img"  # ... und löschen nie die echten gesicherten Fotos
 
@@ -956,7 +963,7 @@ def test_ibw_requests_howoge_and_confirms_by_mail():
     import ibw_bot, mail_check
     from email.message import EmailMessage
     pages = {1: ibw_card(30, company="howoge") + ibw_card(31, company="degewo"), 2: ""}
-    sent, opened, msgs = [], [], []
+    sent, opened, msgs, degewo_calls = [], [], [], []
 
     def get(url, params=None, **kw):
         if url == ibw_bot.URL:
@@ -979,15 +986,17 @@ def test_ibw_requests_howoge_and_confirms_by_mail():
         try:
             with mock.patch.dict(os.environ, env), mock.patch("wbm_bot.HTTP.get", get), mock.patch("wbm_bot.HTTP.post", post), \
                     mock.patch("ibw_bot.time.sleep"), mock.patch("wbm_bot.notify", side_effect=msgs.append), \
-                    mock.patch("ibw_bot.rated", return_value=five):
+                    mock.patch("ibw_bot.rated", return_value=five), \
+                    mock.patch.dict(ibw_bot.SENDERS, {"degewo": lambda l, p, s: degewo_calls.append(l["id"]) or ("unklar", "test")}):
                 ibw_bot.main()
                 ibw_bot.main()
                 o = offers.load()
-                # nur HOWOGE wird angefragt (degewo hat ein Captcha), genau einmal
+                # beide genau einmal angefragt: HOWOGE per POST, degewo über den Browser (hier ersetzt)
                 assert len(sent) == 1 and "doiSend" in sent[0], sent
+                assert degewo_calls == [31], degewo_calls
                 assert o["offers"]["ibw-30"]["requested"] == "unklar" and o["offers"]["ibw-30"]["confirm"] == "offen"
-                assert o["offers"]["ibw-31"].get("requested") is None
-                assert len(msgs) == 2 and "Anfrage: unklar" in msgs[0] and "Anfrage" not in msgs[1], msgs
+                assert o["offers"]["ibw-31"]["requested"] == "unklar"
+                assert len(msgs) == 2 and "Anfrage: unklar" in msgs[0] and "Anfrage: unklar" in msgs[1], msgs
                 # Bestätigungsmail der HOWOGE: Link öffnen, Anfrage gilt als raus, kein Push
                 m = EmailMessage()
                 m["Message-ID"], m["From"], m["Subject"] = "<d1@howoge.de>", "HOWOGE <noreply@howoge.de>", "Bitte bestätigen Sie Ihre Anfrage"
@@ -1620,7 +1629,8 @@ def test_ibw_browser_senders_need_four_stars():
     assert ibw_bot.can_request(dict(l, company="berlinovo"), four) and not ibw_bot.can_request(dict(l, company="berlinovo"), three)
     assert ibw_bot.can_request(dict(l, company="stadtundland"), four) and not ibw_bot.can_request(dict(l, company="stadtundland"), three)
     assert ibw_bot.can_request(dict(l, company="howoge"), three)  # HOWOGE bleibt bei MIN_STARS_SEND (3)
-    assert not ibw_bot.can_request(dict(l, company="degewo"), four)  # Captcha: nie automatisch
+    assert ibw_bot.can_request(dict(l, company="degewo"), four) and not ibw_bot.can_request(dict(l, company="degewo"), three)
+    assert not ibw_bot.can_request(dict(l, company="gesobau"), four)  # Immomio-Konto nötig: nie automatisch
 
 
 if __name__ == "__main__":
