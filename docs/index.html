@@ -410,7 +410,12 @@ let opened = (() => { try { return JSON.parse(localStorage.getItem("opened") || 
 function saveOpened() { try { localStorage.setItem("opened", JSON.stringify(opened)); } catch (e) {} }
 // Link springt, wo möglich, direkt zum Anfrage-Formular der Gesellschaft (wie in der Push-Meldung)
 const FORM_ANCHOR = { degewo: "#accordion-nl-rent-details" };
-const formUrl = o => { const u = safeUrl(o.url); return u && !u.includes("#") ? u + (FORM_ANCHOR[o.company] || "") : u; };
+const formUrl = o => {
+  const direct = safeUrl(o.request_url);
+  if (direct) return direct;
+  const u = safeUrl(o.url);
+  return u && !u.includes("#") ? u + (FORM_ANCHOR[o.company] || "") : u;
+};
 
 const el = (tag, cls, text) => {
   const n = document.createElement(tag);

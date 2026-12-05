@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Wohnungsbot: Anfrage ausfüllen
 // @namespace    https://joshuaperlbach-dot.github.io/Wohnungs-such-Bot/
-// @version      1.2
+// @version      1.3
 // @description  Füllt die Anfrageformulare von degewo, Gewobag, Stadt und Land & Co. mit deinen Daten aus. Captcha lösen und Absenden machst du selbst.
 // @match        https://*.degewo.de/*
 // @match        https://*.gewobag.de/*
@@ -9,6 +9,7 @@
 // @match        https://stadtundland.de/*
 // @match        https://*.wohnungshelden.de/*
 // @match        https://*.gesobau.de/*
+// @match        https://*.immomio.com/*
 // @match        https://*.berlinovo.de/*
 // @match        https://*.howoge.de/*
 // @match        https://*.wbm.de/*

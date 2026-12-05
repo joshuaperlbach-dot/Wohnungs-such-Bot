@@ -193,6 +193,7 @@ def app_offer(l, r):
         "floor": l["floor"], "levels": l["levels"], "year": l["year"],
         "stars": r.stars, "why": r[1], "points": r.points, "parts": r.parts,
         "online_since": l["online_since"],
+        "request_url": l.get("request_url"),
         "coord": list(l["coord"]) if l.get("coord") else None,  # für die Karte in der Handy-Ansicht
     }
 
@@ -203,7 +204,7 @@ def describe(l, stars, why, request=None):
     if why:
         line += f"\n{why}"
     # Link springt, wo möglich, direkt zum Anfrage-Formular der Gesellschaft
-    link = l["url"] + FORM_ANCHOR.get(l["company"], "") if "#" not in l["url"] else l["url"]
+    link = l.get("request_url") or (l["url"] + FORM_ANCHOR.get(l["company"], "") if "#" not in l["url"] else l["url"])
     line += f"\n{l['address']}, {l['plz']} {l['bezirk']}\n{link}"
     if request:
         line += f"\nAnfrage: {request[0]} ({request[1]})"
@@ -436,6 +437,18 @@ def safe_url(u):
     return u if isinstance(u, str) and u.startswith("https://") else None
 
 
+def request_link(html, base, company=""):
+    """Direkter Link zum Bewerbungsformular (Berlinovo: Wohnungshelden-Frame, Gesobau: Immomio)."""
+    soup = BeautifulSoup(html, "html.parser")
+    if company == "berlinovo":
+        a = soup.find("a", href=re.compile(r"/de/wohnen/anfrage\?"))
+        return safe_url(urljoin(base, a["href"])) if a else None
+    if company == "gesobau":
+        a = soup.find("a", href=re.compile(r"^https://tenant\.immomio\.com/apply/"))
+        return safe_url(a["href"]) if a else None
+    return None
+
+
 def company_page(l):
     """Seite der Gesellschaft (nur für Treffer): (WBS-Etikett gefunden?, Fotos der Wohnung, Grundrisse)."""
     try:
@@ -444,6 +457,9 @@ def company_page(l):
         return False, [], []
     if resp.status_code != 200:  # z.B. Angebot schon weg: Fehlerseite hat keine Wohnungsfotos
         return False, [], []
+    req_url = request_link(resp.text, l["url"], l.get("company", ""))
+    if req_url:
+        l["request_url"] = req_url
     plans = floor_plans(resp.text, l["url"])
     keys = {photo_key(u) for u in plans}
     photos = [u for u in page_images(resp.text, l["url"]) if photo_key(u) not in keys]

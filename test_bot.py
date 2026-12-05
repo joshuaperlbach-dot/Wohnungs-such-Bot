@@ -1502,6 +1502,34 @@ def test_berlinovo_full_size_photos():
     assert ibw_bot.page_images(f'<img src="{thumb}">', "https://www.berlinovo.de/wohnung/x") == [full]
 
 
+def test_howoge_post_error_and_direct_request_links():
+    import howoge, ibw_bot
+    l = {"url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-1-1.html?t=ibw"}
+
+    def get(url, **kw):
+        return mock.Mock(text=HOWOGE_FORM if "showVisitForm" in url else HOWOGE_DETAIL, status_code=200)
+
+    with mock.patch("wbm_bot.HTTP.get", get), mock.patch("wbm_bot.HTTP.post") as post:
+        post.return_value = mock.Mock(status_code=200, text="<p>Sie haben sich bereits beworben.</p>")
+        assert howoge.send_request(l, PERSON, send=True)[0] == "fehler"
+        err_form = HOWOGE_FORM.replace("</form>", '<div class="has-error">Ungültig</div></form>')
+        post.return_value = mock.Mock(status_code=200, text=err_form)
+        assert howoge.send_request(l, PERSON, send=True)[0] == "fehler"
+
+    berl_html = '<a href="/de/wohnen/anfrage?u=https%3A%2F%2Fapp.wohnungshelden.de%2F1">Anfragen</a>'
+    geso_html = '<a href="https://tenant.immomio.com/apply/abc-123">Bewerben</a>'
+    with mock.patch("wbm_bot.HTTP.get", return_value=mock.Mock(text=berl_html, status_code=200)):
+        b = {"url": "https://www.berlinovo.de/de/wohnung-id/1-2-3", "company": "berlinovo",
+             "rooms": 2, "price": 750.0, "address": "A 1", "plz": "10439", "bezirk": "Pankow"}
+        assert ibw_bot.company_page(b) == (False, [], [])
+        assert b["request_url"] == "https://www.berlinovo.de/de/wohnen/anfrage?u=https%3A%2F%2Fapp.wohnungshelden.de%2F1"
+        assert b["request_url"] in ibw_bot.describe(b, "★★★★☆", "gut")
+    with mock.patch("wbm_bot.HTTP.get", return_value=mock.Mock(text=geso_html, status_code=200)):
+        g = {"url": "https://www.gesobau.de/?immo_ref=123", "company": "gesobau"}
+        ibw_bot.company_page(g)
+        assert g["request_url"] == "https://tenant.immomio.com/apply/abc-123"
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

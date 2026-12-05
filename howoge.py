@@ -36,7 +36,7 @@ def send_request(listing, person, send):
     form = next((f for f in soup.find_all("form") if f.find(attrs={"name": f"{P}[email]"})), None)
     if form is None:
         return "fehler", "Formular nicht gefunden"
-    if re.search(r"captcha", str(form), re.I):
+    if re.search(r"captcha|turnstile|altcha", str(form), re.I):
         return "fehler", "Formular hat ein Captcha, bitte von Hand anfragen"
     data = wbm_bot.form_defaults(form)
     data[f"{P}[firstName]"] = person["vorname"]
@@ -51,6 +51,12 @@ def send_request(listing, person, send):
         return "unklar", type(e).__name__  # kann trotzdem angekommen sein
     if resp.status_code != 200:
         return "fehler", f"HTTP {resp.status_code}"
+    resp_soup = BeautifulSoup(resp.text, "html.parser")
+    resp_text = resp_soup.get_text(" ", strip=True)
+    if (re.search(r"bereits.*(beworben|angefragt)|schon.*angefragt|nicht mehr verfügbar|ungültig|fehler aufgetreten|captcha",
+                  resp_text, re.I)
+            or (resp_soup.find(attrs={"name": f"{P}[email]"}) and resp_soup.select(".has-error, .alert-danger, .error"))):
+        return "fehler", "Formular nicht angenommen (Fehler auf der Seite)"
     return "unklar", "abgeschickt, wartet auf den Bestätigungslink per Mail"
 
 

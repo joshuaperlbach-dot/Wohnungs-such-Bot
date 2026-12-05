@@ -29,6 +29,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: WBM-Bot Sofort-Check (keine Wartezeit beim Start)
+        if: always()
+        timeout-minutes: 2
+        env:
+          WBM_SEND: ${{ vars.WBM_SEND }}
+          MAX_WARM_SEND: ${{ secrets.MAX_WARM_SEND || vars.MAX_WARM_SEND }}
+          WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_SOURCE: ${{ inputs.source }}
+          POLL_SECONDS: 0
+        run: python wbm_bot.py
       - name: inberlinwohnen-Bot ausführen
         if: always()            # unabhängig vom WBM-Bot
         timeout-minutes: 4
@@ -50,8 +61,25 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RUN_SOURCE: ${{ inputs.source }}
         run: python mail_check.py
+      - name: Seiten-Wächter (WGLi)
+        if: always()
+        timeout-minutes: 1
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python watch.py
+      - name: WBM-Bot ausführen (schaut 75 Sekunden lang alle 10 Sekunden)
+        if: always()
+        timeout-minutes: 4
+        env:
+          WBM_SEND: ${{ vars.WBM_SEND }}               # 1 = wirklich senden, sonst Trockenlauf
+          MAX_WARM_SEND: ${{ secrets.MAX_WARM_SEND || vars.MAX_WARM_SEND }}     # höchste Gesamtmiete für Anfragen; leer = keine Grenze
+          WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_SOURCE: ${{ inputs.source }}
+          POLL_SECONDS: 75     # passt in den 2-Minuten-Takt ohne Warteschlange
+        run: python wbm_bot.py
       - name: Zweites degewo-Formular ausfüllen
-        # nur wenn der Mail-Abruf ein neues Formular gefunden hat (die Datei kommt nie ins Repo)
+        # läuft nach WBM, damit der Playwright-Download nie den WBM-Takt bremst
         if: always() && hashFiles('.degewo_forms.json') != ''
         continue-on-error: true
         timeout-minutes: 5
@@ -64,23 +92,6 @@ jobs:
           pip install playwright
           python -m playwright install --with-deps chromium
           python degewo_form.py
-      - name: Seiten-Wächter (WGLi)
-        if: always()
-        timeout-minutes: 1
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python watch.py
-      - name: WBM-Bot ausführen (schaut 100 Sekunden lang alle 10 Sekunden)
-        if: always()
-        timeout-minutes: 5
-        env:
-          WBM_SEND: ${{ vars.WBM_SEND }}               # 1 = wirklich senden, sonst Trockenlauf
-          MAX_WARM_SEND: ${{ secrets.MAX_WARM_SEND || vars.MAX_WARM_SEND }}     # höchste Gesamtmiete für Anfragen; leer = keine Grenze
-          WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          RUN_SOURCE: ${{ inputs.source }}
-          POLL_SECONDS: 100    # so lange alle 10 Sekunden nachsehen (ein Lauf alle 2 Minuten)
-        run: python wbm_bot.py
       - name: Gesehene Angebote speichern
         if: always()            # auch nach Absturz/Timeout, sonst gehen Anfragen doppelt raus
         run: |
