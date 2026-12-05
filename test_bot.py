@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import tempfile
 from pathlib import Path
 from unittest import mock
@@ -1595,6 +1596,14 @@ def test_wohnungshelden_answers():
         assert a("radio", span.replace("1400 € - 2200 €", "2500 € - 3300 €")) == "Nein"
         assert a("radio", "Richtwert für die Einkommensspanne: 1 € - 2 € # " + span) is None  # zwei Spannen: nicht raten
         assert a("radio", "Seniorenwohnhaus. Sind Sie mindestens 55 Jahre alt?") is None
+        assert a("text", "Anzahl der einziehenden Personen *") == "1" and a("text", "Davon Kinder *") == "0"
+        assert re.fullmatch(r"\d{2}\.\d{2}\.\d{4}", a("text", "Ab wann können Sie die Wohnung anmieten? *"))
+        sul = "Beträgt die monatliche Warmmiete höchstens 35 % Ihres monatlichen Netto-Haushaltseinkommens? * Ja Nein"
+        assert wh.answer("radio", sul, [], person, {"price": 650.0}) == "Ja"   # 35 % von 2000 = 700
+        assert wh.answer("radio", sul, [], person, {"price": 750.0}) == "Nein"
+        assert a("radio", sul) is None  # Miete unbekannt: nicht raten
+        assert a("radio", "Haben Sie einen Wohnberechtigungsschein (WBS) 140 oder 100mit besonderem Wohnbedarf für Rollstuhlfahrende?") == "Nein"
+        assert a("checkbox", "Ihre Angaben werden verschlüsselt übertragen und wir garantieren die Einhaltung der Datenschutzbestimmungen.") is True
         assert a("checkbox", "Hiermit bestätigen Sie, dass die von Ihnen gemachten Angaben den Tatsachen entsprechen") is True
         assert a("checkbox", "Ihre Angaben für die Prüfung der Anmietvoraussetzungen sind freiwillig.") is wh.SKIP
         assert a("checkbox", "Ich möchte den Newsletter") is None
@@ -1609,6 +1618,7 @@ def test_ibw_browser_senders_need_four_stars():
     three, four = rating.Rated("★★★", "", 3, 60, {}), rating.Rated("★★★★", "", 4, 75, {})
     assert not ibw_bot.can_request(l, three) and ibw_bot.can_request(l, four)
     assert ibw_bot.can_request(dict(l, company="berlinovo"), four) and not ibw_bot.can_request(dict(l, company="berlinovo"), three)
+    assert ibw_bot.can_request(dict(l, company="stadtundland"), four) and not ibw_bot.can_request(dict(l, company="stadtundland"), three)
     assert ibw_bot.can_request(dict(l, company="howoge"), three)  # HOWOGE bleibt bei MIN_STARS_SEND (3)
     assert not ibw_bot.can_request(dict(l, company="degewo"), four)  # Captcha: nie automatisch
 
