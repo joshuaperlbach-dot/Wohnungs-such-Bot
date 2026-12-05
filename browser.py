@@ -87,6 +87,11 @@ def _ctx():
     return _context
 
 
+def new_page():
+    """Neue Seite im gemeinsamen Context (gleiche Einstellungen, Cookies), für eigene Schritte."""
+    return _ctx().new_page()
+
+
 def get(url, params=None, timeout=20):
     """Seite im Browser laden. Wirft BrowserError, wenn das nicht klappt."""
     if params:

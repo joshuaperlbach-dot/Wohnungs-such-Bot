@@ -14,7 +14,8 @@ import browser  # noqa: E402
 import ibw_bot  # noqa: E402
 
 
-def degewo_url(max_pages=5):
+def offer_url(company, max_pages=5):
+    """Erste Angebots-URL der Gesellschaft auf inberlinwohnen (company wie in ibw_bot, z.B. "degewo")."""
     for page in range(1, max_pages + 1):
         resp = browser.get(ibw_bot.URL, params={"page": page}, timeout=30)
         print(f"[inberlinwohnen] Seite {page}: HTTP {resp.status_code}, Sperr-Hinweise: "
@@ -23,13 +24,13 @@ def degewo_url(max_pages=5):
         if not listings:
             return None
         for l in listings:
-            if l["company"] == "degewo" and ibw_bot.safe_url(l["url"]):
+            if l["company"] == company and ibw_bot.safe_url(l["url"]):
                 return l["url"]
     return None
 
 
 def main():
-    url = os.environ.get("DEGEWO_URL") or degewo_url()
+    url = os.environ.get("DEGEWO_URL") or offer_url("degewo")
     if not url:
         sys.exit("Keine degewo-Angebotsseite gefunden.")
     resp = browser.get(url, timeout=30)
