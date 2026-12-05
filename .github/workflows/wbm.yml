@@ -91,6 +91,16 @@ jobs:
           RUN_SOURCE: ${{ inputs.source }}
           POLL_SECONDS: 75     # passt in den 2-Minuten-Takt ohne Warteschlange
         run: python wbm_bot.py
+      - name: HOWOGE-Termin im Portal bestätigen
+        if: always() && hashFiles('.howoge_termine.json') != ''
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          WBM_SEND: ${{ vars.WBM_SEND }}
+          WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
+          HOWOGE_PASSWORT: ${{ secrets.HOWOGE_PASSWORT }}   # Login ins HOWOGE-Portal (E-Mail aus WBM_PERSON_JSON)
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python howoge_portal.py
       - name: Zweites degewo-Formular ausfüllen
         if: always() && hashFiles('.degewo_forms.json') != ''
         continue-on-error: true
