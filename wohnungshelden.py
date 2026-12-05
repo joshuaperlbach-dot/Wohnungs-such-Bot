@@ -1,4 +1,4 @@
-"""Anfrage über Wohnungshelden-Formulare (Gewobag, Berlinovo) im echten Browser.
+"""Anfrage über Wohnungshelden-Formulare (Gewobag, Berlinovo, Stadt und Land) im echten Browser.
 
 Beide Gesellschaften betten ein Formular von app.wohnungshelden.de ein, aber in zwei Fassungen:
 - Gewobag (Stand 05.12.2026): ältere Oberfläche (nz-form, ng-select), Formular steckt schon auf der
@@ -6,6 +6,8 @@ Beide Gesellschaften betten ein Formular von app.wohnungshelden.de ein, aber in 
   aufgeklappt. Davor liegt ein Cookie-Banner (Borlabs): "Speichern wie ausgewählt" = nur notwendige.
 - Berlinovo: neuere Oberfläche (Angular Material) auf einer eigenen Anfrage-Seite (request_url, die
   ibw_bot.company_page findet). Stellt je Angebot eigene Ja/Nein-Fragen (Einkommensgrenze, Senioren).
+- Stadt und Land: dieselbe neuere Oberfläche, direkt auf der Angebotsseite eingebettet. Fragt
+  "Ab wann?" (Antwort: ab sofort = heute) und "Warmmiete höchstens 35 % des Einkommens?".
 
 Beide schicken über einen reCAPTCHA-Knopf ab (unsichtbar, kein Rätsel). Ein Captcha zu lösen
 versucht der Bot nie: lehnt die Seite ab, kommt die Meldung mit Link aufs Handy.
@@ -16,8 +18,10 @@ falsche Angabe. Im Protokoll (öffentlich) stehen nie Werte, nur Beschriftungen.
 """
 import os
 import re
+from datetime import datetime
 
 import browser
+import wbm_bot
 from degewo_form import KINDER, PERSONEN, SUCCESS
 
 HOST = "https://app.wohnungshelden.de/"
@@ -85,8 +89,9 @@ def income():
         return None
 
 
-def answer(kind, label, options, person):
-    """Antwort auf eine Frage: Text, Option, True (Häkchen), SKIP (leer lassen) oder None (unbekannt)."""
+def answer(kind, label, options, person, listing=None):
+    """Antwort auf eine Frage: Text, Option, True (Häkchen), SKIP (leer lassen) oder None (unbekannt).
+    listing (optional): das Angebot, für Fragen zur Miete."""
     street, number = split_street(person.get("strasse", ""))
     if kind == "text":
         rules = [
@@ -95,7 +100,9 @@ def answer(kind, label, options, person):
             (r"^Straße", street), (r"^Nr\.?$|Hausnummer", number), (r"^PLZ|Postleitzahl", person.get("plz")),
             (r"^Ort$|^Wohnort|^Stadt", person.get("ort")),
             (r"Anzahl der einziehenden Erwachsenen", PERSONEN), (r"Anzahl der einziehenden Kinder", KINDER),
-            (r"Gesamtzahl der einziehenden Personen", str(int(PERSONEN) + int(KINDER))),
+            (r"Gesamtzahl der einziehenden Personen|^Anzahl der einziehenden Personen", str(int(PERSONEN) + int(KINDER))),
+            (r"^Davon Kinder", KINDER),
+            (r"^Ab wann", datetime.now(wbm_bot.TZ).strftime("%d.%m.%Y")),  # ab sofort (Wunsch 05.12.2026)
             (r"^Anmerkung|Nachricht", os.environ.get("ANFRAGE_TEXT") or MESSAGE),
         ]
         if re.search(r"Adresszusatz", label, re.I):
@@ -118,6 +125,10 @@ def answer(kind, label, options, person):
         if m:  # Berlinovo: Einkommensgrenze je Angebot
             have = income()
             return None if have is None else ("Ja" if have > euro(m.group(1)) else "Nein")
+        m = re.search(r"Warmmiete höchstens (\d+) ?% Ihres monatlichen Netto-?Haushaltseinkommens", label, re.I)
+        if m:  # Stadt und Land
+            have, rent = income(), (listing or {}).get("price")
+            return None if have is None or not rent else ("Ja" if rent <= have * int(m.group(1)) / 100 else "Nein")
         if re.search(r"innerhalb oben stehender Einkommensspanne", label, re.I):  # Gewobag
             spans = re.findall(r"Einkommensspanne: ([\d.]+) ?€ ?- ?([\d.]+) ?€", label)
             have = income()
@@ -127,7 +138,8 @@ def answer(kind, label, options, person):
             return "Ja" if low <= have <= high else "Nein"
         return None  # z.B. Seniorenwohnhaus "mindestens 55?": weiß der Bot nicht
     if kind == "checkbox":
-        if re.search(r"Datenschutz\w* zur Kenntnis|den Tatsachen entsprechen|Datenschutzhinweis zur Kenntnis", label, re.I):
+        if re.search(r"Datenschutz\w* zur Kenntnis|den Tatsachen entsprechen|Datenschutzhinweis zur Kenntnis|"
+                     r"garantieren die Einhaltung der Datenschutzbestimmungen", label, re.I):
             return True
         if re.search(r"sind freiwillig", label, re.I):
             return SKIP  # Gewobag: freiwillige Einwilligung zur WBS-Prüfung, nicht nötig ohne WBS
@@ -138,7 +150,7 @@ def answer(kind, label, options, person):
 def open_form(page, listing):
     """Seite öffnen und das Formular zeigen. Gibt den Wohnungshelden-Rahmen zurück (oder Fehlertext)."""
     company = listing.get("company")
-    url = listing["url"] if company == "gewobag" else listing.get("request_url")
+    url = listing["url"] if company in ("gewobag", "stadtundland") else listing.get("request_url")
     if not url:
         return "kein Link zum Anfrageformular"
     resp = page.goto(url, wait_until="domcontentloaded", timeout=30_000)
@@ -182,13 +194,13 @@ def tick(frame, el):
     return el.is_checked()
 
 
-def fill(frame, person):
+def fill(frame, person, listing=None):
     """Alle sichtbaren Felder beantworten. Gibt (Anzahl, Liste unbekannter Fragen) zurück."""
     done = 0
     for _ in range(4):  # Antworten blenden Fragen ein und aus: einsammeln, bis sich nichts mehr ändert
         fresh, unknown = 0, []
         for item in frame.evaluate(COLLECT):
-            value = answer(item["kind"], item["label"], item["options"], person)
+            value = answer(item["kind"], item["label"], item["options"], person, listing)
             short = item["label"][:70]
             if value is None:
                 if short not in unknown:
@@ -237,7 +249,7 @@ def send_request(listing, person, send):
         frame = open_form(page, listing)
         if isinstance(frame, str):
             return "fehler", frame
-        filled, unknown = fill(frame, person)
+        filled, unknown = fill(frame, person, listing)
         if unknown:
             return "fehler", "Frage unbekannt, bitte selbst anfragen: " + " | ".join(unknown)[:200]
         invalid = frame.evaluate(INVALID)

@@ -220,9 +220,10 @@ FORM_ANCHOR = {"degewo": "#accordion-nl-rent-details"}
 # Gesellschaften, bei denen der Bot selbst anfragen kann
 SENDERS = {"howoge": howoge.send_request,
            "gewobag": wohnungshelden.send_request,     # Formular im echten Browser (Wunsch 05.12.2026)
-           "berlinovo": wohnungshelden.send_request}
+           "berlinovo": wohnungshelden.send_request,
+           "stadtundland": wohnungshelden.send_request}
 # Eigene Sternegrenze je Gesellschaft (sonst wbm_bot.MIN_STARS_SEND): Browser-Formulare erst ab 4
-SEND_MIN_STARS = {"gewobag": 4, "berlinovo": 4}
+SEND_MIN_STARS = {"gewobag": 4, "berlinovo": 4, "stadtundland": 4}
 
 
 def can_request(l, r):
