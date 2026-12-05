@@ -2,10 +2,11 @@
 """Einmaliges Werkzeug: im HOWOGE-Portal anmelden und "Termin buchen" nur ansehen. Klickt NICHTS an.
 
 Gibt aus: ob die Anmeldung klappt und wie viele Bestätigen-Knöpfe howoge_portal.py finden würde.
-Andere Knopf-Beschriftungen nur als Anzahl (sie könnten Adresse oder Datum enthalten; das Protokoll
-ist öffentlich). Braucht HOWOGE_PASSWORT und WBM_PERSON_JSON (oder HOWOGE_EMAIL).
+Alle Knopf-Beschriftungen, aber Ziffern geschwärzt (#) und gekürzt: sie könnten Adresse oder
+Datum enthalten, und das Protokoll ist öffentlich. Braucht HOWOGE_PASSWORT und WBM_PERSON_JSON (oder HOWOGE_EMAIL).
 """
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -31,6 +32,9 @@ def main():
         print(f"Bestätigen-Knöpfe: {len(found)} {sorted({t for t, _ in found})}")
         print(f"Tabu-Knöpfe (absagen o.ä.): {sum(1 for t, _ in all_buttons if howoge_portal.NEVER.search(t))}")
         print(f"Knöpfe insgesamt: {len(all_buttons)}")
+        for t, _ in all_buttons:
+            mark = "OK  " if (t, _) in found else "TABU" if howoge_portal.NEVER.search(t) else "    "
+            print(f"   {mark} {re.sub(r'[0-9]', '#', ' '.join(t.split()))[:40]}")
     page.close()
     browser.close()
 
