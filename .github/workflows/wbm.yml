@@ -55,9 +55,11 @@ jobs:
         if: always()            # unabhängig vom WBM-Bot
         timeout-minutes: 4
         env:
-          WBM_SEND: ${{ vars.WBM_SEND }}               # 1 = HOWOGE wirklich anfragen, sonst Trockenlauf
+          WBM_SEND: ${{ vars.WBM_SEND }}               # 1 = HOWOGE, Gewobag, Berlinovo wirklich anfragen, sonst Trockenlauf
           MAX_WARM_SEND: ${{ secrets.MAX_WARM_SEND || vars.MAX_WARM_SEND }}      # höchste Gesamtmiete für Anfragen; leer = keine Grenze
           WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
+          HAUSHALT_EINKOMMEN: ${{ secrets.HAUSHALT_EINKOMMEN }}   # Einkommensfragen (Gewobag, Berlinovo)
+          ANFRAGE_TEXT: ${{ secrets.ANFRAGE_TEXT }}             # optional: eigener Text statt Standardtext
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RUN_SOURCE: ${{ inputs.source }}
         run: python ibw_bot.py

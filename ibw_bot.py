@@ -25,6 +25,7 @@ import howoge
 import offers
 import rating
 import wbm_bot
+import wohnungshelden
 from wbm_bot import ALLOW_WBS, MAX_KALTMIETE, MAX_ROOMS, MAX_WARMMIETE, MIN_ROOMS
 
 URL = "https://www.inberlinwohnen.de/wohnungsfinder/"
@@ -217,14 +218,18 @@ def describe(l, stars, why, request=None):
 FORM_ANCHOR = {"degewo": "#accordion-nl-rent-details"}
 
 # Gesellschaften, bei denen der Bot selbst anfragen kann
-SENDERS = {"howoge": howoge.send_request}
+SENDERS = {"howoge": howoge.send_request,
+           "gewobag": wohnungshelden.send_request,     # Formular im echten Browser (Wunsch 05.12.2026)
+           "berlinovo": wohnungshelden.send_request}
+# Eigene Sternegrenze je Gesellschaft (sonst wbm_bot.MIN_STARS_SEND): Browser-Formulare erst ab 4
+SEND_MIN_STARS = {"gewobag": 4, "berlinovo": 4}
 
 
 def can_request(l, r):
     """Automatisch anfragen nur, wenn alles sicher bekannt ist und passt (wie beim WBM-Bot)."""
     return (l["company"] in SENDERS and l["district"] is True and l["wbs"] is False
             and l["price"] is not None and l["rooms"] is not None and l["rooms"] <= wbm_bot.MAX_ROOMS_SEND
-            and r.stars >= wbm_bot.MIN_STARS_SEND)
+            and r.stars >= SEND_MIN_STARS.get(l["company"], wbm_bot.MIN_STARS_SEND))
 
 
 # Bilder, die nicht zur Wohnung gehören (Logos, Symbole, WBS-Etiketten ...)

@@ -1574,6 +1574,45 @@ def test_browser_state_sealed_roundtrip():
             assert sealed.read_text() == box
 
 
+
+def test_wohnungshelden_answers():
+    """Formular-Fragen: nur sichere Antworten, alles andere unbekannt (dann wird nichts gesendet)."""
+    import wohnungshelden as wh
+    person = dict(PERSON, telefon="0151", email="m@x.de")
+    with mock.patch.dict(os.environ, {"HAUSHALT_EINKOMMEN": "2.000", "ANFRAGE_TEXT": ""}):
+        a = lambda kind, label, opts=(): wh.answer(kind, label, list(opts), person)
+        assert wh.split_street("Teststr. 1") == ("Teststr.", "1") and wh.split_street("Am Hang 12a") == ("Am Hang", "12a")
+        assert a("text", "Vorname") == "Max" and a("text", "Nachname") == "Mustermann" and a("text", "Nr.") == "1"
+        assert a("text", "Straße") == "Teststr." and a("text", "Anmerkungen").startswith("Guten Tag")
+        assert a("text", "Gesamtzahl der einziehenden Personen (Erwachsene + Kinder) *") == "1"
+        assert a("text", "Adresszusatz") is wh.SKIP and a("text", "Lieblingsfarbe") is None
+        assert a("select", "Anrede Bitte auswählen") == "Herr" and a("select", "Stellen Sie diese Wohnungsanfrage für sich selbst") == "Für mich selbst"
+        assert a("radio", "Liegt Ihnen ein Wohnberechtigungsschein (WBS) vor? Ja Nein") == "Nein"
+        q = "Stehen Ihnen mehr als 1.333,00 € an monatlichem Netto-Haushaltseinkommen zur Verfügung"
+        assert a("radio", q) == "Ja"
+        span = "Richtwert für die Einkommensspanne: 1400 € - 2200 € # Liegt Ihr Haushaltsnettoeinkommen innerhalb oben stehender Einkommensspanne?"
+        assert a("radio", span) == "Ja"
+        assert a("radio", span.replace("1400 € - 2200 €", "2500 € - 3300 €")) == "Nein"
+        assert a("radio", "Richtwert für die Einkommensspanne: 1 € - 2 € # " + span) is None  # zwei Spannen: nicht raten
+        assert a("radio", "Seniorenwohnhaus. Sind Sie mindestens 55 Jahre alt?") is None
+        assert a("checkbox", "Hiermit bestätigen Sie, dass die von Ihnen gemachten Angaben den Tatsachen entsprechen") is True
+        assert a("checkbox", "Ihre Angaben für die Prüfung der Anmietvoraussetzungen sind freiwillig.") is wh.SKIP
+        assert a("checkbox", "Ich möchte den Newsletter") is None
+    with mock.patch.dict(os.environ, {"HAUSHALT_EINKOMMEN": ""}):
+        assert wh.answer("radio", q, [], person) is None  # Einkommen fehlt: nicht raten
+    assert wh.answer("text", "Telefonnummer", [], dict(person, telefon="")) is None  # Angabe fehlt
+
+
+def test_ibw_browser_senders_need_four_stars():
+    import ibw_bot
+    l = {"company": "gewobag", "district": True, "wbs": False, "price": 700.0, "rooms": 2}
+    three, four = rating.Rated("★★★", "", 3, 60, {}), rating.Rated("★★★★", "", 4, 75, {})
+    assert not ibw_bot.can_request(l, three) and ibw_bot.can_request(l, four)
+    assert ibw_bot.can_request(dict(l, company="berlinovo"), four) and not ibw_bot.can_request(dict(l, company="berlinovo"), three)
+    assert ibw_bot.can_request(dict(l, company="howoge"), three)  # HOWOGE bleibt bei MIN_STARS_SEND (3)
+    assert not ibw_bot.can_request(dict(l, company="degewo"), four)  # Captcha: nie automatisch
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
