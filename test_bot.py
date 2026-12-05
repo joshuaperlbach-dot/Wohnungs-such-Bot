@@ -1251,6 +1251,16 @@ def datetime_now():
 
 
 
+
+def test_howoge_portal_buttons():
+    """Nur Annehmen-Knöpfe klicken, nie Absagen."""
+    import howoge_portal as h
+    ok = lambda t: bool(h.CONFIRM.search(t)) and not h.NEVER.search(t)
+    assert ok("Termin bestätigen") and ok("Bestätigen") and ok("Termin buchen") and ok("Buchen")
+    assert not ok("Termin absagen") and not ok("Absagen") and not ok("Termin nicht wahrnehmen")
+    assert not ok("Termine anzeigen") and not ok("Anmelden") and not ok("Abbrechen")
+
+
 def test_howoge_portal_mails():
     """HOWOGE-Portal (easysquare): Eingang ist kein Alarm, die Einladung schon (dringend)."""
     import mail_check
@@ -1293,8 +1303,22 @@ def test_howoge_portal_mails():
                       "in Kürze findet Ihr Wohnungsbesichtigungstermin (AP944802) statt. Unser Serviceteam freut sich, "
                       "Sie am 20.11.2026 um 13:00 Uhr in der Rotkamp 9 zu begrüßen.")
     assert mail_check.process([erinnerung], store, set(), now) == [] and store["offers"]["r"].get("reply") is None
-    notes = mail_check.process([einladung], store, set(), now)
-    assert store["offers"]["r"]["reply"] == "einladung" and len(notes) == 1 and notes[0].startswith("EINLADUNG"), notes
+    import howoge_portal
+    pending = howoge_portal.PENDING
+    howoge_portal.PENDING = Path(tempfile.mkdtemp()) / "termine.json"
+    try:
+        notes = mail_check.process([einladung], store, set(), now)
+        # Einladung geht an howoge_portal.py, das den Termin im Portal bestätigt
+        assert json.loads(howoge_portal.PENDING.read_text()) == [{"key": "r", "where": "Rotkamp 9, 13053 Berlin"}]
+        auskunft = mail("<e7@x>", "Ihr Interesse Rotkamp 9, 0301, 13053 Berlin",
+                        "Um Ihre Anfrage weiter bearbeiten zu können, bitten wir Sie, weitere Informationen zu Ihrem "
+                        "Haushalt hochzuladen: [ Link in die Selbstauskunft](https://portal1s.easysquare.com/x)")
+        chance = mail_check.process([auskunft], store, set(), now)
+        assert len(chance) == 1 and chance[0].startswith("HOWOGE-CHANCE") and "WBM" not in chance[0], chance
+    finally:
+        howoge_portal.PENDING = pending
+    assert store["offers"]["r"]["reply"] == "selbstauskunft"
+    assert len(notes) == 1 and notes[0].startswith("EINLADUNG"), notes
     assert "Rotkamp 9" in notes[0] and "24 Stunden" in notes[0]
     assert wbm_bot.push_headers(notes[0], urgent=True)["Priority"] == "urgent"
 

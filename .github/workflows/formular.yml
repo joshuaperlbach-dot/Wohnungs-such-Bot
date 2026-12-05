@@ -31,5 +31,7 @@ jobs:
           ARG: ${{ inputs.arg }}
           MAIL_USER: ${{ secrets.MAIL_USER }}            # nur für tools/mail_ids.py
           MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}    # nur für tools/howoge_portal_ansehen.py
+          HOWOGE_PASSWORT: ${{ secrets.HOWOGE_PASSWORT }}
         run: |
           case "$SKRIPT" in tools/*.py) python "$SKRIPT" ;; *) echo "nur tools/*.py"; exit 1 ;; esac
