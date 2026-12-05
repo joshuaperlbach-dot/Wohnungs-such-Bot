@@ -25,6 +25,7 @@
     --idle: #1c1c1d; --idle-ink: #d6d1c6;
     --late: #3a1f1b; --late-ink: #e7a99f;
     --red: #b83a2d; --blue: #6f97a6;
+    --asked: #e66aa3; --asked-ink: #1a0b12;   /* Pink = angefragt, überall gleich (Wunsch 05.12.2026) */
     --hi: rgba(255,255,255,.055); --lo: rgba(0,0,0,.7);
     --grad-raised: linear-gradient(145deg, #1a1a1b, #111112);
     --sh-raised: -3px -3px 8px var(--hi), 4px 4px 11px var(--lo);
@@ -92,6 +93,8 @@
   .badge { display: inline-block; border-radius: 999px; padding: 2px 8px; font: 600 11px var(--mono);
            margin-left: 8px; letter-spacing: .02em; vertical-align: 1px; background: var(--sent); color: var(--sent-ink); }
   .badge.soon { background: var(--star); color: #1c1300; }
+  .badge.asked { background: var(--asked); color: var(--asked-ink); }
+  .card.asked { outline: 2px solid var(--asked); outline-offset: -2px; }
   main { padding: 14px 16px 48px; max-width: 720px; margin: 0 auto; }
   .card { background: var(--grad-raised); border-radius: 22px; margin-bottom: 18px; overflow: hidden;
           border: 1px solid rgba(255,255,255,.035); box-shadow: var(--sh-raised); }
@@ -264,7 +267,7 @@
   .key .scalek { width: 30px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, rgb(138,134,126), rgb(222,182,58), rgb(122,196,104)); }
   .key .topk { background: #a97df5; box-shadow: 0 0 6px #a97df5; }
   .key .hubk { background: #fff; box-shadow: 0 0 0 2px #050505, 0 0 0 3px rgba(255,255,255,.3); }
-  .key .askk { background: rgb(122,196,104); width: 12px; height: 12px; border: 2px solid #fff; }
+  .key .askk { background: var(--asked); width: 12px; height: 12px; border: 2px solid #fff; }
   .key .ringk { width: 16px; height: 0; border-top: 3px solid #fff; border-radius: 0; }
   .key .placek { background: #fff; border-radius: 0; transform: rotate(45deg); width: 8px; height: 8px; }
   .river { width: 100%; height: auto; display: block; overflow: visible; }
@@ -752,9 +755,9 @@ function drawNightMap(L, mapBox, flats, places) {
     for (const p of places) L.circleMarker([p.lat, p.lon], { radius: 5, color: "#000", weight: 2, fillColor: "#fff", fillOpacity: 1 })
       .addTo(map).bindTooltip(p.name, { permanent: true, direction: "right", offset: [6, 0], className: "placelabel" });
   }
-  // Wohnungen: Farbe wie im Netzdiagramm, angefragte mit weißem Ring
+  // Wohnungen: Farbe wie im Netzdiagramm, angefragte pink mit weißem Ring
   for (const it of flats) {
-    const c = radarColor(it);
+    const c = it.asked ? "#e66aa3" : radarColor(it);
     const m = L.circleMarker(it.ll, { pane: bm ? "flats" : "overlayPane", radius: it.asked ? 6 : 3.6,
       color: it.asked ? "#fff" : c, weight: it.asked ? 2 : 0, fillColor: c, fillOpacity: it.asked ? 1 : 0.9,
       className: "flat" + (it.asked ? " asked" : ""), interactive: false }).addTo(map);
@@ -841,6 +844,15 @@ function renderStats(list) {
     el("small", null, `Seit ${first.toLocaleDateString("de-DE", { day: "numeric", month: "long" })}, im Schnitt ${(items.length / days).toLocaleString("de-DE", { maximumFractionDigits: 1 })} passende Angebote am Tag. ${visited.length} Besichtigung${visited.length === 1 ? "" : "en"}.`));
   wrap.append(lede);
 
+  // ---------- Fluss: wer angefragt hat, bei welcher Gesellschaft
+  if (asked.length) {
+    const top = Object.entries(asked.reduce((m, it) => (m[it.company] = (m[it.company] || 0) + 1, m), {})).sort((a, b) => b[1] - a[1])[0];
+    const who = block(`${asked.length} Anfragen: ${nBot} vom Bot, ${nMe} von dir`,
+      `Links wer angefragt hat, rechts bei welcher Gesellschaft. Je breiter das Band, desto mehr Anfragen. Die meisten gingen an ${COMPANY[top[0]] || top[0]} (${top[1]}). Pink heißt überall in der App: angefragt.`);
+    who.append(whoFlow(asked, byHand));
+    wrap.append(who);
+  }
+
   // ---------- Nachtplan: jede Wohnung ein Licht
   const pos = it => Array.isArray(it.coord) && it.coord.length === 2 ? it.coord : coordsByKey[it.k];
   const lit = items.filter(it => pos(it));
@@ -918,7 +930,7 @@ function renderStats(list) {
   const pts = items.filter(it => it.price && it.size && it.size < 120 && it.price < 1400);
   const qmAll = avg(pts.map(it => it.price / it.size));
   const sc = block(`Im Schnitt zahlst du ${num(qmAll, 1)} € warm pro m²`,
-    "Jede Wohnung ein Punkt: rechts größer, oben teurer. Gestrichelt: 12, 15 und 18 € pro m². Weiß umrandet: angefragt.");
+    "Jede Wohnung ein Punkt: rechts größer, oben teurer. Gestrichelt: 12, 15 und 18 € pro m². Pink mit weißem Rand: angefragt.");
   sc.append(scatter(pts, isAsked));
   wrap.append(sc);
 
@@ -929,7 +941,7 @@ function renderStats(list) {
   for (const it of items) { const d = new Date(it.online_since); if (!isFinite(d)) continue; const w = weeks.get(wkKey(d)); if (w) w[isAsked(it) ? 1 : 0]++; }
   const wv = [...weeks.entries()];
   const wsec = block(`Jede Woche etwa ${Math.round(avg(wv.slice(0, -1).map(([, v]) => v[0] + v[1])) || 0)} passende Angebote`,
-    "Höhe = passende Angebote der Woche, grüner Teil = angefragt. Die letzte Säule ist die laufende Woche.");
+    "Höhe = passende Angebote der Woche, pinker Teil = angefragt. Die letzte Säule ist die laufende Woche.");
   wsec.append(weekBars(wv));
   wrap.append(wsec);
 
@@ -946,20 +958,31 @@ function ringInside(c) {   // Punkt im Polygon des S-Bahn-Rings (wie rating.py, 
 }
 
 function river(asked, outcome) {   // Sankey: Gesellschaft -> Ergebnis
+  return sankey(asked, { left: it => COMPANY[it.company] || it.company || "?", right: outcome, order: Object.keys(OUTCOME),
+    color: o => OUTCOME[o].color, name: o => OUTCOME[o].name, label: "Was aus den Anfragen wurde" });
+}
+
+function whoFlow(asked, byHand) {   // Sankey: wer angefragt hat -> bei welcher Gesellschaft (alles Pink = angefragt)
+  return sankey(asked, { left: it => byHand(it) ? "Du" : "Bot", right: it => COMPANY[it.company] || it.company || "?",
+    leftOrder: ["Bot", "Du"], color: () => "var(--asked)", name: c => c, label: "Wer angefragt hat, bei welcher Gesellschaft" });
+}
+
+function sankey(asked, cfg) {   // zwei Spalten, Bänder je Paar; cfg: left, right, order/leftOrder, color, name, label
   const W = 360, unit = Math.max(6, Math.min(12, 300 / Math.max(1, asked.length))), gap = 10, lx = 92, rx = W - 112, nw = 8;
   const left = {}, right = {}, link = {};
   for (const it of asked) {
-    const c = COMPANY[it.company] || it.company || "?", o = outcome(it);
+    const c = cfg.left(it), o = cfg.right(it);
     left[c] = (left[c] || 0) + 1; right[o] = (right[o] || 0) + 1;
     link[c + "|" + o] = (link[c + "|" + o] || 0) + 1;
   }
-  const L = Object.entries(left).sort((a, b) => b[1] - a[1]);
-  const R = Object.keys(OUTCOME).filter(o => right[o]).map(o => [o, right[o]]);
-  const hL = L.reduce((s, [, v]) => s + v * unit, 0) + gap * (L.length - 1);
-  const hR = R.reduce((s, [, v]) => s + v * unit, 0) + gap * (R.length - 1);
-  const H = Math.max(hL, hR) + 8;
-  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, class: "river", role: "img", "aria-label": "Was aus den Anfragen wurde" });
-  const place = (arr, h) => { let y = (H - h) / 2; const pos = {}; for (const [n, v] of arr) { pos[n] = { y, h: v * unit, off: 0 }; y += v * unit + gap; } return pos; };
+  const L = cfg.leftOrder ? cfg.leftOrder.filter(c => left[c]).map(c => [c, left[c]]) : Object.entries(left).sort((a, b) => b[1] - a[1]);
+  const R = cfg.order ? cfg.order.filter(o => right[o]).map(o => [o, right[o]]) : Object.entries(right).sort((a, b) => b[1] - a[1]);
+  const slot = v => Math.max(v * unit, 28);   // kleine Knoten brauchen trotzdem Platz für zwei Zeilen Beschriftung
+  const hL = L.reduce((s, [, v]) => s + slot(v), 0) + gap * (L.length - 1);
+  const hR = R.reduce((s, [, v]) => s + slot(v), 0) + gap * (R.length - 1);
+  const H = Math.max(hL, hR) + 16;
+  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, class: "river", role: "img", "aria-label": cfg.label });
+  const place = (arr, h) => { let y = (H - h) / 2; const pos = {}; for (const [n, v] of arr) { pos[n] = { y: y + (slot(v) - v * unit) / 2, h: v * unit, off: 0 }; y += slot(v) + gap; } return pos; };
   const pl = place(L, hL), pr = place(R, hR);
   for (const [o] of R) for (const [c] of L) {   // Bänder, sortiert nach Ergebnis, damit sie sich wenig kreuzen
     const v = link[c + "|" + o]; if (!v) continue;
@@ -967,8 +990,8 @@ function river(asked, outcome) {   // Sankey: Gesellschaft -> Ergebnis
     a.off += h; b.off += h;
     const x0 = lx + nw, x1 = rx, mx = (x0 + x1) / 2;
     const band = svgEl("path", { d: `M${x0},${y0} C${mx},${y0} ${mx},${y1} ${x1},${y1} V${y1 + h} C${mx},${y1 + h} ${mx},${y0 + h} ${x0},${y0 + h} Z`,
-      fill: OUTCOME[o].color, class: "band" }, svg);
-    hover(band, () => [`${v} Anfrage${v === 1 ? "" : "n"}`, `${c} → ${OUTCOME[o].name}`]);
+      fill: cfg.color(o), class: "band" }, svg);
+    hover(band, () => [`${v} Anfrage${v === 1 ? "" : "n"}`, `${c} → ${cfg.name(o)}`]);
   }
   for (const [c, v] of L) {
     const p = pl[c];
@@ -979,8 +1002,8 @@ function river(asked, outcome) {   // Sankey: Gesellschaft -> Ergebnis
   }
   for (const [o, v] of R) {
     const p = pr[o];
-    svgEl("rect", { x: rx, y: p.y, width: nw, height: p.h, rx: 2, fill: OUTCOME[o].color }, svg);
-    const t = svgEl("text", { x: rx + nw + 8, y: p.y + p.h / 2 - 2 }, svg); t.textContent = OUTCOME[o].name;
+    svgEl("rect", { x: rx, y: p.y, width: nw, height: p.h, rx: 2, fill: cfg.color(o) }, svg);
+    const t = svgEl("text", { x: rx + nw + 8, y: p.y + p.h / 2 - 2 }, svg); t.textContent = cfg.name(o);
     const n = svgEl("text", { x: rx + nw + 8, y: p.y + p.h / 2 + 12, class: "sub" }, svg); n.textContent = `${v} Anfrage${v === 1 ? "" : "n"}`;
   }
   return svg;
@@ -1031,7 +1054,7 @@ function scatter(pts, isAsked) {
     const a = isAsked(p);
     const g = svgEl("g", { class: "pt" }, svg);
     svgEl("circle", { cx: X(p.size), cy: Y(p.price), r: 12, fill: "transparent" }, g);
-    svgEl("circle", { cx: X(p.size), cy: Y(p.price), r: a ? 4.6 : 3.2, fill: "var(--amber)", "fill-opacity": a ? 1 : 0.7,
+    svgEl("circle", { cx: X(p.size), cy: Y(p.price), r: a ? 4.6 : 3.2, fill: a ? "var(--asked)" : "var(--amber)", "fill-opacity": a ? 1 : 0.7,
       stroke: a ? "#fff" : "none", "stroke-width": 1.6 }, g);
     hover(g, () => [`${num(p.price)} € warm, ${num(p.size)} m²`, `${p.bezirk || ""}, ${COMPANY[p.company] || p.company || ""}`,
       `${"★".repeat(p.stars || 0)} ${num(p.price / p.size, 1)} €/m²${a ? ", angefragt" : ""}`]);
@@ -1049,7 +1072,7 @@ function weekBars(wv) {
     const g = svgEl("g", { class: "col" }, svg);
     svgEl("rect", { x: x - 3, y: wt - 6, width: bw + 6, height: H - wb - wt + 6, fill: "transparent" }, g);
     if (hT > 0) svgEl("path", { d: roundTop(x, H - wb, bw, hT), fill: "var(--amber)", "fill-opacity": 0.55 }, g);
-    if (hA > 0) svgEl("rect", { x, y: H - wb - hA, width: bw, height: hA, fill: "var(--sgreen)" }, g);
+    if (hA > 0) svgEl("rect", { x, y: H - wb - hA, width: bw, height: hA, fill: "var(--asked)" }, g);
     if (hA > 0 && hT - hA > 2) svgEl("line", { x1: x, x2: x + bw, y1: H - wb - hA, y2: H - wb - hA, stroke: "var(--nb)", "stroke-width": 2 }, g);
     svgEl("text", { x: x + bw / 2, y: H - wb - hT - 5, "text-anchor": "middle", class: "val" }, g).textContent = rest + ak;
     const d = new Date(t);
@@ -1177,6 +1200,11 @@ function makeCard(key, o, dreamView) {
     else if (o.points != null) stars.append(el("small", null, `${o.points} Punkte`));
     const v = viewing(o);
     if (v) stars.append(el("span", "badge " + v.cls, v.text));
+    // Angefragt: pink markiert (im Tab "Anfragen" ist alles angefragt, dort ohne Markierung)
+    if (view !== "mine" && isMine(key, o)) {
+      card.classList.add("asked");
+      if (!v) stars.append(el("span", "badge asked", "angefragt"));
+    }
     info.append(stars,
       mainLine(o),
       place(o),
