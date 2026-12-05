@@ -7213,11 +7213,11 @@
    "address": "Hosemannstraße 4, 10409 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0703-0183/gewobag_16c013c7-15b5-4f44-a448-23214bd1b342.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0703-0183/gewobag_2a39e16c-56f1-46ce-b9dd-aefb1dc88305.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0703-0183/gewobag_3d1e1dc0-53de-4689-bfae-faebf5f1351d.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0703-0183/gewobag_77a42899-13a4-415a-bfe6-4ee71e840b93.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0703-0183/gewobag_a762ff24-4d94-4428-be6d-40aafedfdbe4.jpg"
+    "img/a15e4fa3a412/01.jpg",
+    "img/a15e4fa3a412/02.jpg",
+    "img/a15e4fa3a412/03.jpg",
+    "img/a15e4fa3a412/04.jpg",
+    "img/a15e4fa3a412/05.jpg"
    ],
    "rooms": 2,
    "price": 731.6,
@@ -7287,8 +7287,12 @@
    "photo_tries": 0,
    "photos_checked": 8,
    "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0703-0183/gewobag_f0e5ad93-3809-4b10-af9b-c66eee6010f6.gif"
-   ]
+    "img/a15e4fa3a412/grundriss-01.gif"
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-05T12:25:29Z",
+   "via": "mail",
+   "photos_kept": true
   },
   "ibw-25284": {
    "source": "ibw",
@@ -7550,16 +7554,10 @@
    ]
   }
  },
- "updated": "2026-12-05T12:25:04Z",
+ "updated": "2026-12-05T12:27:10Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-03T14:46:07Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 2840
-  },
   {
    "at": "2026-12-03T14:46:07Z",
    "kind": "eingang",
@@ -7613,9 +7611,15 @@
    "kind": "absage",
    "matched": true,
    "chars": 2874
+  },
+  {
+   "at": "2026-12-05T12:25:29Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 2337
   }
  ],
- "last_auto": "2026-12-05T12:25:04Z",
+ "last_auto": "2026-12-05T12:27:10Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
