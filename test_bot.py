@@ -1253,7 +1253,10 @@ def test_howoge_portal_mails():
                         "Damit wir Ihre Anfrage bearbeiten und Ihnen gegebenenfalls eine Einladung zuschicken können")
     einladung = mail("<e3@x>", "Einladung Terminbuchung Rotkamp 9, 0301, 13053 Berlin",
                      "wir freuen uns, Ihnen zu Rotkamp 9 in 13053 Berlin einen Besichtigungstermin anbieten zu können. "
-                     "Falls Sie den Termin nicht wahrnehmen können, bitten wir Sie, rechtzeitig abzusagen.")
+                     "Bitte loggen Sie sich zuerst im Portal ein und bestätigen Sie innerhalb der nächsten 24 Stunden "
+                     "den vorgeschlagenen Termin. Falls Sie den Termin nicht wahrnehmen können, bitten wir Sie, "
+                     "rechtzeitig abzusagen.\n\nTerminbestätigung: [Link zu Termin buchen](https://portal1s.easysquare.com/x)")
+    # 1.12.2026: wegen "Terminbestätigung" unten als Eingang gewertet, keine Push-Meldung
     store = {"offers": {"r": {"address": "Rotkamp 9, 13053 Berlin", "company": "howoge", "requested": "gesendet"}}}
     notes = mail_check.process([eingang, registrieren], store, set(), now)
     assert notes == [] and store["offers"]["r"].get("reply") is None, (notes, store)

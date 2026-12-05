@@ -307,3 +307,5 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
   ng-select-Auswahllisten (Gewobag/Wohnungshelden): Anrede und "für sich selbst" werden angetippt.
 - 3.12.2026: Fotos ohne Lageplan/Stadtkarte/Werbetafel (Beschriftung alt=..., NOT_PHOTO), Vorschaubild von
   inberlinwohnen nur noch, wenn die Gesellschaft weniger als 2 eigene Fotos hat (sonst doppelt). PHOTOS_VERSION 8.
+- 5.12.2026: HOWOGE-Einladung (Joachimsthaler Str. 20, 1.12.) verpasst: die Mail enthält unten "Terminbestätigung:
+  Link zu Termin buchen" und passte deshalb auf RECEIPT. Jetzt REAL_INVITE vor dem Eingang. Einmalig nachgetragen.
