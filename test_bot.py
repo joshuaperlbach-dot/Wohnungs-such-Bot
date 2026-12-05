@@ -1544,6 +1544,36 @@ def test_howoge_post_error_and_direct_request_links():
         assert g["request_url"] == "https://tenant.immomio.com/apply/abc-123"
 
 
+
+def test_browser_state_sealed_roundtrip():
+    """Browser-Cookies: verschlüsselt speichern, Klartext weg, falscher Schlüssel -> ohne Cookies starten."""
+    import secret_box
+    with tempfile.TemporaryDirectory() as td:
+        state, sealed = Path(td) / "state.json", Path(td) / "state.enc"
+        data = {"cookies": [{"name": "sid", "value": "geheim", "domain": ".degewo.de"}], "origins": []}
+        state.write_text(json.dumps(data))
+        with mock.patch.dict(os.environ, {"BROWSER_STATE_KEY": "k1"}):
+            assert browser.store(state, sealed) is True
+            assert not state.exists() and "geheim" not in sealed.read_text()
+            box = sealed.read_text()
+            # nicht mit dem Mail-Schlüssel lesbar, auch bei gleichem Passwort
+            try:
+                secret_box.unseal("k1", box.strip())
+                assert False, "Mail-Salt darf die Cookies nicht öffnen"
+            except Exception:
+                pass
+            assert browser.restore(state, sealed) is True and json.loads(state.read_text()) == data
+            assert browser.store(state, sealed) is False and sealed.read_text() == box  # unverändert: kein Commit
+            assert not state.exists()
+        with mock.patch.dict(os.environ, {"BROWSER_STATE_KEY": "falsch"}):
+            state.write_text("{}")  # Rest eines alten Laufs
+            assert browser.restore(state, sealed) is False and not state.exists()
+        with mock.patch.dict(os.environ, {"BROWSER_STATE_KEY": ""}):
+            state.write_text(json.dumps(data))
+            assert browser.store(state, sealed) is False and not state.exists()  # ohne Secret: nur löschen
+            assert sealed.read_text() == box
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
