@@ -7301,7 +7301,7 @@
    ]
   }
  },
- "updated": "2026-12-06T17:22:21Z",
+ "updated": "2026-12-06T17:24:34Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7366,7 +7366,7 @@
    "chars": 400
   }
  ],
- "last_auto": "2026-12-06T17:22:21Z",
+ "last_auto": "2026-12-06T17:24:34Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9110,103 +9110,6 @@
    "dream": 70,
    "why_not": [
     "1489 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-24955": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10506-157.html?t=ibw",
-   "title": "Willkommen in der Genslerstraße  in 13055 Berlin.",
-   "address": "Genslerstraße 39, 13055 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1795973048-AiwOj2Kz4s.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/b/6/csm_552c242b27fd5190a2bf58388baed0d2_b584caf41c.webp",
-    "https://www.howoge.de/fileadmin/_processed_/3/0/csm_c9e8654a74843b1f30adcdc4a05792e6_ea6665048c.webp",
-    "https://www.howoge.de/fileadmin/_processed_/6/3/csm_e21e9af786e9fad6742878f515491d19_a300dc461a.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/2/7/csm_46b240b20ab0ccc5d64fb6792171f7c4_25b816ea9f.webp",
-    "https://www.howoge.de/fileadmin/_processed_/1/0/csm_7f86531fa59efa778af5e9ba238e33e0_35ee004138.webp",
-    "https://www.howoge.de/fileadmin/_processed_/9/f/csm_5612de3e3ec5da56444f90456a6cc79d_05fd297efa.webp",
-    "https://www.howoge.de/fileadmin/_processed_/0/f/csm_d020a4c9ce14d0c2099809545fa5fd27_4bc3b0f9f4.webp",
-    "https://www.howoge.de/fileadmin/_processed_/e/5/csm_28d67bfdb0a9c59888acbb811efdb367_894281b34e.webp",
-    "https://www.howoge.de/fileadmin/_processed_/b/c/csm_fc316aff9d6deff1e52da1ada00146fa_ac5ad652e0.webp",
-    "https://www.howoge.de/fileadmin/_processed_/4/2/csm_b2312cec9e10724148929554caee7ece_7043c4fb91.webp"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/c/c/csm_38869fc7602e54f12ca1a471d56e71bb_400eb6bc00.webp"
-   ],
-   "rooms": 2,
-   "price": 1091.5,
-   "cold": 885.0,
-   "size": 59.0,
-   "floor": 4,
-   "levels": 3,
-   "year": 1940,
-   "stars": 3,
-   "why": "59 m², ~1.7 km zur Arbeit (Luftlinie), Kiez wenig los (42 Lokale/Läden), Park nah, 2,5 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1940",
-   "points": 55,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     7.5,
-     16
-    ],
-    "Lage": [
-     8.0,
-     8
-    ],
-    "Zentrum": [
-     4.4,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.9,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-29T17:24:08.000000Z",
-   "coord": [
-    52.53503291,
-    13.49773734
-   ],
-   "dream": 69,
-   "why_not": [
-    "1092 € warm"
    ],
    "dream_checked": true
   },
