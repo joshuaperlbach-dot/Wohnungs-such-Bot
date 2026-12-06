@@ -1,88 +1,5 @@
 {
  "offers": {
-  "ibw-24009": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20272-233.html?t=ibw",
-   "title": "Wohnung in Berlin",
-   "address": "Frankfurter Allee 174, 10365 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/dbb5c03b2a81/02.jpg",
-    "img/dbb5c03b2a81/03.webp",
-    "img/dbb5c03b2a81/04.webp",
-    "img/dbb5c03b2a81/05.webp",
-    "img/dbb5c03b2a81/06.webp",
-    "img/dbb5c03b2a81/07.webp"
-   ],
-   "photos_checked": 8,
-   "rooms": 2,
-   "price": 652.77,
-   "cold": 416.74,
-   "size": 52.4,
-   "floor": 10,
-   "levels": 18,
-   "year": 1973,
-   "stars": 3,
-   "why": "52.4 m², ~5.1 km zur Arbeit (Luftlinie), Kiez wenig los (39 Lokale/Läden), Park nah, Ringbahn nah, Aufzug, 10. Etage, Baujahr 1973, Hochhaus (18 Etagen)",
-   "points": 59,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     7.2,
-     16
-    ],
-    "Lage": [
-     4.8,
-     10
-    ],
-    "Ringbahn": [
-     6.0,
-     6
-    ],
-    "ÖPNV": [
-     2.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.9,
-     9
-    ],
-    "Hochhaus": [
-     0.0,
-     5
-    ],
-    "Größe": [
-     5.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     6
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-06T09:47:09Z",
-   "requested": "gesendet",
-   "confirm": "bestaetigt",
-   "requested_at": "2026-11-06T09:48:20Z",
-   "photos_kept": true,
-   "photo_tries": 12
-  },
   "ibw-24044": {
    "source": "ibw",
    "company": "gewobag",
@@ -7474,7 +7391,7 @@
    ]
   }
  },
- "updated": "2026-12-06T09:46:15Z",
+ "updated": "2026-12-06T09:48:21Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7539,7 +7456,7 @@
    "chars": 400
   }
  ],
- "last_auto": "2026-12-06T09:46:15Z",
+ "last_auto": "2026-12-06T09:48:21Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
