@@ -948,8 +948,8 @@
    "requested": "gesendet",
    "confirm": "bestaetigt",
    "requested_at": "2026-11-16T13:14:40Z",
-   "reply": "selbstauskunft",
-   "reply_at": "2026-11-23T07:24:48Z",
+   "reply": "absage",
+   "reply_at": "2026-12-06T00:33:37Z",
    "photos_kept": true,
    "termin": "2026-11-20T12:00:00Z",
    "photo_tries": 11
@@ -7556,16 +7556,10 @@
    ]
   }
  },
- "updated": "2026-12-06T00:32:49Z",
+ "updated": "2026-12-06T00:34:45Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-03T14:46:07Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 2325
-  },
   {
    "at": "2026-12-03T17:45:42Z",
    "kind": "bestaetigung",
@@ -7619,9 +7613,15 @@
    "kind": "antwort",
    "matched": false,
    "chars": 446
+  },
+  {
+   "at": "2026-12-06T00:33:37Z",
+   "kind": "absage",
+   "matched": true,
+   "chars": 400
   }
  ],
- "last_auto": "2026-12-06T00:32:49Z",
+ "last_auto": "2026-12-06T00:34:45Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
