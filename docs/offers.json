@@ -7123,7 +7123,7 @@
    ]
   }
  },
- "updated": "2026-12-07T10:19:11Z",
+ "updated": "2026-12-07T10:21:36Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7188,7 +7188,7 @@
    "chars": 2902
   }
  ],
- "last_auto": "2026-12-07T10:19:11Z",
+ "last_auto": "2026-12-07T10:21:36Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -7827,6 +7827,102 @@
    "dream": 75,
    "why_not": [
     "1693 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25325": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02551-0201-0088",
+   "title": "2 Zimmerwohnung im Neubau ab 01.01.2027!",
+   "address": "Kiefholzstraße 404, 12435 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796638689-ZV63DvoiOF.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_4b4300ba-187d-432e-bc5f-ee8098ab5786.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_b46cd849-4c08-4927-8de2-400edc9f9a5c.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_import_2019-07-02_01_0100-02551-bild1-hausansicht.jpg.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_374a91c7-554d-4879-9513-9a175c133b3d.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_7741efde-dd2d-4dcf-903f-da0a8e87d934.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_3837c9f0-a33b-4cd1-a7fd-add646c1c4a2.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_a569523f-4330-4943-870b-fbcba8c075eb.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_a403ecff-e5dc-4c60-8695-290427731cbd.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_c62a5f35-f6c5-47b9-b66e-82b89bb2bac3.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_51b53945-ef92-40bc-9e1f-4157d3a85cb4.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02551-0201-0088/gewobag_6c66c14e-a39a-4c00-9bbe-db4646bb5e03.gif"
+   ],
+   "rooms": 2,
+   "price": 1489.26,
+   "cold": 1166.26,
+   "size": 63.87,
+   "floor": 0,
+   "levels": 5,
+   "year": 2015,
+   "stars": 3,
+   "why": "63.87 m², zur Arbeit (Luftlinie) Kreuzberg ~3.3 km, Hohenschönhausen ~7.5 km, Kiez wenig los (49 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, EG, Baujahr 2015",
+   "points": 60,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     8.2,
+     16
+    ],
+    "Lage": [
+     4.4,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     0.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     8.2,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-07T10:18:09.000000Z",
+   "request_url": null,
+   "coord": [
+    52.48767589,
+    13.45629215
+   ],
+   "dream": 75,
+   "why_not": [
+    "1489 € warm"
    ],
    "dream_checked": true
   },
