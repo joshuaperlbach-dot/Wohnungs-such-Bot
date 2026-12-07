@@ -7045,19 +7045,15 @@
    "requested": "gesendet",
    "confirm": "formular",
    "requested_at": "2026-12-07T12:36:30Z",
-   "photos_kept": true
+   "photos_kept": true,
+   "reply": "einladung",
+   "reply_at": "2026-12-07T14:06:52Z"
   }
  },
- "updated": "2026-12-07T14:04:50Z",
+ "updated": "2026-12-07T14:08:07Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-04T11:39:56Z",
-   "kind": "absage",
-   "matched": true,
-   "chars": 2374
-  },
   {
    "at": "2026-12-04T17:10:44Z",
    "kind": "absage",
@@ -7111,9 +7107,15 @@
    "kind": "formular",
    "matched": true,
    "chars": 2766
+  },
+  {
+   "at": "2026-12-07T14:06:52Z",
+   "kind": "einladung",
+   "matched": true,
+   "chars": 3469
   }
  ],
- "last_auto": "2026-12-07T14:04:50Z",
+ "last_auto": "2026-12-07T14:08:07Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
