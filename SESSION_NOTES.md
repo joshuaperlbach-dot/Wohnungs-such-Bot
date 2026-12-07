@@ -309,3 +309,6 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
   inberlinwohnen nur noch, wenn die Gesellschaft weniger als 2 eigene Fotos hat (sonst doppelt). PHOTOS_VERSION 8.
 - 5.12.2026: HOWOGE-Einladung (Joachimsthaler Str. 20, 1.12.) verpasst: die Mail enthält unten "Terminbestätigung:
   Link zu Termin buchen" und passte deshalb auf RECEIPT. Jetzt REAL_INVITE vor dem Eingang. Einmalig nachgetragen.
+- 7.12.2026: Gewobag Grellstraße 51 (4 Sterne) nicht angefragt: "kein Anfrage-Knopf", später war er da. Jetzt
+  lädt wohnungshelden.open_form bis zu 3x neu (je 8 s), und ibw_bot.retry_requests versucht es in den nächsten
+  3 Läufen erneut (store.request_retry), Push nur bei Erfolg.
