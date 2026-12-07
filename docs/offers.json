@@ -2530,95 +2530,6 @@
    "photos_kept": true,
    "photo_tries": 0
   },
-  "ibw-24961": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1140-00649-0137-0603.html",
-   "title": "1-Zimmerwohnung in der Gropiusstadt",
-   "address": "Walter-Franck-Zeile 9, 12353 Berlin",
-   "bezirk": "Neukölln",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6813-degewo_c45ff809-b66d-416b-99bc-1024cf9019e5.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6813-degewo_a078ae1f-3b85-4aa0-a574-fb496724ce67.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/9/6/csm_6813-degewo_278a8efc-aee1-4c0c-a7d4-bd43efecfcee_f8c1b23b4f.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/a/f/csm_6813-degewo_a7e4b802-7229-445d-81bf-0215272b8b6f_79efdcce99.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6813-degewo_8d93063b-0d47-4528-84a0-0f280e5851b6.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6813-degewo_7c4c3328-5776-41ae-9ccb-5deca5071178.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6813-degewo_c4457b86-b20f-4459-8736-4f1688f81b34.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6813-degewo_59c9f5a8-3220-410f-995f-aced737d1670.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6813-degewo_7a1160a0-8d2c-4f99-ac04-96934cb94a6d.jpg"
-   ],
-   "photos_checked": 8,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/4/1/csm_6813-degewo_aa27b770-fb34-4892-82f4-cb47d269719a_818484a1d3.jpg"
-   ],
-   "rooms": 1,
-   "price": 534.92,
-   "cold": 414.27,
-   "size": 39.56,
-   "floor": 6,
-   "levels": 9,
-   "year": 1969,
-   "stars": 2,
-   "why": "39.56 m², ~14.4 km zur Arbeit (Luftlinie), Kiez wenig los (14 Lokale/Läden), Park nah, 5,5 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 6. Etage, Baujahr 1969, Hochhaus (9 Etagen)",
-   "points": 42,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     1.3,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T08:21:07Z",
-   "coord": [
-    52.42204055,
-    13.46879483
-   ],
-   "photo_tries": 0
-  },
   "ibw-24966": {
    "source": "ibw",
    "company": "degewo",
@@ -7301,7 +7212,7 @@
    ]
   }
  },
- "updated": "2026-12-07T08:19:59Z",
+ "updated": "2026-12-07T08:22:39Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7366,7 +7277,7 @@
    "chars": 400
   }
  ],
- "last_auto": "2026-12-07T08:19:59Z",
+ "last_auto": "2026-12-07T08:22:39Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
