@@ -7212,7 +7212,7 @@
    ]
   }
  },
- "updated": "2026-12-07T11:16:02Z",
+ "updated": "2026-12-07T11:18:00Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7277,7 +7277,7 @@
    "chars": 2766
   }
  ],
- "last_auto": "2026-12-07T11:16:02Z",
+ "last_auto": "2026-12-07T11:18:00Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8966,89 +8966,6 @@
    "dream": 68,
    "why_not": [
     "1505 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-24990": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00285",
-   "title": "Gemütliche, Lichtdurchflutete 2-Zimmer-Wohnung mit Balkon",
-   "address": "Höhndorfstraße 21, 12101 Berlin",
-   "bezirk": "Tempelhof-Schöneberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796037429-BAx1WA9gSU.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 2,
-   "price": 702.2,
-   "cold": 535.2,
-   "size": 51.81,
-   "floor": 3,
-   "levels": 5,
-   "year": 1932,
-   "stars": 4,
-   "why": "51.81 m², ~11.3 km zur Arbeit (Luftlinie), Kiez wenig los (42 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 3. Etage, Baujahr 1932",
-   "points": 73,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     7.5,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     4.8,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T11:17:09.000000Z",
-   "coord": [
-    52.483528,
-    13.37450018
-   ],
-   "dream": 67,
-   "why_not": [
-    "Tempelhof-Schöneberg"
    ],
    "dream_checked": true
   },
