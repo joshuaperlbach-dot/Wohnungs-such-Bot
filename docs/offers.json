@@ -7121,7 +7121,7 @@
    ]
   }
  },
- "updated": "2026-12-07T09:37:33Z",
+ "updated": "2026-12-07T09:39:26Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7186,7 +7186,7 @@
    "chars": 400
   }
  ],
- "last_auto": "2026-12-07T09:37:33Z",
+ "last_auto": "2026-12-07T09:39:26Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -7370,89 +7370,6 @@
    "dream": 79,
    "why_not": [
     "1131 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-24970": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1150-00412-0043-0102.html",
-   "title": "Erdgeschosswohnung im Kiez",
-   "address": "Waldemarstraße 70, 10997 Berlin",
-   "bezirk": "Friedrichshain-Kreuzberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796031547-8ZFzeZ2qzi.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 2,
-   "price": 953.75,
-   "cold": 612.16,
-   "size": 66.33,
-   "floor": 1,
-   "levels": 7,
-   "year": 1980,
-   "stars": 3,
-   "why": "66.33 m², ~7.4 km zur Arbeit (Luftlinie), Kiez lebendig (336 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 1. Etage, Baujahr 1980",
-   "points": 62,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     16.0,
-     16
-    ],
-    "Lage": [
-     0.8,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     2.1,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     3.0,
-     5
-    ],
-    "Größe": [
-     9.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T09:39:07.000000Z",
-   "coord": [
-    52.50247081,
-    13.42293397
-   ],
-   "dream": 77,
-   "why_not": [
-    "954 € warm"
    ],
    "dream_checked": true
   },
