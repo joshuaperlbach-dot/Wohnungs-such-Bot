@@ -7150,9 +7150,94 @@
    "requested_at": "2026-12-07T16:30:36Z",
    "via": "mail",
    "photos_kept": true
+  },
+  "ibw-25369": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00160-0301-0127",
+   "title": "2 Zimmerwohnung sucht Nachmieter ab sofort!",
+   "address": "Schwedter Straße 35, 10435 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00160-0301-0127/gewobag_80124b7f-a8aa-43a5-9da1-96d04b7bfc5e.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00160-0301-0127/gewobag_e2562994-c957-4e98-a7ab-5b07643fa0a8.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00160-0301-0127/gewobag_c35c2526-0d9d-4b39-a996-595392b1c750.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00160-0301-0127/gewobag_8b6bdbaf-8384-4ce2-a3f8-7f47f83bb9db.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00160-0301-0127/gewobag_c1e588a4-1159-47ba-a42c-30262e34b57a.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00160-0301-0127/gewobag_aa3e5da5-5660-4333-8c6c-d5f6557253bb.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00160-0301-0127/gewobag_1c6ea951-4375-450d-ac60-bfcc10a79f04.gif"
+   ],
+   "rooms": 2,
+   "price": 733.07,
+   "cold": 483.07,
+   "size": 53.36,
+   "floor": 2,
+   "levels": 5,
+   "year": 1957,
+   "stars": 4,
+   "why": "53.36 m², zur Arbeit (Luftlinie) Kreuzberg ~3.7 km, Hohenschönhausen ~6.5 km, Kiez lebendig (290 Lokale/Läden), innerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1957",
+   "points": 84,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     14.3,
+     16
+    ],
+    "Lage": [
+     4.5,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.2,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-07T23:28:04Z",
+   "coord": [
+    52.53752091,
+    13.40605489
+   ]
   }
  },
- "updated": "2026-12-07T23:27:10Z",
+ "updated": "2026-12-07T23:32:03Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7217,7 +7302,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-07T23:27:10Z",
+ "last_auto": "2026-12-07T23:32:03Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
