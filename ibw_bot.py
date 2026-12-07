@@ -441,6 +441,32 @@ def check_dream(store, limit=DREAM_PAGES):
     store["dream"] = {k: dream[k] for k in keep}
 
 
+REQUEST_RETRIES = 3
+
+
+def retry_requests(store, person, send, now, skip=()):
+    """Anfragen nachholen, bei denen der Anfrage-Knopf noch fehlte (höchstens REQUEST_RETRIES Läufe).
+    Push nur, wenn es jetzt geklappt hat."""
+    retry = store.get("request_retry") or {}
+    for key in list(retry):
+        o = store["offers"].get(key)
+        if key in skip:
+            continue
+        if not o or o.get("requested") in offers.REQUESTED or o.get("company") not in SENDERS:
+            del retry[key]
+            continue
+        retry[key] += 1
+        status, info = SENDERS[o["company"]](o, person, send)
+        if status in offers.REQUESTED:
+            o.update(requested=status, requested_at=offers.iso(now), confirm="offen")
+            wbm_bot.notify(f"Anfrage nachgeholt: {o.get('address', '')}\nAnfrage: {status} ({info})\n{o.get('url', '')}")
+            del retry[key]
+        elif retry[key] >= REQUEST_RETRIES or info != wohnungshelden.NO_BUTTON:
+            del retry[key]
+    if not retry:
+        store.pop("request_retry", None)
+
+
 def safe_url(u):
     return u if isinstance(u, str) and u.startswith("https://") else None
 
@@ -566,6 +592,11 @@ def main():
         if fresh and r.stars >= MIN_STARS:
             hits.append((r.stars, l, r[0], r[1], request))
     hits.sort(key=lambda h: -h[0])  # beste zuerst
+    # Knopf fehlte: in den nächsten Läufen noch einmal versuchen (Seite oft erst kurz danach frei)
+    retry_requests(store, person, send, now, skip={f"ibw-{h[1]['id']}" for h in hits})
+    for _, l, _, _, request in hits:
+        if request and request[0] == "fehler" and request[1] == wohnungshelden.NO_BUTTON:
+            store.setdefault("request_retry", {})[f"ibw-{l['id']}"] = 0
     add_missing_photos(store)
     check_dream(store)
     wbm_bot.keep_requested_photos(store)  # Fotos angefragter Wohnungen sichern (auch die von WBM)

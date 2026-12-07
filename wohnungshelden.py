@@ -147,6 +147,11 @@ def answer(kind, label, options, person, listing=None):
     return None
 
 
+NO_BUTTON = "kein Anfrage-Knopf (evtl. schon vergeben)"
+BUTTON_RETRIES = 3
+BUTTON_WAIT_MS = 8_000
+
+
 def open_form(page, listing):
     """Seite öffnen und das Formular zeigen. Gibt den Wohnungshelden-Rahmen zurück (oder Fehlertext)."""
     company = listing.get("company")
@@ -162,8 +167,16 @@ def open_form(page, listing):
         if consent.count() and consent.first.is_visible():
             consent.first.click(timeout=5_000)
         opener = page.locator("button.rental-contact").first
+        # Gewobag schaltet den Knopf manchmal erst kurz nach dem Erscheinen auf inberlinwohnen frei
+        # (7.12.2026 Grellstraße 51: um 16:02 kein Knopf, später schon): ein paar Mal neu laden
+        for _ in range(BUTTON_RETRIES):
+            if opener.count():
+                break
+            page.wait_for_timeout(BUTTON_WAIT_MS)
+            page.reload(wait_until="domcontentloaded", timeout=30_000)
+            page.wait_for_timeout(2_000)
         if opener.count() == 0:
-            return "kein Anfrage-Knopf (evtl. schon vergeben)"
+            return NO_BUTTON
         if opener.evaluate("b => !!b.closest('form')"):
             return "Anfrage-Knopf liegt in einem Formular, Seite geändert"
         opener.click(timeout=5_000)

@@ -1512,6 +1512,27 @@ def test_gewobag_skips_map_and_ads():
     assert ibw_bot.page_images(html, base) == [f + "a.jpg"]
 
 
+def test_retry_request_when_button_missing():
+    """7.12.2026 Grellstraße 51: Gewobag-Seite hatte den Anfrage-Knopf erst etwas später."""
+    import ibw_bot
+    import wohnungshelden
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 7, 16, 10, tzinfo=timezone.utc)
+    store = {"offers": {"ibw-1": {"company": "gewobag", "url": "https://x/1", "address": "Grellstraße 51"},
+                        "ibw-2": {"company": "gewobag", "url": "https://x/2"}},
+             "request_retry": {"ibw-1": 0, "ibw-2": 0}}
+    answers = {"https://x/1": [("fehler", wohnungshelden.NO_BUTTON), ("gesendet", "ok")],
+               "https://x/2": [("fehler", wohnungshelden.NO_BUTTON)] * 5}
+    notes = []
+    with mock.patch.dict(ibw_bot.SENDERS, {"gewobag": lambda o, p, s: answers[o["url"]].pop(0)}), \
+            mock.patch("wbm_bot.notify", notes.append):
+        for _ in range(4):
+            ibw_bot.retry_requests(store, {}, True, now)
+    assert store["offers"]["ibw-1"]["requested"] == "gesendet" and len(notes) == 1 and "nachgeholt" in notes[0]
+    assert "request_retry" not in store and not store["offers"]["ibw-2"].get("requested")
+    assert len(answers["https://x/2"]) == 5 - ibw_bot.REQUEST_RETRIES  # nur so oft versucht
+
+
 def test_dream_tab():
     import ibw_bot
     from datetime import datetime, timezone
