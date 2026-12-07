@@ -7050,7 +7050,7 @@
    "reply_at": "2026-12-07T14:06:52Z"
   }
  },
- "updated": "2026-12-07T14:18:17Z",
+ "updated": "2026-12-07T14:22:16Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7115,7 +7115,7 @@
    "chars": 3469
   }
  ],
- "last_auto": "2026-12-07T14:18:17Z",
+ "last_auto": "2026-12-07T14:22:16Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
