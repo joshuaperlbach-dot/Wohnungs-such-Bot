@@ -7059,16 +7059,16 @@
    "address": "Prenzlauer Allee 128, 10409 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_40fe4bc0-993b-4818-95d5-8fd8b60788c7.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_7d6e303e-0977-44ff-bd4d-7618532151c3.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_b14974e8-7e0f-4401-9a33-55144eecc2b6.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_2d14b227-0cee-4402-a36c-288c53af3d90.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_357f1b59-71b9-4c52-890f-8b9812db894f.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_ae375fc4-228a-46d0-9a2a-17dc48ea14a2.jpg"
+    "img/117b1f03402f/01.jpg",
+    "img/117b1f03402f/02.jpg",
+    "img/117b1f03402f/03.jpg",
+    "img/117b1f03402f/04.jpg",
+    "img/117b1f03402f/05.jpg",
+    "img/117b1f03402f/06.jpg"
    ],
    "photos_checked": 8,
    "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_483adef1-846a-4d7e-a7f7-07fb037df9a1.gif"
+    "img/117b1f03402f/grundriss-01.gif"
    ],
    "rooms": 2.5,
    "price": 659.3,
@@ -7134,7 +7134,11 @@
    "coord": [
     52.54954801,
     13.43074336
-   ]
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-07T16:30:36Z",
+   "via": "mail",
+   "photos_kept": true
   },
   "ibw-25361": {
    "source": "ibw",
@@ -7144,13 +7148,13 @@
    "address": "Grellstraße 51, 10409 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_06dfc37f-74fe-41f4-b2bf-30f5ccf67577.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_916396de-17a6-4030-8924-3d40aa937a0e.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_1b42042f-d196-497f-81b2-e8ed81527816.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_2bb04878-b5bc-4f8b-9e22-4c50951d5376.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_836c56a5-1d1c-4875-9a0e-7ec92fdcbd26.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_7d768604-6f4a-4ba1-bf4b-4c3537c879d6.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_f51f4292-8f2a-4e7c-bbd7-fdb358aee75b.jpg"
+    "img/cf3da4a4b2be/01.jpg",
+    "img/cf3da4a4b2be/02.jpg",
+    "img/cf3da4a4b2be/03.jpg",
+    "img/cf3da4a4b2be/04.jpg",
+    "img/cf3da4a4b2be/05.jpg",
+    "img/cf3da4a4b2be/06.jpg",
+    "img/cf3da4a4b2be/07.jpg"
    ],
    "rooms": 2,
    "price": 746.64,
@@ -7220,26 +7224,18 @@
    "photo_tries": 0,
    "photos_checked": 8,
    "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_31f3afcc-580c-4c19-b567-b7a4b5c803e6.gif"
-   ]
+    "img/cf3da4a4b2be/grundriss-01.gif"
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-07T16:30:36Z",
+   "via": "mail",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-07T16:29:07Z",
+ "updated": "2026-12-07T16:32:44Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-05T19:08:30Z",
-   "kind": "antwort",
-   "matched": false,
-   "chars": 446
-  },
-  {
-   "at": "2026-12-06T00:33:37Z",
-   "kind": "absage",
-   "matched": true,
-   "chars": 400
-  },
   {
    "at": "2026-12-07T09:45:50Z",
    "kind": "absage",
@@ -7287,9 +7283,21 @@
    "kind": "absage",
    "matched": true,
    "chars": 2875
+  },
+  {
+   "at": "2026-12-07T16:30:36Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 2248
+  },
+  {
+   "at": "2026-12-07T16:30:36Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 2268
   }
  ],
- "last_auto": "2026-12-07T16:29:07Z",
+ "last_auto": "2026-12-07T16:32:44Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
