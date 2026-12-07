@@ -6961,9 +6961,94 @@
    "photos_kept": true,
    "reply": "einladung",
    "reply_at": "2026-12-07T14:06:52Z"
+  },
+  "ibw-25356": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01602-2202-0780",
+   "title": "2-Zimmer-Wohnung in Charlottenburg Nord - Selbstrenovierer gesucht",
+   "address": "Heilmannring 12A, 13627 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2202-0780/gewobag_import_2019-07-02_01_0100-01602-2202-bild1-hausansicht.jpg.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2202-0780/gewobag_d380321e-33b8-4b01-817f-de6bdb2dabc4.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2202-0780/gewobag_26efa752-9597-4718-a37d-7613a1db1b13.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2202-0780/gewobag_ac079c18-229a-4a67-9ea0-33d29eba29e0.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2202-0780/gewobag_28fb9a52-ccb7-4121-95d4-f3e52dfb4aae.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2202-0780/gewobag_a528f4b3-717f-4940-913e-e5025fe6b638.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2202-0780/gewobag_f25d8edd-fd32-4fcd-aaab-660b3b91e766.gif"
+   ],
+   "rooms": 2,
+   "price": 693.34,
+   "cold": 505.34,
+   "size": 53.11,
+   "floor": 1,
+   "levels": 4,
+   "year": 1958,
+   "stars": 3,
+   "why": "53.11 m², zur Arbeit (Luftlinie) Kreuzberg ~9.3 km, Hohenschönhausen ~14.2 km, Kiez wenig los (7 Lokale/Läden), Park nah, 1,1 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1958",
+   "points": 64,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     7.5,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.2,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-07T14:40:05Z",
+   "coord": [
+    52.53876529,
+    13.29020316
+   ]
   }
  },
- "updated": "2026-12-07T14:40:59Z",
+ "updated": "2026-12-07T14:43:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7028,7 +7113,7 @@
    "chars": 3469
   }
  ],
- "last_auto": "2026-12-07T14:40:59Z",
+ "last_auto": "2026-12-07T14:43:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
