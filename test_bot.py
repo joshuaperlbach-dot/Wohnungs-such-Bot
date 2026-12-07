@@ -518,7 +518,8 @@ def test_wbm_form_not_ready_yet_retry():
                 mock.patch("wbm_bot.rating.rate_listing", lambda l, t="": ("★★★★", "")):
             for _ in range(wbm_bot.FORM_RETRY_RUNS + 2):
                 wbm_bot.main()
-        assert sent == [] and len(notes) == 1, notes
+        hits = [n for n in notes if "WBM: " in n]  # Tagesbericht je nach Uhrzeit nicht mitzählen
+        assert sent == [] and len(hits) == 1, notes
         assert json.loads(wbm_bot.SEEN_FILE.read_text())  # nach den Versuchen als gesehen gemerkt
 
 
@@ -1531,6 +1532,22 @@ def test_retry_request_when_button_missing():
     assert store["offers"]["ibw-1"]["requested"] == "gesendet" and len(notes) == 1 and "nachgeholt" in notes[0]
     assert "request_retry" not in store and not store["offers"]["ibw-2"].get("requested")
     assert len(answers["https://x/2"]) == 5 - ibw_bot.REQUEST_RETRIES  # nur so oft versucht
+
+
+def test_degewo_receipt_is_not_invitation():
+    """7.12.2026: degewo-Eingang "Sofern wir Ihnen einen Besichtigungstermin anbieten können" war keine Einladung."""
+    import mail_check
+    from datetime import datetime, timezone
+    from email.message import EmailMessage
+    m = EmailMessage()
+    m["Message-ID"], m["From"] = "<d1@x>", "degewo AG <do-not-reply@degewo.de>"
+    m["Subject"] = 'Formularbestätigung - Immobilienanfrage "wohnen im Herzen von Charlottenburg"'
+    m["Date"] = "Mon, 07 Dec 2026 14:01:00 +0000"
+    m.set_content("danke, dass Sie das Formular ausgefüllt haben. Sofern wir Ihnen einen Besichtigungstermin anbieten "
+                  "können, erhalten Sie eine weitere Nachricht von uns.\nCauerstraße 15, 10587 Berlin")
+    store = {"offers": {"c": {"address": "Cauerstraße 15, 10587 Berlin", "company": "degewo", "requested": "gesendet"}}}
+    notes = mail_check.process([m], store, set(), datetime(2026, 12, 7, 14, 5, tzinfo=timezone.utc))
+    assert notes == [] and not store["offers"]["c"].get("reply"), (notes, store)
 
 
 def test_dream_tab():
