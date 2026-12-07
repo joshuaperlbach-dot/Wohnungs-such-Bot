@@ -6884,9 +6884,7 @@
    "requested": "gesendet",
    "confirm": "formular",
    "requested_at": "2026-12-07T12:36:30Z",
-   "photos_kept": true,
-   "reply": "einladung",
-   "reply_at": "2026-12-07T14:06:52Z"
+   "photos_kept": true
   },
   "ibw-25356": {
    "source": "ibw",
@@ -7154,7 +7152,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-07T19:10:19Z",
+ "updated": "2026-12-07T19:13:52Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7219,7 +7217,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-07T19:10:19Z",
+ "last_auto": "2026-12-07T19:13:52Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9113,5 +9111,6 @@
   }
  },
  "fix_duncker_photos": 1,
- "fix_joachimsthaler": 1
+ "fix_joachimsthaler": 1,
+ "fix_cauerstr": 1
 }
