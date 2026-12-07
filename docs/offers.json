@@ -7212,7 +7212,7 @@
    ]
   }
  },
- "updated": "2026-12-07T11:01:02Z",
+ "updated": "2026-12-07T11:03:07Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7277,7 +7277,7 @@
    "chars": 2766
   }
  ],
- "last_auto": "2026-12-07T11:01:02Z",
+ "last_auto": "2026-12-07T11:03:07Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
