@@ -7048,7 +7048,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-07T13:49:29Z",
+ "updated": "2026-12-07T13:51:38Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7113,7 +7113,7 @@
    "chars": 2766
   }
  ],
- "last_auto": "2026-12-07T13:49:29Z",
+ "last_auto": "2026-12-07T13:51:38Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8560,6 +8560,101 @@
    "dream": 64,
    "why_not": [
     "1174 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25353": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1050%2F8142%2F00068",
+   "title": "Senftenberger Str. 16, 3.OG MIL",
+   "address": "Senftenberger Straße 16, 12627 Berlin",
+   "bezirk": "Marzahn-Hellersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796651405-wePJHC4Ua7.webp?q=80&w=900&fm=jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1050_WE_8142_GE_005_MO_00068_AA_1050_8142_Neubau_6.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_4b31fcab-1945-4746-8d07-9ccc64778ce9.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_a45fee8a-9403-44d7-9c07-b839f28394f7.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_0338b308-e199-45eb-a24e-82e40b3f832a.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_e806febc-9f97-4a65-a049-d91b12b5c641.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_e55d746a-839e-4a3b-8360-51407314b617.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_dcf51c4d-b22c-45e8-a542-8451dbcb0c84.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_0f7c6fc0-cdd2-4040-b361-a9b4fbf0cc26.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_859be254-9dcd-40c2-87bb-673c2eb38461.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1050_WE_8142_GE_005_MO_00068_GR_01_1050_8142_00068.jpg.jpg"
+   ],
+   "photos_checked": null,
+   "plans": null,
+   "rooms": 3,
+   "price": 1229.3,
+   "cold": 1000.3,
+   "size": 71.45,
+   "floor": 3,
+   "levels": 6,
+   "year": 2023,
+   "stars": 2,
+   "why": "71.45 m², zur Arbeit (Luftlinie) Kreuzberg ~12.9 km, Hohenschönhausen ~6.8 km, Kiez mittel (60 Lokale/Läden), Park nah, 8,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 2023",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     9.0,
+     16
+    ],
+    "Lage": [
+     0.5,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-07T13:50:05.000000Z",
+   "request_url": null,
+   "coord": [
+    52.53768735,
+    13.59856416
+   ],
+   "dream": 64,
+   "why_not": [
+    "1229 € warm",
+    "Marzahn-Hellersdorf"
    ],
    "dream_checked": true
   },
