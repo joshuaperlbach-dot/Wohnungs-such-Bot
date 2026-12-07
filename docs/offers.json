@@ -7152,7 +7152,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-07T21:44:27Z",
+ "updated": "2026-12-07T21:46:27Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7217,7 +7217,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-07T21:44:27Z",
+ "last_auto": "2026-12-07T21:46:27Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -7310,97 +7310,6 @@
    "dream": 88,
    "why_not": [
     "1050 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25040": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1926-33280-22.html?t=ibw",
-   "title": "unrenoviert - ohne WBS",
-   "address": "Mühsamstraße 73, 10249 Berlin",
-   "bezirk": "Friedrichshain-Kreuzberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796075167-hBPBHIgs9y.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/3/c/csm_c6b91ae2e75f6b8fdce4ed6aaa14fd0a_996c7969c7.webp",
-    "https://www.howoge.de/fileadmin/_processed_/2/c/csm_46d00225cec5e43fc54dcef6735763f0_7e7073d788.webp",
-    "https://www.howoge.de/fileadmin/_processed_/7/2/csm_bd8af29334c62070d417ee9ec140e1a4_0a76abe20e.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/1/7/csm_b42dd542b3a1bb985975c11150575a4b_dd01bf629f.webp"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/8/9/csm_88cb70314d9396fd6d999627c32f5734_b40c8b95e3.webp"
-   ],
-   "rooms": 3,
-   "price": 1131.22,
-   "cold": 787.51,
-   "size": 76.0,
-   "floor": 3,
-   "levels": 5,
-   "year": 1897,
-   "stars": 3,
-   "why": "76 m², ~4.5 km zur Arbeit (Luftlinie), Kiez mittel (118 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, 3. Etage, Baujahr 1897",
-   "points": 63,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     12.0,
-     16
-    ],
-    "Lage": [
-     4.7,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     2.1,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T21:46:07.000000Z",
-   "coord": [
-    52.52119481,
-    13.45420036
-   ],
-   "dream": 79,
-   "why_not": [
-    "1131 € warm"
    ],
    "dream_checked": true
   },
