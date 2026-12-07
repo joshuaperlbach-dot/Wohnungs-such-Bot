@@ -56,7 +56,9 @@ RECEIPT = (r"Formularbestätigung|für das Ausfüllen des Formulars"
            r"|Erinnerung Besichtigungstermin|in Kürze findet Ihr Wohnungsbesichtigungstermin")
 # Echte Einladung der HOWOGE. Sie enthält unten "Terminbestätigung: Link zu Termin buchen" und wurde deshalb
 # am 1.12.2026 (Joachimsthaler Str. 20) als Eingang gewertet, ohne Push. Darum VOR dem Eingang prüfen.
-REAL_INVITE = r"Besichtigungstermin anbieten|Einladung Terminbuchung|bestätigen Sie innerhalb der nächsten 24 Stunden"
+# Nur die festen HOWOGE-Formulierungen: degewo schreibt im Eingang "Sofern wir Ihnen einen Besichtigungstermin
+# anbieten können, ..." (7.12.2026 Cauerstraße 15 fälschlich als Einladung gemeldet).
+REAL_INVITE = r"Besichtigungstermin anbieten zu können|Einladung Terminbuchung|bestätigen Sie innerhalb der nächsten 24 Stunden"
 # degewo will nach der Anfrage noch ein zweites Formular; erst dann wird die Anfrage aufgenommen
 FORM_NEEDED = r"füllen Sie das beigefügte Formular aus"
 FORM_LINK = re.compile(r"https://[a-z.]*degewo\.de/\S*/application/form/\S+")
@@ -469,6 +471,17 @@ def main():
         store["fix_selbstauskunft"] = 1
         offers.save(store, now)
     if promote_requested_dream(store):
+        offers.save(store, now)
+    if store.get("fix_cauerstr") != 1:
+        # 7.12.2026: degewo-Eingang zur Cauerstraße 15 wurde als Einladung gewertet: zurücknehmen
+        for o in store["offers"].values():
+            if str(o.get("address", "")).startswith("Cauerstraße 15") and o.get("reply") == "einladung":
+                o.pop("reply", None)
+                o.pop("reply_at", None)
+                for m in o.get("mails") or []:
+                    if m.get("kind") == "einladung":
+                        m["kind"] = "eingang"
+        store["fix_cauerstr"] = 1
         offers.save(store, now)
     if store.get("fix_joachimsthaler") != 1:
         # Einladung vom 1.12.2026 wurde als Eingang gewertet (siehe REAL_INVITE): nachtragen, damit sie zählt
