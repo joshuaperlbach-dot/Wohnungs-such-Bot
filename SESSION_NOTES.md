@@ -312,3 +312,4 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
 - 7.12.2026: Gewobag Grellstraße 51 (4 Sterne) nicht angefragt: "kein Anfrage-Knopf", später war er da. Jetzt
   lädt wohnungshelden.open_form bis zu 3x neu (je 8 s), und ibw_bot.retry_requests versucht es in den nächsten
   3 Läufen erneut (store.request_retry), Push nur bei Erfolg.
+- 8.12.2026: Alle Gesellschaften fragen ab 3 Sternen an (SEND_MIN_STARS leer), vorher Browser-Formulare ab 4.

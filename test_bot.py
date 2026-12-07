@@ -1683,16 +1683,15 @@ def test_wohnungshelden_answers():
     assert wh.answer("text", "Telefonnummer", [], dict(person, telefon="")) is None  # Angabe fehlt
 
 
-def test_ibw_browser_senders_need_four_stars():
+def test_ibw_all_senders_from_three_stars():
+    """Seit 8.12.2026 fragen alle Gesellschaften ab 3 Sternen an (vorher Browser-Formulare erst ab 4)."""
     import ibw_bot
     l = {"company": "gewobag", "district": True, "wbs": False, "price": 700.0, "rooms": 2}
-    three, four = rating.Rated("★★★", "", 3, 60, {}), rating.Rated("★★★★", "", 4, 75, {})
-    assert not ibw_bot.can_request(l, three) and ibw_bot.can_request(l, four)
-    assert ibw_bot.can_request(dict(l, company="berlinovo"), four) and not ibw_bot.can_request(dict(l, company="berlinovo"), three)
-    assert ibw_bot.can_request(dict(l, company="stadtundland"), four) and not ibw_bot.can_request(dict(l, company="stadtundland"), three)
-    assert ibw_bot.can_request(dict(l, company="howoge"), three)  # HOWOGE bleibt bei MIN_STARS_SEND (3)
-    assert ibw_bot.can_request(dict(l, company="degewo"), four) and not ibw_bot.can_request(dict(l, company="degewo"), three)
-    assert not ibw_bot.can_request(dict(l, company="gesobau"), four)  # Immomio-Konto nötig: nie automatisch
+    two, three = rating.Rated("★★", "", 2, 45, {}), rating.Rated("★★★", "", 3, 60, {})
+    for company in ("gewobag", "berlinovo", "stadtundland", "degewo", "howoge"):
+        assert ibw_bot.can_request(dict(l, company=company), three), company
+        assert not ibw_bot.can_request(dict(l, company=company), two), company
+    assert not ibw_bot.can_request(dict(l, company="gesobau"), three)  # Immomio-Konto nötig: nie automatisch
 
 
 if __name__ == "__main__":
