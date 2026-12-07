@@ -2622,182 +2622,6 @@
    "photos_kept": true,
    "photo_tries": 10
   },
-  "ibw-25018": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-51401-0049-0301.html",
-   "title": "2 Zimmer Wohnung mit Balkon",
-   "address": "Flemmingstraße 25, 12555 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_acf93faf-1be8-4448-88fc-6d0fc7ffc565.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_4d1ce91b-9100-4759-96bc-3efaa8af4dc2.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_98080da7-44e3-421a-86a0-f14cd8ba2ed8.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_8eda0325-7668-47ff-9f9c-a565e6c4d12b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_3ef62596-73db-4d6c-820a-d952f52d1b46.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_7647b2c7-79b2-4797-a88b-732d025cfc7c.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_416cc142-8297-4f5f-ab35-026fd9568960.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_f6e9e09f-c0c3-4f57-85dc-983f74e75c66.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6975-degewo_19b8fbdf-d8cb-4fdc-b81b-790d0ceba8c1.jpg"
-   ],
-   "photos_checked": 8,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/b/csm_6975-degewo_032c7943-64c9-4c73-b5db-8414ca97a8c3_ff78ba37bc.jpg"
-   ],
-   "rooms": 2,
-   "price": 825.69,
-   "cold": 628.53,
-   "size": 62.79,
-   "floor": 3,
-   "levels": 4,
-   "year": 1930,
-   "stars": 2,
-   "why": "62.79 m², ~12.3 km zur Arbeit (Luftlinie), Kiez mittel (68 Lokale/Läden), Park nah, 8,2 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 3. Etage, Baujahr 1930",
-   "points": 63,
-   "parts": {
-    "Kosten": [
-     13.9,
-     20
-    ],
-    "Kiez": [
-     9.6,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     7.9,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T12:41:06Z",
-   "coord": [
-    52.44745394,
-    13.56991362
-   ],
-   "photo_tries": 0
-  },
-  "ibw-25017": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-51309-0004-0202.html",
-   "title": "3 Zimmer Wohnung",
-   "address": "Färberstraße 12, 12555 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_ac09c169-0248-408b-abcb-bd5ccf429c00.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_94d3abd8-c223-458b-9a57-1ba2564d9124.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_e20d740d-504e-4376-aaab-8f76dd402292.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_22d43f81-b04a-43e4-8715-9e2d7ac93feb.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_86c3f4d7-50b4-48f5-a39b-33cd7e3ee67f.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_379929b0-339e-4d58-a677-9a2a3ef7e739.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6974-degewo_376071d6-6eb3-40c5-878d-71986bc35e91.jpg"
-   ],
-   "photos_checked": 8,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/0/csm_6974-degewo_cf12d918-03ed-4c86-97f1-e4189be89fa6_acf8d2a34a.jpg"
-   ],
-   "rooms": 3,
-   "price": 729.18,
-   "cold": 498.38,
-   "size": 56.99,
-   "floor": 2,
-   "levels": 4,
-   "year": 1960,
-   "stars": 2,
-   "why": "56.99 m², ~12.4 km zur Arbeit (Luftlinie), Kiez wenig los (28 Lokale/Läden), Park nah, 8,0 km außerhalb S-Bahn-Ring (weit draußen), 2. Etage, Baujahr 1960",
-   "points": 53,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     5.8,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.3,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T12:40:08Z",
-   "coord": [
-    52.44643887,
-    13.56605387
-   ],
-   "photo_tries": 0
-  },
   "ibw-25031": {
    "source": "ibw",
    "company": "gewobag",
@@ -6776,7 +6600,9 @@
    "requested": "gesendet",
    "requested_at": "2026-12-05T12:25:29Z",
    "via": "mail",
-   "photos_kept": true
+   "photos_kept": true,
+   "reply": "absage",
+   "reply_at": "2026-12-07T12:40:10Z"
   },
   "ibw-25284": {
    "source": "ibw",
@@ -7222,16 +7048,10 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-07T12:39:16Z",
+ "updated": "2026-12-07T12:41:23Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-04T06:24:20Z",
-   "kind": "absage",
-   "matched": true,
-   "chars": 2777
-  },
   {
    "at": "2026-12-04T11:39:56Z",
    "kind": "absage",
@@ -7285,9 +7105,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 2361
+  },
+  {
+   "at": "2026-12-07T12:40:10Z",
+   "kind": "absage",
+   "matched": true,
+   "chars": 2887
   }
  ],
- "last_auto": "2026-12-07T12:39:16Z",
+ "last_auto": "2026-12-07T12:41:23Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
