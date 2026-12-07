@@ -1135,7 +1135,9 @@
    "photo_tries": 10,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00273-0103-0030/gewobag_bb974cc7-4913-46d2-95d2-81bf5ba36211.gif"
-   ]
+   ],
+   "reply": "absage",
+   "reply_at": "2026-12-07T10:40:41Z"
   },
   "ibw-24593": {
    "source": "ibw",
@@ -7123,16 +7125,10 @@
    ]
   }
  },
- "updated": "2026-12-07T10:39:50Z",
+ "updated": "2026-12-07T10:41:49Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-03T17:56:23Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1929
-  },
   {
    "at": "2026-12-03T18:39:10Z",
    "kind": "eingang",
@@ -7186,9 +7182,15 @@
    "kind": "absage",
    "matched": true,
    "chars": 2902
+  },
+  {
+   "at": "2026-12-07T10:40:41Z",
+   "kind": "absage",
+   "matched": true,
+   "chars": 2766
   }
  ],
- "last_auto": "2026-12-07T10:39:50Z",
+ "last_auto": "2026-12-07T10:41:49Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
