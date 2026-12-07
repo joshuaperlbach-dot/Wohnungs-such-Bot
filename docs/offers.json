@@ -7127,9 +7127,102 @@
    "requested_at": "2026-12-07T11:46:34Z",
    "via": "mail",
    "photos_kept": true
+  },
+  "ibw-25338": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1150-00373-0043-9421.html",
+   "title": "wohnen im Herzen von Charlottenburg",
+   "address": "Cauerstraße 15, 10587 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "img/d449577e7c8d/01.jpg",
+    "img/d449577e7c8d/02.jpg",
+    "img/d449577e7c8d/03.jpg",
+    "img/d449577e7c8d/04.jpg",
+    "img/d449577e7c8d/05.jpg",
+    "img/d449577e7c8d/06.jpg",
+    "img/d449577e7c8d/07.jpg",
+    "img/d449577e7c8d/08.jpg",
+    "img/d449577e7c8d/09.jpg",
+    "img/d449577e7c8d/10.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "img/d449577e7c8d/grundriss-01.jpg"
+   ],
+   "rooms": 2,
+   "price": 727.4,
+   "cold": 560.49,
+   "size": 54.73,
+   "floor": 2,
+   "levels": 5,
+   "year": 1897,
+   "stars": 4,
+   "why": "54.73 m², zur Arbeit (Luftlinie) Kreuzberg ~6.8 km, Hohenschönhausen ~12.8 km, Kiez wenig los (50 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1897",
+   "points": 77,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     8.3,
+     16
+    ],
+    "Lage": [
+     1.1,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     2.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.6,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-07T12:36:05Z",
+   "coord": [
+    52.51802338,
+    13.31804997
+   ],
+   "requested": "gesendet",
+   "confirm": "offen",
+   "requested_at": "2026-12-07T12:36:30Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-07T12:35:37Z",
+ "updated": "2026-12-07T12:39:16Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7194,7 +7287,7 @@
    "chars": 2361
   }
  ],
- "last_auto": "2026-12-07T12:35:37Z",
+ "last_auto": "2026-12-07T12:39:16Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
