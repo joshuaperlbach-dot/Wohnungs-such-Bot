@@ -7050,9 +7050,94 @@
     52.53876529,
     13.29020316
    ]
+  },
+  "ibw-25360": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00168-0702-0320",
+   "title": "2,5 Zimmer ohne WBS",
+   "address": "Prenzlauer Allee 128, 10409 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_40fe4bc0-993b-4818-95d5-8fd8b60788c7.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_7d6e303e-0977-44ff-bd4d-7618532151c3.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_b14974e8-7e0f-4401-9a33-55144eecc2b6.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_2d14b227-0cee-4402-a36c-288c53af3d90.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_357f1b59-71b9-4c52-890f-8b9812db894f.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_ae375fc4-228a-46d0-9a2a-17dc48ea14a2.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00168-0702-0320/gewobag_483adef1-846a-4d7e-a7f7-07fb037df9a1.gif"
+   ],
+   "rooms": 2.5,
+   "price": 659.3,
+   "cold": 471.3,
+   "size": 57.05,
+   "floor": 4,
+   "levels": 5,
+   "year": 1960,
+   "stars": 3,
+   "why": "57.05 m², zur Arbeit (Luftlinie) Kreuzberg ~5.1 km, Hohenschönhausen ~4.7 km, Kiez mittel (89 Lokale/Läden), Park nah, 0,6 km außerhalb S-Bahn-Ring, 4. Etage, Baujahr 1960",
+   "points": 70,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     10.7,
+     16
+    ],
+    "Lage": [
+     4.1,
+     8
+    ],
+    "Zentrum": [
+     8.7,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-07T16:00:06Z",
+   "coord": [
+    52.54954801,
+    13.43074336
+   ]
   }
  },
- "updated": "2026-12-07T16:00:34Z",
+ "updated": "2026-12-07T16:02:58Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7117,7 +7202,7 @@
    "chars": 2875
   }
  ],
- "last_auto": "2026-12-07T16:00:34Z",
+ "last_auto": "2026-12-07T16:02:58Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
