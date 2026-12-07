@@ -7050,7 +7050,7 @@
    "reply_at": "2026-12-07T14:06:52Z"
   }
  },
- "updated": "2026-12-07T14:15:25Z",
+ "updated": "2026-12-07T14:18:17Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7115,7 +7115,7 @@
    "chars": 3469
   }
  ],
- "last_auto": "2026-12-07T14:15:25Z",
+ "last_auto": "2026-12-07T14:18:17Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8473,6 +8473,90 @@
    "why_not": [
     "1047 € warm",
     "4 Zimmer"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25355": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1150-01393-0013-0501.html",
+   "title": "Im Herzen von Charlottenburg",
+   "address": "Hallerstraße 25, 10587 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796652965-Ob9Tq7UD6B.webp?q=80&w=900&fm=jpg"
+   ],
+   "photos_checked": null,
+   "plans": null,
+   "rooms": 2,
+   "price": 1017.59,
+   "cold": 819.39,
+   "size": 63.94,
+   "floor": 5,
+   "levels": 7,
+   "year": 1989,
+   "stars": 2,
+   "why": "63.94 m², zur Arbeit (Luftlinie) Kreuzberg ~6.6 km, Hohenschönhausen ~12.3 km, Kiez mittel (71 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 5. Etage, Baujahr 1989",
+   "points": 53,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     9.8,
+     16
+    ],
+    "Lage": [
+     1.3,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     3.0,
+     5
+    ],
+    "Größe": [
+     8.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-07T14:16:05.000000Z",
+   "request_url": null,
+   "coord": [
+    52.52217112,
+    13.32346216
+   ],
+   "dream": 66,
+   "why_not": [
+    "1018 € warm"
    ],
    "dream_checked": true
   },
