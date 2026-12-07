@@ -7212,7 +7212,7 @@
    ]
   }
  },
- "updated": "2026-12-07T11:12:09Z",
+ "updated": "2026-12-07T11:14:07Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7277,7 +7277,7 @@
    "chars": 2766
   }
  ],
- "last_auto": "2026-12-07T11:12:09Z",
+ "last_auto": "2026-12-07T11:14:07Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8193,89 +8193,6 @@
    ],
    "dream_checked": true
   },
-  "ibw-24987": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F0023%2F00141",
-   "title": "Wohnen mit Ausblick - 2 Zimmer mit Balkon!",
-   "address": "Boelckestraße 2A, 12101 Berlin",
-   "bezirk": "Tempelhof-Schöneberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796037189-IPWYsbodG8.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 2,
-   "price": 656.7,
-   "cold": 493.7,
-   "size": 50.02,
-   "floor": 0,
-   "levels": 5,
-   "year": 1932,
-   "stars": 4,
-   "why": "50.02 m², ~11.1 km zur Arbeit (Luftlinie), Kiez mittel (76 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, EG, Baujahr 1932",
-   "points": 77,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     10.1,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     4.3,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T11:13:09.000000Z",
-   "coord": [
-    52.48471486,
-    13.37632717
-   ],
-   "dream": 72,
-   "why_not": [
-    "Tempelhof-Schöneberg"
-   ],
-   "dream_checked": true
-  },
   "ibw-24997": {
    "source": "ibw",
    "company": "stadtundland",
@@ -9132,89 +9049,6 @@
    "dream": 68,
    "why_not": [
     "1505 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-24986": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00289",
-   "title": "Gemütliche 2-Zimmer-Wohnung mit Balkon",
-   "address": "Höhndorfstraße 21, 12101 Berlin",
-   "bezirk": "Tempelhof-Schöneberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796037129-glcAlmqmwm.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 2,
-   "price": 638.65,
-   "cold": 486.65,
-   "size": 47.11,
-   "floor": 2,
-   "levels": 5,
-   "year": 1932,
-   "stars": 4,
-   "why": "47.11 m², ~11.3 km zur Arbeit (Luftlinie), Kiez wenig los (42 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1932",
-   "points": 74,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     7.5,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     3.5,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T11:12:10.000000Z",
-   "coord": [
-    52.483528,
-    13.37450018
-   ],
-   "dream": 67,
-   "why_not": [
-    "Tempelhof-Schöneberg"
    ],
    "dream_checked": true
   },
