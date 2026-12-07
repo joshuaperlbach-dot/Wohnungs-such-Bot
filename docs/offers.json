@@ -7144,7 +7144,13 @@
    "address": "Grellstraße 51, 10409 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796659445-oWUvdqYt9g.webp?q=80&w=900&fm=jpg"
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_06dfc37f-74fe-41f4-b2bf-30f5ccf67577.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_916396de-17a6-4030-8924-3d40aa937a0e.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_1b42042f-d196-497f-81b2-e8ed81527816.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_2bb04878-b5bc-4f8b-9e22-4c50951d5376.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_836c56a5-1d1c-4875-9a0e-7ec92fdcbd26.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_7d768604-6f4a-4ba1-bf4b-4c3537c879d6.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_f51f4292-8f2a-4e7c-bbd7-fdb358aee75b.jpg"
    ],
    "rooms": 2,
    "price": 746.64,
@@ -7211,10 +7217,14 @@
     52.54275622,
     13.43568725
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 8,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00262-0501-0131/gewobag_31f3afcc-580c-4c19-b567-b7a4b5c803e6.gif"
+   ]
   }
  },
- "updated": "2026-12-07T16:05:42Z",
+ "updated": "2026-12-07T16:07:37Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7279,7 +7289,7 @@
    "chars": 2875
   }
  ],
- "last_auto": "2026-12-07T16:05:42Z",
+ "last_auto": "2026-12-07T16:07:37Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
