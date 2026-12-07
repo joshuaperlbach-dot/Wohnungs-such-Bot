@@ -2709,84 +2709,6 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/d/csm_6935-degewo_a0cbce94-0ab8-4005-9431-7c30eaf24c6e_dbda67ca53.jpg"
    ]
   },
-  "ibw-25039": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F0112%2F00401",
-   "title": "Neue Wohnung noch vor Weihnachten!",
-   "address": "Holzmindener Straße 26B, 12347 Berlin",
-   "bezirk": "Neukölln",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796063706-0iBtocs9Z6.webp?q=80&w=900&fm=jpg"
-   ],
-   "rooms": 2,
-   "price": 728.33,
-   "cold": 518.33,
-   "size": 60.98,
-   "floor": 1,
-   "levels": 8,
-   "year": 1964,
-   "stars": 3,
-   "why": "60.98 m², ~11.4 km zur Arbeit (Luftlinie), Kiez wenig los (51 Lokale/Läden), Park nah, 1,3 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 1. Etage, Baujahr 1964",
-   "points": 68,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     8.3,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     7.1,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     3.0,
-     5
-    ],
-    "Größe": [
-     7.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T18:35:07Z",
-   "coord": [
-    52.45585849,
-    13.43428801
-   ],
-   "photo_tries": 11,
-   "photos_checked": 8
-  },
   "ibw-25046": {
    "source": "ibw",
    "company": "gewobag",
@@ -7232,7 +7154,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-07T18:34:51Z",
+ "updated": "2026-12-07T18:37:18Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7297,7 +7219,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-07T18:34:51Z",
+ "last_auto": "2026-12-07T18:37:18Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
