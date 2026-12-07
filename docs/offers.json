@@ -7212,7 +7212,7 @@
    ]
   }
  },
- "updated": "2026-12-07T11:08:04Z",
+ "updated": "2026-12-07T11:09:55Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7277,7 +7277,7 @@
    "chars": 2766
   }
  ],
- "last_auto": "2026-12-07T11:08:04Z",
+ "last_auto": "2026-12-07T11:09:55Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8700,89 +8700,6 @@
     13.37606493
    ],
    "dream": 71,
-   "why_not": [
-    "Tempelhof-Schöneberg"
-   ],
-   "dream_checked": true
-  },
-  "ibw-24982": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F0025%2F00062",
-   "title": "Gemütliche 2-Zimmer-Wohnung mit Balkon",
-   "address": "Höhndorfstraße 18, 12101 Berlin",
-   "bezirk": "Tempelhof-Schöneberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796036887-vd51bo6Bi0.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 2,
-   "price": 718.19,
-   "cold": 538.19,
-   "size": 52.1,
-   "floor": 1,
-   "levels": 5,
-   "year": 1932,
-   "stars": 4,
-   "why": "52.1 m², ~11.3 km zur Arbeit (Luftlinie), Kiez wenig los (44 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1932",
-   "points": 76,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     7.7,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     4.9,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T11:08:07.000000Z",
-   "coord": [
-    52.48367044,
-    13.37399529
-   ],
-   "dream": 70,
    "why_not": [
     "Tempelhof-Schöneberg"
    ],
