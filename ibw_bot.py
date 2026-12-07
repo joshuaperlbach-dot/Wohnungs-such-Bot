@@ -223,8 +223,8 @@ SENDERS = {"howoge": howoge.send_request,
            "berlinovo": wohnungshelden.send_request,
            "stadtundland": wohnungshelden.send_request,
            "degewo": degewo_anfrage.send_request}      # Friendly Captcha rechnet im Browser selbst
-# Eigene Sternegrenze je Gesellschaft (sonst wbm_bot.MIN_STARS_SEND): Browser-Formulare erst ab 4
-SEND_MIN_STARS = {"gewobag": 4, "berlinovo": 4, "stadtundland": 4, "degewo": 4}
+# Eigene Sternegrenze je Gesellschaft (sonst wbm_bot.MIN_STARS_SEND)
+SEND_MIN_STARS = {}  # 8.12.2026: überall ab wbm_bot.MIN_STARS_SEND (3), mehr Anfragen statt weniger (Wunsch)
 
 
 def can_request(l, r):
