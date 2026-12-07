@@ -7212,7 +7212,7 @@
    ]
   }
  },
- "updated": "2026-12-07T11:35:37Z",
+ "updated": "2026-12-07T11:37:45Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7277,7 +7277,7 @@
    "chars": 2766
   }
  ],
- "last_auto": "2026-12-07T11:35:37Z",
+ "last_auto": "2026-12-07T11:37:45Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8290,89 +8290,6 @@
    ],
    "dream_checked": true
   },
-  "ibw-25008": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00120",
-   "title": "Attraktive 2-Zimmer-Wohnung in Berlin-Tempelhof",
-   "address": "Dudenstraße 77, 10965 Berlin",
-   "bezirk": "Tempelhof-Schöneberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796038569-95rZpYsq6R.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 2,
-   "price": 686.98,
-   "cold": 517.98,
-   "size": 52.48,
-   "floor": 1,
-   "levels": 5,
-   "year": 1932,
-   "stars": 4,
-   "why": "52.48 m², ~11.1 km zur Arbeit (Luftlinie), Kiez wenig los (46 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1932",
-   "points": 76,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     7.9,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     5.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T11:36:09.000000Z",
-   "coord": [
-    52.48489037,
-    13.37490617
-   ],
-   "dream": 70,
-   "why_not": [
-    "Tempelhof-Schöneberg"
-   ],
-   "dream_checked": true
-  },
   "ibw-25083": {
    "source": "ibw",
    "company": "gewobag",
@@ -8718,89 +8635,6 @@
    "why_not": [
     "1047 € warm",
     "4 Zimmer"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25009": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00123",
-   "title": "Wohnen in attraktiver Lage mit sonnigem Balkon!",
-   "address": "Dudenstraße 77, 10965 Berlin",
-   "bezirk": "Tempelhof-Schöneberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796038629-oVIXhugd3b.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 2,
-   "price": 670.34,
-   "cold": 505.34,
-   "size": 51.2,
-   "floor": 4,
-   "levels": 5,
-   "year": 1932,
-   "stars": 4,
-   "why": "51.2 m², ~11.1 km zur Arbeit (Luftlinie), Kiez wenig los (46 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1932",
-   "points": 72,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     7.9,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     4.6,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T11:37:09.000000Z",
-   "coord": [
-    52.48489037,
-    13.37490617
-   ],
-   "dream": 65,
-   "why_not": [
-    "Tempelhof-Schöneberg"
    ],
    "dream_checked": true
   },
