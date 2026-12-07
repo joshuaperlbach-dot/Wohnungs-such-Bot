@@ -7212,7 +7212,7 @@
    ]
   }
  },
- "updated": "2026-12-07T11:09:55Z",
+ "updated": "2026-12-07T11:12:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7277,7 +7277,7 @@
    "chars": 2766
   }
  ],
- "last_auto": "2026-12-07T11:09:55Z",
+ "last_auto": "2026-12-07T11:12:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8012,89 +8012,6 @@
    "dream": 75,
    "why_not": [
     "1489 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-24985": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F0023%2F00147",
-   "title": "Platz für ihre Wohnideen - schöne 2-Zimmer-Wohnung",
-   "address": "Boelckestraße 2A, 12101 Berlin",
-   "bezirk": "Tempelhof-Schöneberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796037068-cUYjjkD4Hu.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 2,
-   "price": 688.27,
-   "cold": 518.27,
-   "size": 52.51,
-   "floor": 1,
-   "levels": 5,
-   "year": 1932,
-   "stars": 4,
-   "why": "52.51 m², ~11.1 km zur Arbeit (Luftlinie), Kiez mittel (76 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1932",
-   "points": 78,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     10.1,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     5.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-30T11:11:08.000000Z",
-   "coord": [
-    52.48471486,
-    13.37632717
-   ],
-   "dream": 73,
-   "why_not": [
-    "Tempelhof-Schöneberg"
    ],
    "dream_checked": true
   },
