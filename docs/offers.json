@@ -7123,9 +7123,96 @@
     52.43991201,
     13.58663741
    ]
+  },
+  "ibw-25331": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00156-0306-0315",
+   "title": "1 Zimmerwohnung im Bötzowviertel sucht neuen Mieter!",
+   "address": "Kniprodestraße 109, 10407 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0306-0315/gewobag_3bf65648-a156-4601-962b-5488ea5af036.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0306-0315/gewobag_3f84f44f-21b2-49db-ae3e-fc09bf7d759d.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0306-0315/gewobag_4df08343-46bf-4694-8d63-664ee957a794.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0306-0315/gewobag_13dd9c4f-ef1a-4aa0-afc2-b3a1f8aaecbf.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0306-0315/gewobag_fc772786-f77e-4b7b-ac5c-00442dde5f01.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0306-0315/gewobag_ec039c76-fcd3-4021-b90d-36e674c3f01e.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0306-0315/gewobag_a8d413c9-6b51-4a7f-99ef-9e923809d1e2.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0306-0315/gewobag_1f8554b2-aa00-4af1-b838-fd520f3b3131.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0306-0315/gewobag_0b749e25-5a29-42c4-a742-4d031108bc3d.gif"
+   ],
+   "rooms": 1,
+   "price": 552.49,
+   "cold": 387.96,
+   "size": 37.48,
+   "floor": 4,
+   "levels": 5,
+   "year": 1955,
+   "stars": 3,
+   "why": "37.48 m², zur Arbeit (Luftlinie) Kreuzberg ~3.6 km, Hohenschönhausen ~4.3 km, Kiez wenig los (34 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, 4. Etage, Baujahr 1955",
+   "points": 60,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     6.6,
+     16
+    ],
+    "Lage": [
+     5.5,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     2.0,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.7,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-07T10:56:06Z",
+   "coord": [
+    52.5332243,
+    13.44275915
+   ]
   }
  },
- "updated": "2026-12-07T10:56:41Z",
+ "updated": "2026-12-07T10:58:55Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7190,7 +7277,7 @@
    "chars": 2766
   }
  ],
- "last_auto": "2026-12-07T10:56:41Z",
+ "last_auto": "2026-12-07T10:58:55Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
