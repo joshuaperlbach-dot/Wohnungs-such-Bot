@@ -1550,6 +1550,15 @@ def test_degewo_receipt_is_not_invitation():
     assert notes == [] and not store["offers"]["c"].get("reply"), (notes, store)
 
 
+def test_street_number_split():
+    import wohnungshelden as w
+    assert w.split_street("Musterstr.21") == ("Musterstr.", "21")
+    assert w.split_street("Musterstraße 21a, ") == ("Musterstraße", "21a")
+    assert w.split_street("Straße des 17. Juni 110") == ("Straße des 17. Juni", "110")
+    assert w.answer("text", "Nr.", [], {"strasse": "Musterstraße", "hausnummer": "7"}) == "7"
+    assert w.answer("text", "Nr.", [], {"strasse": "Musterstraße"}) is None
+
+
 def test_dream_tab():
     import ibw_bot
     from datetime import datetime, timezone

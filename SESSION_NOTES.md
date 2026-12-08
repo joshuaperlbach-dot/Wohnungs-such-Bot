@@ -313,3 +313,4 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
   lädt wohnungshelden.open_form bis zu 3x neu (je 8 s), und ibw_bot.retry_requests versucht es in den nächsten
   3 Läufen erneut (store.request_retry), Push nur bei Erfolg.
 - 8.12.2026: Alle Gesellschaften fragen ab 3 Sternen an (SEND_MIN_STARS leer), vorher Browser-Formulare ab 4.
+- 8.12.2026: Gewobag-Feld "Nr." blieb leer (Hausnummer nicht aus der Straße erkannt). split_street robuster, "hausnummer" im Secret erlaubt, klare Push-Meldung, tools/person_pruefen.py prüft ohne Werte.

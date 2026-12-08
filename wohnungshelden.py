@@ -72,8 +72,10 @@ INVALID = """() => [...document.querySelectorAll('input.ng-invalid, textarea.ng-
 
 def split_street(strasse):
     """"Musterstr. 12a" -> ("Musterstr.", "12a")."""
-    m = re.match(r"^(.*?)\s+(\d+\s*[a-zA-Z]?(?:\s*[-/]\s*\d+\s*[a-zA-Z]?)?)$", strasse.strip())
-    return (m.group(1), m.group(2)) if m else (strasse.strip(), "")
+    # auch ohne Leerzeichen ("Musterstr.12"), mit Komma ("Musterstr. 12,") oder "Nr." davor
+    s = re.sub(r"[,;]\s*$", "", strasse.strip())
+    m = re.match(r"^(.*?[^\d\s])\s*(?:Nr\.?\s*)?(\d+\s*[a-zA-Z]?(?:\s*[-/]\s*\d+\s*[a-zA-Z]?)?)$", s)
+    return (m.group(1).strip(), m.group(2).replace(" ", "")) if m else (s, "")
 
 
 def euro(text):
@@ -93,6 +95,8 @@ def answer(kind, label, options, person, listing=None):
     """Antwort auf eine Frage: Text, Option, True (Häkchen), SKIP (leer lassen) oder None (unbekannt).
     listing (optional): das Angebot, für Fragen zur Miete."""
     street, number = split_street(person.get("strasse", ""))
+    if person.get("hausnummer"):  # eigene Angabe (Secret) geht vor
+        number = person["hausnummer"]
     if kind == "text":
         rules = [
             (r"^Vorname", person.get("vorname")), (r"^Nachname", person.get("name")),
@@ -264,6 +268,9 @@ def send_request(listing, person, send):
             return "fehler", frame
         filled, unknown = fill(frame, person, listing)
         if unknown:
+            if any(re.match(r"^(Nr\.?|Hausnummer)$", u, re.I) for u in unknown) and not split_street(
+                    person.get("strasse", ""))[1] and not person.get("hausnummer"):
+                return "fehler", "Hausnummer fehlt: im Secret WBM_PERSON_JSON bei strasse die Nummer ergänzen oder \"hausnummer\" eintragen"
             return "fehler", "Frage unbekannt, bitte selbst anfragen: " + " | ".join(unknown)[:200]
         invalid = frame.evaluate(INVALID)
         if invalid:
