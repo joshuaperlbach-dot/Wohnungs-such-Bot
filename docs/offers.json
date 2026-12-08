@@ -4561,7 +4561,7 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 7,
+   "photo_tries": 8,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_GE_002_MO_00022_GR01_1001_6360_00022.jpg.jpg"
@@ -4640,7 +4640,7 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 7,
+   "photo_tries": 8,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_GE_008_MO_00089_GR01_1001_6136_00089.jpg.jpg"
@@ -5069,7 +5069,7 @@
     52.47538438,
     13.4872298
    ],
-   "photo_tries": 5,
+   "photo_tries": 6,
    "photos_checked": 8,
    "requested": "gesendet",
    "requested_at": "2026-12-03T14:46:07Z",
@@ -5510,7 +5510,7 @@
     52.57288142,
     13.50679173
    ],
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-25247": {
    "source": "ibw",
@@ -5758,7 +5758,7 @@
     13.61412975
    ],
    "photo_tries": 0,
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/0/csm_7183-degewo_ac743451-b0b1-4e59-8109-d8fc9565a257_7dc71014e1.jpg"
    ]
@@ -7671,7 +7671,7 @@
    ]
   }
  },
- "updated": "2026-12-08T17:26:21Z",
+ "updated": "2026-12-08T17:28:27Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7736,7 +7736,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T17:26:21Z",
+ "last_auto": "2026-12-08T17:28:27Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
