@@ -2,6 +2,9 @@
 Straße eine Hausnummer enthält (das Protokoll ist öffentlich)."""
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import wbm_bot
 import wohnungshelden
