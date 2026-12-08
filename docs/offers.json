@@ -2984,87 +2984,6 @@
    "photos_kept": true,
    "photo_tries": 11
   },
-  "ibw-25114": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12915-45.html?t=ibw",
-   "title": "ohne Aufzug",
-   "address": "Schweriner Ring 20, 13059 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796146325-E51wlJEwKd.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/f/0/csm_6de0132f04c376701172a8eec888f662_6e4a718b34.webp"
-   ],
-   "rooms": 3,
-   "price": 658.75,
-   "cold": 477.39,
-   "size": 58.19,
-   "floor": 3,
-   "levels": 5,
-   "year": 1985,
-   "stars": 2,
-   "why": "58.19 m², ~3.1 km zur Arbeit (Luftlinie), Kiez wenig los (12 Lokale/Läden), Park nah, 6,3 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 1985",
-   "points": 61,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     6.5,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     0.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.6,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-01T17:32:05Z",
-   "coord": [
-    52.57712116,
-    13.51023936
-   ],
-   "photo_tries": 11
-  },
   "ibw-25121": {
    "source": "ibw",
    "company": "degewo",
@@ -4561,8 +4480,8 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 9,
-   "photos_checked": 8,
+   "photo_tries": 10,
+   "photos_checked": 9,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_GE_002_MO_00022_GR01_1001_6360_00022.jpg.jpg"
    ]
@@ -4640,8 +4559,8 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 9,
-   "photos_checked": 8,
+   "photo_tries": 10,
+   "photos_checked": 9,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_GE_008_MO_00089_GR01_1001_6136_00089.jpg.jpg"
    ]
@@ -5069,7 +4988,7 @@
     52.47538438,
     13.4872298
    ],
-   "photo_tries": 7,
+   "photo_tries": 8,
    "photos_checked": 8,
    "requested": "gesendet",
    "requested_at": "2026-12-03T14:46:07Z",
@@ -5510,7 +5429,7 @@
     52.57288142,
     13.50679173
    ],
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-25247": {
    "source": "ibw",
@@ -5840,7 +5759,7 @@
     52.48934555,
     13.51427779
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-25267": {
    "source": "ibw",
@@ -7667,7 +7586,7 @@
    ]
   }
  },
- "updated": "2026-12-08T17:30:40Z",
+ "updated": "2026-12-08T17:32:47Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7732,7 +7651,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T17:30:40Z",
+ "last_auto": "2026-12-08T17:32:47Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
