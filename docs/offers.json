@@ -7501,9 +7501,98 @@
     52.48870869,
     13.42505334
    ]
+  },
+  "ibw-25406": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-53310-0014-8141.html",
+   "title": "Nicht groß, dafür aber was Eigenes!",
+   "address": "Schönerlinder Straße 10, 12557 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7257-degewo_878b9ad9-4fee-47dc-9a46-7e573662016c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7257-degewo_c4cfd490-e8fc-426f-a6e2-ebc6680b96f4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/2/9/csm_7257-degewo_2bb28e1c-e5b8-4c31-b3b6-8f669dc5d774_2c315a4dec.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/b/2/csm_7257-degewo_aedc05f3-4beb-4603-9a9f-13977175bdf5_827a9404c2.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/2/7/csm_7257-degewo_e08869f6-2b39-4492-a143-927daab218d0_0044fd4a6b.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7257-degewo_10d89678-28dd-4ccd-909b-4c9d3c4b9878.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7257-degewo_c96456e5-522a-4afe-a057-ff95b24b50aa.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7257-degewo_7da691ef-6ec0-477d-9773-1769ce27129a.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7257-degewo_98e4fcfd-9242-44e1-bfe2-320d2375a61c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7257-degewo_1c655f81-987f-4ba6-9f53-29d52ceeb225.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/5/csm_7257-degewo_92b9a554-3ad8-4b4c-a2c6-641f8dcd0c01_ba08aaa107.jpg"
+   ],
+   "rooms": 1,
+   "price": 425.52,
+   "cold": 295.2,
+   "size": 32.1,
+   "floor": 4,
+   "levels": 4,
+   "year": 1890,
+   "stars": 2,
+   "why": "32.1 m², zur Arbeit (Luftlinie) Kreuzberg ~12.3 km, Hohenschönhausen ~12.7 km, Kiez wenig los (32 Lokale/Läden), 8,3 km außerhalb S-Bahn-Ring (weit draußen), 4. Etage, Baujahr 1890",
+   "points": 46,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     4.8,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T15:25:06Z",
+   "coord": [
+    52.44307283,
+    13.56717537
+   ]
   }
  },
- "updated": "2026-12-08T15:26:32Z",
+ "updated": "2026-12-08T15:28:37Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7568,7 +7657,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T15:26:32Z",
+ "last_auto": "2026-12-08T15:28:37Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
