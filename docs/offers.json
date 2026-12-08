@@ -7565,9 +7565,86 @@
    "requested_at": "2026-12-08T17:49:12Z",
    "via": "mail",
    "photos_kept": true
+  },
+  "ibw-25417": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00156-0501-0251",
+   "title": "2 Zimmerwohnung in ruhiger Lage sucht neuen Mieter",
+   "address": "Heinz-Kapelle-Straße 7, 10407 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796762523-6ibFgExt0W.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 871.92,
+   "cold": 627.57,
+   "size": 55.66,
+   "floor": 2,
+   "levels": 5,
+   "year": 1956,
+   "stars": 3,
+   "why": "55.66 m², zur Arbeit (Luftlinie) Kreuzberg ~3.6 km, Hohenschönhausen ~4.4 km, Kiez mittel (60 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1956",
+   "points": 69,
+   "parts": {
+    "Kosten": [
+     9.4,
+     20
+    ],
+    "Kiez": [
+     9.0,
+     16
+    ],
+    "Lage": [
+     5.5,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T20:42:03Z",
+   "coord": [
+    52.53363538,
+    13.44128045
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-08T20:40:48Z",
+ "updated": "2026-12-08T20:43:51Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7632,7 +7709,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T20:40:48Z",
+ "last_auto": "2026-12-08T20:43:51Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
