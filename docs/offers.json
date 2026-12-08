@@ -5360,7 +5360,7 @@
    "address": "Egon-Erwin-Kisch-Straße 41, 13059 Berlin",
    "bezirk": "Lichtenberg",
    "images": [],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/8/7/csm_74e38787399f126a2473db76d9e3aa83_f958373b12.webp"
    ],
@@ -5429,7 +5429,7 @@
     52.57288142,
     13.50679173
    ],
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25247": {
    "source": "ibw",
@@ -5759,7 +5759,7 @@
     52.48934555,
     13.51427779
    ],
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-25267": {
    "source": "ibw",
@@ -5915,7 +5915,7 @@
     ]
    },
    "online_since": "2026-12-04T13:04:06Z",
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-25283": {
    "source": "ibw",
@@ -6198,7 +6198,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7190-degewo_b0bd892a-400e-49c7-818d-fb1273319b76.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7190-degewo_fe945568-0ca1-439e-87e1-5acfd0dc0772.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/4/b/csm_7190-degewo_064d5c00-d2e9-4121-a4ba-15c2fa8b7d28_6052aaef05.jpg"
    ],
@@ -6266,7 +6266,8 @@
    "coord": [
     52.43991201,
     13.58663741
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25331": {
    "source": "ibw",
@@ -6285,7 +6286,7 @@
     "img/f59029ec5b72/07.jpg",
     "img/f59029ec5b72/08.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/f59029ec5b72/grundriss-01.gif"
    ],
@@ -6357,7 +6358,8 @@
    "requested": "gesendet",
    "requested_at": "2026-12-07T11:46:34Z",
    "via": "mail",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 0
   },
   "ibw-25338": {
    "source": "ibw",
@@ -7504,15 +7506,15 @@
    "address": "Heringer Straße 15, 10367 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/0/5/csm_85cc514c5f5e307ed6542902a5ce7cbf_46dc165ec3.webp",
-    "https://www.howoge.de/fileadmin/_processed_/5/e/csm_1e488b20f224c20d8a7123aeeba82c29_0647579d59.webp",
-    "https://www.howoge.de/fileadmin/_processed_/1/6/csm_98c2e0161d205dab86275be35507a24a_461de4e3f8.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+    "img/dbacf67a957f/01.jpg",
+    "img/dbacf67a957f/02.webp",
+    "img/dbacf67a957f/03.webp",
+    "img/dbacf67a957f/04.webp",
+    "img/dbacf67a957f/05.webp"
    ],
    "photos_checked": 9,
    "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/0/9/csm_d37e6c0b722d476f3662e98c030e4ba3_cc27195ade.webp"
+    "img/dbacf67a957f/grundriss-01.webp"
    ],
    "rooms": 2,
    "price": 745.8,
@@ -7578,25 +7580,17 @@
    "coord": [
     52.51979479,
     13.48171189
-   ]
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-08T17:49:12Z",
+   "via": "mail",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-08T17:46:17Z",
+ "updated": "2026-12-08T17:50:24Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-07T10:40:41Z",
-   "kind": "absage",
-   "matched": true,
-   "chars": 2766
-  },
-  {
-   "at": "2026-12-07T11:46:34Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 2361
-  },
   {
    "at": "2026-12-07T12:40:10Z",
    "kind": "absage",
@@ -7644,9 +7638,21 @@
    "kind": "bestaetigung",
    "matched": false,
    "chars": 3650
+  },
+  {
+   "at": "2026-12-08T17:49:12Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1928
+  },
+  {
+   "at": "2026-12-08T17:49:12Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T17:46:17Z",
+ "last_auto": "2026-12-08T17:50:24Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
