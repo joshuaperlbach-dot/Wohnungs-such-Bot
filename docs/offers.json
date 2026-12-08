@@ -7678,7 +7678,7 @@
    ]
   }
  },
- "updated": "2026-12-08T10:56:29Z",
+ "updated": "2026-12-08T10:58:28Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7743,7 +7743,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T10:56:29Z",
+ "last_auto": "2026-12-08T10:58:28Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8834,98 +8834,6 @@
    "dream": 69,
    "why_not": [
     "1132 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25059": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14555-316.html?t=ibw",
-   "title": "3-Zimmer-Wohnung ohne WBS",
-   "address": "Klara-Weyl-Straße 11, 10365 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796122629-ua0c9diZ4h.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/7/8/csm_483cc7c6f8d816a169025b37bb60629f_310716415d.webp",
-    "https://www.howoge.de/fileadmin/_processed_/1/c/csm_4f44f7a77ed3825a0bcd36360529fa43_bddfaa5376.webp",
-    "https://www.howoge.de/fileadmin/_processed_/2/6/csm_dce015bb0bab0a3d985ac03c4357a035_31faa1d73e.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/a/b/csm_a4fe48ddf59aff103b299b2535f8538d_7b73dc7ab6.webp",
-    "https://www.howoge.de/fileadmin/_processed_/f/b/csm_70bad67043aa742c9a102deee8ce5e90_4190354dd4.webp"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/4/b/csm_524ddf80c1463b7a015954e113b7c3ce_0ebd48069b.webp"
-   ],
-   "rooms": 3,
-   "price": 1505.0,
-   "cold": 1185.0,
-   "size": 79.0,
-   "floor": 6,
-   "levels": 6,
-   "year": 2019,
-   "stars": 2,
-   "why": "79 m², ~3.4 km zur Arbeit (Luftlinie), Kiez wenig los (1 Lokale/Läden), Park nah, 2,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 6. Etage, Baujahr 2019",
-   "points": 54,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     6.1,
-     8
-    ],
-    "Zentrum": [
-     5.0,
-     10
-    ],
-    "ÖPNV": [
-     1.2,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-01T10:57:09.000000Z",
-   "coord": [
-    52.5192737,
-    13.50699504
-   ],
-   "dream": 68,
-   "why_not": [
-    "1505 € warm"
    ],
    "dream_checked": true
   },
