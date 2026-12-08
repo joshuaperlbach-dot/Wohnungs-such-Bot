@@ -19,7 +19,7 @@
     "img/ef179bff0703/10.jpg",
     "img/ef179bff0703/11.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 1,
    "price": 700.0,
    "cold": 560.0,
@@ -108,7 +108,7 @@
     "img/1d46bf4097f4/09.webp",
     "img/1d46bf4097f4/10.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 2,
    "price": 573.35,
    "cold": 406.82,
@@ -176,7 +176,7 @@
    "reply": "einladung",
    "reply_at": "2026-11-12T16:54:25Z",
    "photos_kept": true,
-   "photo_tries": 12
+   "photo_tries": 13
   },
   "ibw-24260": {
    "source": "ibw",
@@ -194,7 +194,7 @@
     "img/528dbdf05736/07.webp",
     "img/528dbdf05736/08.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 2,
    "price": 728.96,
    "cold": 542.08,
@@ -260,7 +260,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-11T11:28:22Z",
    "photos_kept": true,
-   "photo_tries": 11
+   "photo_tries": 12
   },
   "ibw-24318": {
    "source": "ibw",
@@ -281,7 +281,7 @@
     "img/30f01a07ba46/09.jpg",
     "img/30f01a07ba46/10.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 2,
    "price": 612.65,
    "cold": 481.15,
@@ -376,7 +376,7 @@
     "img/40078c97a123/12.jpg",
     "img/40078c97a123/13.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 1.5,
    "price": 628.06,
    "cold": 430.06,
@@ -444,7 +444,7 @@
    "photos_kept": true,
    "reply": "absage",
    "reply_at": "2026-11-18T15:59:34Z",
-   "photo_tries": 10,
+   "photo_tries": 11,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02520-0905-0617/gewobag_1a7ac2b0-b10e-453e-b533-cd5985eacc43.gif"
    ]
@@ -7592,7 +7592,7 @@
    ]
   }
  },
- "updated": "2026-12-08T16:36:08Z",
+ "updated": "2026-12-08T16:38:28Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7657,7 +7657,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T16:36:08Z",
+ "last_auto": "2026-12-08T16:38:28Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
