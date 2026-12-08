@@ -4561,7 +4561,7 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 6,
+   "photo_tries": 7,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_GE_002_MO_00022_GR01_1001_6360_00022.jpg.jpg"
@@ -4640,7 +4640,7 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 6,
+   "photo_tries": 7,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_GE_008_MO_00089_GR01_1001_6136_00089.jpg.jpg"
@@ -5069,7 +5069,7 @@
     52.47538438,
     13.4872298
    ],
-   "photo_tries": 4,
+   "photo_tries": 5,
    "photos_checked": 8,
    "requested": "gesendet",
    "requested_at": "2026-12-03T14:46:07Z",
@@ -5510,7 +5510,7 @@
     52.57288142,
     13.50679173
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25247": {
    "source": "ibw",
@@ -5610,7 +5610,7 @@
     "https://www.inberlinwohnen.de/img/images/apartments/1796379963-S0oIL7KdHz.webp?q=80&w=900&fm=jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00329-0103-0013/gewobag_ee537848-2ef6-4d1a-8f4a-2e856621239d.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00329-0103-0013/gewobag_ea10874e-23d5-4484-9313-d2892333aac6.gif"
    ],
@@ -5678,7 +5678,8 @@
    "coord": [
     52.53696988,
     13.43449122
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25264": {
    "source": "ibw",
@@ -7584,9 +7585,93 @@
     52.44307283,
     13.56717537
    ]
+  },
+  "ibw-25414": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20876-26.html?t=ibw",
+   "title": "Schöne 2-Zimmerwohnung mit Balkon im gepflegten Altbau.\nVorzeitiger Mieterwechsel und Übernahme der ",
+   "address": "Heringer Straße 15, 10367 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/0/5/csm_85cc514c5f5e307ed6542902a5ce7cbf_46dc165ec3.webp",
+    "https://www.howoge.de/fileadmin/_processed_/5/e/csm_1e488b20f224c20d8a7123aeeba82c29_0647579d59.webp",
+    "https://www.howoge.de/fileadmin/_processed_/1/6/csm_98c2e0161d205dab86275be35507a24a_461de4e3f8.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/0/9/csm_d37e6c0b722d476f3662e98c030e4ba3_cc27195ade.webp"
+   ],
+   "rooms": 2,
+   "price": 745.8,
+   "cold": 550.32,
+   "size": 51.05,
+   "floor": 2,
+   "levels": 4,
+   "year": 1935,
+   "stars": 4,
+   "why": "51.05 m², zur Arbeit (Luftlinie) Kreuzberg ~4.7 km, Hohenschönhausen ~3.6 km, Kiez wenig los (53 Lokale/Läden), Park nah, 0,7 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1935",
+   "points": 79,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     8.5,
+     16
+    ],
+    "Lage": [
+     4.9,
+     8
+    ],
+    "Zentrum": [
+     8.4,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     4.6,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T17:24:06Z",
+   "coord": [
+    52.51979479,
+    13.48171189
+   ]
   }
  },
- "updated": "2026-12-08T17:23:45Z",
+ "updated": "2026-12-08T17:26:21Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7651,7 +7736,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T17:23:45Z",
+ "last_auto": "2026-12-08T17:26:21Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
