@@ -5690,7 +5690,7 @@
    "address": "Odinstraße 12, 10318 Berlin",
    "bezirk": "Lichtenberg",
    "images": [],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/f/a/csm_051a30bb41b8768a5dac9012685f590f_5c58fcce75.webp"
    ],
@@ -5759,7 +5759,7 @@
     52.48934555,
     13.51427779
    ],
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25267": {
    "source": "ibw",
@@ -5915,7 +5915,7 @@
     ]
    },
    "online_since": "2026-12-04T13:04:06Z",
-   "photo_tries": 7
+   "photo_tries": 8
   },
   "ibw-25283": {
    "source": "ibw",
@@ -7059,7 +7059,7 @@
     52.40082122,
     13.52413682
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-25377": {
    "source": "ibw",
@@ -7138,7 +7138,7 @@
     52.63036522,
     13.49658515
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-25388": {
    "source": "ibw",
@@ -7162,7 +7162,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_d5842571-e931-4872-9a15-ee4476065946.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_e327bfd2-30b2-488e-a697-f2a632b1386d.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/9/b/csm_5872-degewo_4c7cf979-dd07-4f24-ad5d-59d86fa9fa51_301bef40af.jpg"
    ],
@@ -7230,7 +7230,8 @@
    "coord": [
     52.45425223,
     13.6076809
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25392": {
    "source": "ibw",
@@ -7574,7 +7575,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-08T17:59:57Z",
+ "updated": "2026-12-08T18:03:56Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7639,7 +7640,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T17:59:57Z",
+ "last_auto": "2026-12-08T18:03:56Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
