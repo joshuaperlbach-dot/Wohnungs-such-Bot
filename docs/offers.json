@@ -7501,9 +7501,92 @@
     52.40082122,
     13.52413682
    ]
+  },
+  "ibw-25377": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-24025-226.html?t=ibw",
+   "title": "Wohnung in Berlin",
+   "address": "Walter-Friedrich-Straße 60, 13125 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/f/8/csm_a28d74c71aa29289636684a4df59545c_bd2baec3c6.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/4/8/csm_ed90bc0d8ebce60b44a8f305b1e5e256_aa614df96c.webp"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/1/b/csm_1a717bbaf1c409672db6d1aedd52bbc9_38cc7e1e12.webp"
+   ],
+   "rooms": 2,
+   "price": 617.48,
+   "cold": 414.48,
+   "size": 50.85,
+   "floor": 8,
+   "levels": 10,
+   "year": 1978,
+   "stars": 2,
+   "why": "50.85 m², zur Arbeit (Luftlinie) Kreuzberg ~15.0 km, Hohenschönhausen ~8.9 km, Kiez wenig los (24 Lokale/Läden), Park nah, 10,5 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 8. Etage, Baujahr 1978, Hochhaus (10 Etagen)",
+   "points": 52,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.1,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     2.1,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     4.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T08:24:05Z",
+   "coord": [
+    52.63036522,
+    13.49658515
+   ]
   }
  },
- "updated": "2026-12-08T08:24:05Z",
+ "updated": "2026-12-08T08:25:59Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7568,7 +7651,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T08:24:05Z",
+ "last_auto": "2026-12-08T08:25:59Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
