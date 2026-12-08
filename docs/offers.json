@@ -7641,10 +7641,10 @@
     52.53363538,
     13.44128045
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   }
  },
- "updated": "2026-12-08T20:43:51Z",
+ "updated": "2026-12-08T20:45:52Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7709,7 +7709,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T20:43:51Z",
+ "last_auto": "2026-12-08T20:45:52Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
