@@ -7235,9 +7235,96 @@
     52.53752091,
     13.40605489
    ]
+  },
+  "ibw-25370": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-70707-0006-0203.html",
+   "title": "Wer sucht ein eigenes Zuhause in Friedrichshagen?",
+   "address": "Bruno-Wille-Straße 24, 12587 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7252-degewo_cd826294-bd8c-4008-bde6-ca16d3c11415.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7252-degewo_3c3547e8-230b-4d4f-a286-4d1b4b811df4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/4/csm_7252-degewo_01d437b0-f992-461c-b3fe-26346d537221_d709acaf41.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7252-degewo_ca6cee8c-f875-42f0-a044-772227c2d37e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7252-degewo_2db60e24-2cdf-4ce3-87bc-5c89f9998af1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7252-degewo_4e4ab864-ccf4-4c07-96e4-db08fedee3d7.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7252-degewo_8c378c4f-3b03-493a-b19e-04d4458707ff.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7252-degewo_4e7b31a9-537b-4c0f-a73b-b56eb002b50d.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/6/b/csm_7252-degewo_52132f3b-bda5-4db3-9cca-53db0e7dc48c_c9ba9066eb.jpg"
+   ],
+   "rooms": 2,
+   "price": 707.64,
+   "cold": 496.55,
+   "size": 47.12,
+   "floor": 2,
+   "levels": 4,
+   "year": 1958,
+   "stars": 2,
+   "why": "47.12 m², zur Arbeit (Luftlinie) Kreuzberg ~15.7 km, Hohenschönhausen ~14.0 km, Kiez wenig los (24 Lokale/Läden), Park nah, 12,2 km außerhalb S-Bahn-Ring (weit draußen), 2. Etage, Baujahr 1958",
+   "points": 49,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.1,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     0.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     3.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T05:50:06Z",
+   "coord": [
+    52.45307391,
+    13.63218766
+   ]
   }
  },
- "updated": "2026-12-08T05:50:54Z",
+ "updated": "2026-12-08T05:53:04Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7302,7 +7389,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T05:50:54Z",
+ "last_auto": "2026-12-08T05:53:04Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
