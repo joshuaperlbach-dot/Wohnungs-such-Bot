@@ -4561,7 +4561,7 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 4,
+   "photo_tries": 5,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_GE_002_MO_00022_GR01_1001_6360_00022.jpg.jpg"
@@ -4640,7 +4640,7 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 4,
+   "photo_tries": 5,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_GE_008_MO_00089_GR01_1001_6136_00089.jpg.jpg"
@@ -5069,7 +5069,7 @@
     52.47538438,
     13.4872298
    ],
-   "photo_tries": 2,
+   "photo_tries": 3,
    "photos_checked": 8,
    "requested": "gesendet",
    "requested_at": "2026-12-03T14:46:07Z",
@@ -5362,7 +5362,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7180-degewo_bdc31272-d484-4abc-bfcd-b5a6c26614e9.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7180-degewo_357a53c5-88e8-4e09-b756-146db0db6fc2.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/6/csm_7180-degewo_7ecf2b68-82fe-4e5e-b16c-17566beafc0a_607959479d.jpg"
    ],
@@ -5430,7 +5430,8 @@
    "coord": [
     52.44150067,
     13.59015941
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25246": {
    "source": "ibw",
@@ -5439,13 +5440,7 @@
    "title": "Wohnung mit Dusche",
    "address": "Egon-Erwin-Kisch-Straße 41, 13059 Berlin",
    "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/3/b/csm_9fef91e14a74844da8fbcd6b5391e1ce_74b4412bf1.webp",
-    "https://www.howoge.de/fileadmin/_processed_/9/6/csm_2ddadbccad16cb39bce3b5887805365c_69c8cf022a.webp",
-    "https://www.howoge.de/fileadmin/_processed_/2/f/csm_dc1c8399e38fe671f141103d34ea10dd_bdc0d5f198.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
-   ],
+   "images": [],
    "photos_checked": 8,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/8/7/csm_74e38787399f126a2473db76d9e3aa83_f958373b12.webp"
@@ -5514,7 +5509,8 @@
    "coord": [
     52.57288142,
     13.50679173
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-25247": {
    "source": "ibw",
@@ -7589,7 +7585,7 @@
    ]
   }
  },
- "updated": "2026-12-08T17:16:57Z",
+ "updated": "2026-12-08T17:21:35Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7654,7 +7650,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T17:16:57Z",
+ "last_auto": "2026-12-08T17:21:35Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
