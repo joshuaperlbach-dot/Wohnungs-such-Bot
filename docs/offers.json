@@ -7678,7 +7678,7 @@
    ]
   }
  },
- "updated": "2026-12-08T11:00:22Z",
+ "updated": "2026-12-08T11:02:30Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7743,7 +7743,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T11:00:22Z",
+ "last_auto": "2026-12-08T11:02:30Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9002,95 +9002,6 @@
    "dream": 66,
    "why_not": [
     "1018 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25060": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20704-84.html?t=ibw",
-   "title": "im EG mit Terrasse im Innenhof - geräumiges Schlafzimmer!",
-   "address": "Rüdickenstraße 33, 13053 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796122933-9EPMxLkwip.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/f/d/csm_57550b3e504229b442c86a9aee244781_6a1194f74a.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/6/f/csm_8c34ba18c427fe7571c086af6888eb85_47977a1458.webp"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/0/6/csm_230c4c036abecf37ce8455aedfcb9fc4_d866a63864.webp"
-   ],
-   "rooms": 2,
-   "price": 1173.72,
-   "cold": 915.0,
-   "size": 61.0,
-   "floor": 1,
-   "levels": 6,
-   "year": 2020,
-   "stars": 2,
-   "why": "61 m², ~1.4 km zur Arbeit (Luftlinie), Kiez wenig los (27 Lokale/Läden), Park nah, 5,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 1. Etage, Baujahr 2020",
-   "points": 52,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     5.6,
-     16
-    ],
-    "Lage": [
-     8.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     7.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-01T11:02:15.000000Z",
-   "coord": [
-    52.5606347,
-    13.51012933
-   ],
-   "dream": 64,
-   "why_not": [
-    "1174 € warm"
    ],
    "dream_checked": true
   },
