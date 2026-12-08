@@ -7422,9 +7422,88 @@
     52.56275129,
     13.52285868
    ]
+  },
+  "ibw-25395": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F5193%2F00015",
+   "title": "Gemütliche 1-Zimmerwohnung!",
+   "address": "Kottbusser Damm 65, 10967 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_26575ad8-d604-4dcb-8c19-17a219599418.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_58a0050a-509d-4df5-825d-67bfcc4c5700.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_6027c012-1cd9-4eae-b989-8c6c90af6b6b.jpg"
+   ],
+   "photos_checked": 8,
+   "rooms": 1,
+   "price": 514.88,
+   "cold": 440.88,
+   "size": 40.0,
+   "floor": 1,
+   "levels": 5,
+   "year": 1909,
+   "stars": 4,
+   "why": "40 m², zur Arbeit (Luftlinie) Kreuzberg ~1.9 km, Hohenschönhausen ~8.5 km, Kiez lebendig (425 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, 1. Etage, Baujahr 1909",
+   "points": 77,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     16.0,
+     16
+    ],
+    "Lage": [
+     5.3,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     1.4,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T13:30:07Z",
+   "coord": [
+    52.48870869,
+    13.42505334
+   ]
   }
  },
- "updated": "2026-12-08T13:30:37Z",
+ "updated": "2026-12-08T13:33:01Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7489,7 +7568,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T13:30:37Z",
+ "last_auto": "2026-12-08T13:33:01Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
