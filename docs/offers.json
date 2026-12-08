@@ -4561,7 +4561,7 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 8,
+   "photo_tries": 9,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_GE_002_MO_00022_GR01_1001_6360_00022.jpg.jpg"
@@ -4640,7 +4640,7 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 8,
+   "photo_tries": 9,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_GE_008_MO_00089_GR01_1001_6136_00089.jpg.jpg"
@@ -5069,7 +5069,7 @@
     52.47538438,
     13.4872298
    ],
-   "photo_tries": 6,
+   "photo_tries": 7,
    "photos_checked": 8,
    "requested": "gesendet",
    "requested_at": "2026-12-03T14:46:07Z",
@@ -5510,7 +5510,7 @@
     52.57288142,
     13.50679173
    ],
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25247": {
    "source": "ibw",
@@ -5770,12 +5770,7 @@
    "title": "Pärchenwohnung in gepflegter Anlage",
    "address": "Odinstraße 12, 10318 Berlin",
    "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/c/3/csm_b91986f83cd4ae564deeff713576bfb8_dbc189afc1.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/5/b/csm_48aade12786bf62deb743fad958dc1b6_f267790072.webp"
-   ],
+   "images": [],
    "photos_checked": 8,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/f/a/csm_051a30bb41b8768a5dac9012685f590f_5c58fcce75.webp"
@@ -5844,7 +5839,8 @@
    "coord": [
     52.48934555,
     13.51427779
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-25267": {
    "source": "ibw",
@@ -7671,7 +7667,7 @@
    ]
   }
  },
- "updated": "2026-12-08T17:28:27Z",
+ "updated": "2026-12-08T17:30:40Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7736,7 +7732,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T17:28:27Z",
+ "last_auto": "2026-12-08T17:30:40Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
