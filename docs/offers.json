@@ -7322,9 +7322,108 @@
     52.45307391,
     13.63218766
    ]
+  },
+  "ibw-25372": {
+   "source": "ibw",
+   "company": "berlinovo",
+   "url": "https://www.berlinovo.de/de/wohnung-id/1230-2388-3411",
+   "title": "Iranische Straße 4b, 2 Zimmer, 4.OG, Rechts 6",
+   "address": "Iranische Straße 4B, 13347 Berlin",
+   "bezirk": "Mitte",
+   "images": [
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-mieter-wohnungen-slider.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-landesbeschaeftigte-wohnungen-slider.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-studenten-apartments-slider.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-senioren-wohnungen-slider.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-temporaere_berliner-apartments-slider.jpg",
+    "https://www.berlinovo.de/sites/default/files/2026-05/bild_1.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-11/berlinovo-immobilien-gewerbe-titel.jpg",
+    "https://www.berlinovo.de/sites/default/files/2026-10/sinncampus_quer.jpg",
+    "https://www.berlinovo.de/sites/default/files/2026-01/berlinovo-immobilien-gewerbe_mieterservice.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-quartiere-titel.jpg",
+    "https://www.berlinovo.de/sites/default/files/2026-01/berlinovo-immobilien-quartiere-quartiermanagement.jpg",
+    "https://www.berlinovo.de/sites/default/files/2026-05/005_berlinovo_wohngebiete_landsbergertor_mff_img_9034-2.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-11/platzhalter_23.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-quartiere-titel_1.jpg",
+    "https://www.berlinovo.de/sites/default/files/2026-01/berlinovo-immobilien-projekte-modernisierung-titel.jpg",
+    "https://www.berlinovo.de/sites/default/files/2026-01/berlinovo-immobilien-projekte-verkauf-titel.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-unternehmen-profil-titel.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-unternehmen-governance.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-unternehmen-investor-relations.jpg",
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-unternehmen-nachhaltigkeitskompass.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-projekte-ankauf.jpg"
+   ],
+   "rooms": 2,
+   "price": 773.16,
+   "cold": 565.73,
+   "size": 37.72,
+   "floor": 4,
+   "year": 2026,
+   "stars": 3,
+   "why": "37.72 m², zur Arbeit (Luftlinie) Kreuzberg ~6.5 km, Hohenschönhausen ~8.9 km, Kiez mittel (94 Lokale/Läden), 1,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 4. Etage, Baujahr 2026",
+   "points": 67,
+   "parts": {
+    "Kosten": [
+     18.1,
+     20
+    ],
+    "Kiez": [
+     9.4,
+     16
+    ],
+    "Lage": [
+     1.3,
+     8
+    ],
+    "Zentrum": [
+     7.2,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     2.1,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     2.5,
+     5
+    ],
+    "Größe": [
+     0.8,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T07:12:06Z",
+   "request_url": "https://www.berlinovo.de/de/wohnen/anfrage?u=https%3A%2F%2Fapp.wohnungshelden.de%2Fpublic%2Flistings%2F1230%252F2388%252F3411%2Fapplication%3Fc%3D6cd678f5-036a-44fa-970f-65224c4d4506",
+   "coord": [
+    52.55564156,
+    13.36848642
+   ]
   }
  },
- "updated": "2026-12-08T07:11:56Z",
+ "updated": "2026-12-08T07:14:03Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7389,7 +7488,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T07:11:56Z",
+ "last_auto": "2026-12-08T07:14:03Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
