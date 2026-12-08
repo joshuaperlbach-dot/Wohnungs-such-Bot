@@ -7574,7 +7574,8 @@
    "address": "Heinz-Kapelle-Straße 7, 10407 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796762523-6ibFgExt0W.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796762523-6ibFgExt0W.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0501-0251/gewobag_import_2019-07-02_01_1000-00156-0501-bild1-hausansicht.jpg.jpg"
    ],
    "rooms": 2,
    "price": 871.92,
@@ -7641,10 +7642,99 @@
     52.53363538,
     13.44128045
    ],
-   "photo_tries": 2
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00156-0501-0251/gewobag_907a1a7f-1fd3-4a17-b08b-f6f608142485.gif"
+   ]
+  },
+  "ibw-25418": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00156-0507-0392",
+   "title": "1 Zimmerwohnung im Bötzowviertel sucht neuen Mieter ab sofort!",
+   "address": "John-Schehr-Straße 50, 10407 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "img/d495c87fe2eb/01.jpg",
+    "img/d495c87fe2eb/02.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/d495c87fe2eb/grundriss-01.gif"
+   ],
+   "rooms": 1,
+   "price": 576.55,
+   "cold": 422.54,
+   "size": 35.08,
+   "floor": 1,
+   "levels": 5,
+   "year": 1956,
+   "stars": 3,
+   "why": "35.08 m², zur Arbeit (Luftlinie) Kreuzberg ~3.7 km, Hohenschönhausen ~4.4 km, Kiez mittel (60 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, 1. Etage, Baujahr 1956",
+   "points": 64,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     9.0,
+     16
+    ],
+    "Lage": [
+     5.5,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T20:46:03Z",
+   "coord": [
+    52.53441075,
+    13.44073919
+   ],
+   "requested": "unklar",
+   "confirm": "offen",
+   "requested_at": "2026-12-08T20:46:37Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-08T20:45:52Z",
+ "updated": "2026-12-08T20:48:16Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7709,7 +7799,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T20:45:52Z",
+ "last_auto": "2026-12-08T20:48:16Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
