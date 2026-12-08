@@ -7584,9 +7584,101 @@
     52.63036522,
     13.49658515
    ]
+  },
+  "ibw-25388": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-71001-0305-0301.html",
+   "title": "Neumieter mit handwerklichem Geschick gesucht !",
+   "address": "Stillerzeile 71, 12587 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_154bf47d-2420-4b94-86e4-a0dbfb6a7ef3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_316a806a-9547-4609-b4cb-14d539c3a157.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/6/csm_5872-degewo_858b39df-484a-4fc6-91de-ac7c2ab54e78_e3340df155.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_c7e420bd-5652-4ce1-96ef-8ec239e67b69.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/3/csm_5872-degewo_4b037731-e0c1-4078-8101-472af839c476_ffd74076a3.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_181f81c4-4962-442e-9427-0045204c4914.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_b8a43b57-fc61-4558-b27a-c0066483eb11.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_b1664ff9-a147-46ea-8096-f811da19b96e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_acd84282-728f-4032-b20b-b2e3b526b067.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_8e6b4ede-ddab-4f2d-8424-e61d07a190d9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_480bea94-36d2-46a0-8a68-2c089801855d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_d5842571-e931-4872-9a15-ee4476065946.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/5872-degewo_e327bfd2-30b2-488e-a697-f2a632b1386d.jpg"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/9/b/csm_5872-degewo_4c7cf979-dd07-4f24-ad5d-59d86fa9fa51_301bef40af.jpg"
+   ],
+   "rooms": 3,
+   "price": 836.45,
+   "cold": 603.64,
+   "size": 63.44,
+   "floor": 3,
+   "levels": 3,
+   "year": 1928,
+   "stars": 2,
+   "why": "63.44 m², zur Arbeit (Luftlinie) Kreuzberg ~14.1 km, Hohenschönhausen ~12.9 km, Kiez wenig los (1 Lokale/Läden), Park nah, 10,5 km außerhalb S-Bahn-Ring (weit draußen), 3. Etage, Baujahr 1928",
+   "points": 49,
+   "parts": {
+    "Kosten": [
+     13.1,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     8.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T10:19:08Z",
+   "coord": [
+    52.45425223,
+    13.6076809
+   ]
   }
  },
- "updated": "2026-12-08T10:19:36Z",
+ "updated": "2026-12-08T10:21:53Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7651,7 +7743,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T10:19:36Z",
+ "last_auto": "2026-12-08T10:21:53Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
