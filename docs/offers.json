@@ -7503,7 +7503,7 @@
    ]
   }
  },
- "updated": "2026-12-08T13:56:25Z",
+ "updated": "2026-12-08T13:58:16Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7568,7 +7568,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T13:56:25Z",
+ "last_auto": "2026-12-08T13:58:16Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8665,89 +8665,6 @@
    "dream": 72,
    "why_not": [
     "1255 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25083": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02551-0201-0088",
-   "title": "2 Zimmerwohnung im Neubau ab sofort!",
-   "address": "Kiefholzstraße 404, 12435 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796133485-r2Mvwb8Cgv.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 2,
-   "price": 1489.26,
-   "cold": 1166.26,
-   "size": 63.87,
-   "floor": 0,
-   "levels": 5,
-   "year": 2015,
-   "stars": 3,
-   "why": "63.87 m², ~7.5 km zur Arbeit (Luftlinie), Kiez wenig los (49 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, EG, Baujahr 2015",
-   "points": 56,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     8.2,
-     16
-    ],
-    "Lage": [
-     0.6,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     0.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     8.2,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-01T13:58:06.000000Z",
-   "coord": [
-    52.48767589,
-    13.45629215
-   ],
-   "dream": 70,
-   "why_not": [
-    "1489 € warm"
    ],
    "dream_checked": true
   },
