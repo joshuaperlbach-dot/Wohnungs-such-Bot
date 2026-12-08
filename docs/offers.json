@@ -4239,7 +4239,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_860afe90-b0e2-4bb7-b0d3-70254069c7e4.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7131-degewo_19b19082-0030-4089-b88d-bee9320e334b.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/d/2/csm_7131-degewo_cfc44dd3-7855-48a0-9b15-1d2276ad233c_c6aeda4140.jpg"
    ],
@@ -4331,7 +4331,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_d8ea2309-ad17-4318-ad49-75661fab10af.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7132-degewo_98c68493-e4ed-486e-8ae6-ed5dc25ccbdf.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/4/csm_7132-degewo_9cef0d64-72a6-45ca-b6dd-bef394a86466_a1f66d1cbb.jpg"
    ],
@@ -4422,7 +4422,7 @@
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_9d3fe064-6059-4595-b16d-b80ca6a14973.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02566-0101-0005/gewobag_11599c50-072a-4343-b57e-df7eb567b55e.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 2,
    "price": 901.94,
    "cold": 768.94,
@@ -4498,8 +4498,7 @@
    "address": "Schnellerstraße 28HH, 12439 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796284386-6rq2twmcuL.webp?q=80&w=900&fm=jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_AA01_1001_6360.jpg.jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1796284386-6rq2twmcuL.webp?q=80&w=900&fm=jpg"
    ],
    "rooms": 3,
    "price": 911.37,
@@ -4562,7 +4561,7 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 0,
+   "photo_tries": 1,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_GE_002_MO_00022_GR01_1001_6360_00022.jpg.jpg"
@@ -4575,11 +4574,7 @@
    "title": "Kleine Zweiraumwohnung in der Eichbuschallee 66, 1.G MI",
    "address": "Eichbuschallee 66, 12437 Berlin",
    "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_AA03_1001_6136.jpg.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_AA01_1001_6136.jpg.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_AA02_1001_6136.jpg.jpg"
-   ],
+   "images": [],
    "rooms": 2,
    "price": 402.44,
    "cold": 288.44,
@@ -4645,7 +4640,7 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 0,
+   "photo_tries": 1,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_GE_008_MO_00089_GR01_1001_6136_00089.jpg.jpg"
@@ -7592,7 +7587,7 @@
    ]
   }
  },
- "updated": "2026-12-08T17:03:12Z",
+ "updated": "2026-12-08T17:05:21Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7657,7 +7652,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T17:03:12Z",
+ "last_auto": "2026-12-08T17:05:21Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
