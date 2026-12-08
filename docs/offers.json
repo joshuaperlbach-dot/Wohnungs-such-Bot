@@ -7503,7 +7503,7 @@
    ]
   }
  },
- "updated": "2026-12-08T13:54:10Z",
+ "updated": "2026-12-08T13:56:25Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7568,7 +7568,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T13:54:10Z",
+ "last_auto": "2026-12-08T13:56:25Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8301,6 +8301,95 @@
    "dream": 75,
    "why_not": [
     "1489 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25398": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00066",
+   "title": "2-Zimmerwohnung mit Balkon! *ab sofort*",
+   "address": "Bayernring 19C, 12101 Berlin",
+   "bezirk": "Tempelhof-Schöneberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796738044-9w8KfU6fSE.webp?q=80&w=900&fm=jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_Ansicht_Bayernring_Hof.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_c6b8ce6d-cb8c-4112-be01-93b37d474c51.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_c1691849-3005-4a58-b3c7-e8351d981c79.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_0024_GE_004_MO_00066_GR01_1001_0024_00066.jpg.jpg"
+   ],
+   "rooms": 2,
+   "price": 609.65,
+   "cold": 459.65,
+   "size": 46.57,
+   "floor": 0,
+   "levels": 5,
+   "year": 1932,
+   "stars": 4,
+   "why": "46.57 m², zur Arbeit (Luftlinie) Kreuzberg ~3.6 km, Hohenschönhausen ~11.2 km, Kiez wenig los (59 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, EG, Baujahr 1932",
+   "points": 79,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     9.0,
+     16
+    ],
+    "Lage": [
+     3.9,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     3.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T13:54:04.000000Z",
+   "request_url": null,
+   "coord": [
+    52.48406182,
+    13.37518903
+   ],
+   "dream": 74,
+   "why_not": [
+    "Tempelhof-Schöneberg"
    ],
    "dream_checked": true
   },
