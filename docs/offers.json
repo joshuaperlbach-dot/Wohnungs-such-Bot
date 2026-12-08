@@ -5759,7 +5759,7 @@
     52.48934555,
     13.51427779
    ],
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-25267": {
    "source": "ibw",
@@ -5915,7 +5915,7 @@
     ]
    },
    "online_since": "2026-12-04T13:04:06Z",
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25283": {
    "source": "ibw",
@@ -6380,7 +6380,7 @@
     "img/d449577e7c8d/09.jpg",
     "img/d449577e7c8d/10.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/d449577e7c8d/grundriss-01.jpg"
    ],
@@ -6452,7 +6452,8 @@
    "requested": "gesendet",
    "confirm": "formular",
    "requested_at": "2026-12-07T12:36:30Z",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 0
   },
   "ibw-25356": {
    "source": "ibw",
@@ -6469,7 +6470,7 @@
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2202-0780/gewobag_28fb9a52-ccb7-4121-95d4-f3e52dfb4aae.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2202-0780/gewobag_a528f4b3-717f-4940-913e-e5025fe6b638.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01602-2202-0780/gewobag_f25d8edd-fd32-4fcd-aaab-660b3b91e766.gif"
    ],
@@ -6537,7 +6538,8 @@
    "coord": [
     52.53876529,
     13.29020316
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25360": {
    "source": "ibw",
@@ -6554,7 +6556,7 @@
     "img/117b1f03402f/05.jpg",
     "img/117b1f03402f/06.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/117b1f03402f/grundriss-01.gif"
    ],
@@ -6626,7 +6628,8 @@
    "requested": "gesendet",
    "requested_at": "2026-12-07T16:30:36Z",
    "via": "mail",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 0
   },
   "ibw-25361": {
    "source": "ibw",
@@ -7587,7 +7590,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-08T17:50:24Z",
+ "updated": "2026-12-08T17:53:45Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7652,7 +7655,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T17:50:24Z",
+ "last_auto": "2026-12-08T17:53:45Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
