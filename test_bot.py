@@ -1559,6 +1559,14 @@ def test_street_number_split():
     assert w.answer("text", "Nr.", [], {"strasse": "Musterstraße"}) is None
 
 
+def test_berlinovo_only_flat_photos():
+    import ibw_bot
+    base = "https://www.berlinovo.de/de/wohnung-id/1230-2388-3411"
+    menu = "".join(f'<img src="/sites/default/files/styles/mega_menue_eintrag/public/2026-05/bild_{i}.jpg?itok=x">' for i in range(25))
+    flat = '<img src="/sites/default/files/styles/object_details_thumb/public/images/wohnungen/berlinovo_abc.jpg?itok=y" alt="Bad">'
+    assert ibw_bot.page_images(menu + flat, base) == ["https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_abc.jpg"]
+
+
 def test_dream_tab():
     import ibw_bot
     from datetime import datetime, timezone

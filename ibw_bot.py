@@ -243,7 +243,9 @@ MAX_IMAGES = 20
 PHOTO_TRIES = 10  # so oft (einmal pro Lauf) nach Fotos sehen, bevor wir aufgeben
 # Seiten, deren Wohnungsfotos immer im Ordner mit der Objektnummer liegen: sonst keine Fotos
 OWN_FOLDER_ONLY = ("gewobag.de",)
-PHOTOS_VERSION = 8  # erhöhen, wenn sich das Foto-Sammeln ändert: dann werden alle Angebote neu geprüft
+# Seiten, deren Wohnungsfotos immer in einem festen Ordner liegen (Berlinovo seit 12/2026: davor 20 Menübilder)
+PHOTO_FOLDER = {"berlinovo.de": "/images/wohnungen/"}
+PHOTOS_VERSION = 9  # erhöhen, wenn sich das Foto-Sammeln ändert: dann werden alle Angebote neu geprüft
 
 
 PLAN_HINT = re.compile(r"grundriss|floor.?plan", re.I)
@@ -338,6 +340,9 @@ def page_images(html, base):
             out[keys[key]] = u  # lieber das Original als die verkleinerte Fassung
     # Enthalten Bildadressen die Objektnummer aus der Adresse des Angebots (z.B. Gewobag:
     # .../gewo-immo-media/0100-01707-0101-0008/...), sind nur diese Fotos der Wohnung
+    folder = next((f for h, f in PHOTO_FOLDER.items() if h in base), None)
+    if folder:
+        return [u for u in out if folder in u][:MAX_IMAGES]
     token = base.split("?")[0].rstrip("/").rsplit("/", 1)[-1].rsplit(".", 1)[0]
     own = [u for u in out if len(token) >= 6 and token in u]
     if not own and any(h in base for h in OWN_FOLDER_ONLY):
