@@ -227,6 +227,10 @@ def load_person():
         nr = next((data[k] for k in ("hausnummer", "hausnr", "nr", "Hausnummer") if data.get(k)), None)
         if nr:
             person["hausnummer"] = str(nr)
+    # Hausnummer extra (Secret WBM_HAUSNUMMER): an die Straße hängen, wenn dort keine Nummer steht,
+    # damit auch Formulare mit nur einem Straßenfeld (WBM, HOWOGE) sie bekommen
+    if person.get("hausnummer") and not re.search(r"\d", person.get("strasse", "")):
+        person["strasse"] = f"{person['strasse']} {person['hausnummer']}".strip()
     missing = [v for k, v in keys.items() if k in ("name", "vorname", "email") and not person[k]]
     return person, missing
 

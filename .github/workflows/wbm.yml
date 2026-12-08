@@ -36,6 +36,7 @@ jobs:
           WBM_SEND: ${{ vars.WBM_SEND }}
           MAX_WARM_SEND: ${{ secrets.MAX_WARM_SEND || vars.MAX_WARM_SEND }}
           WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
+          WBM_HAUSNUMMER: ${{ secrets.WBM_HAUSNUMMER }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RUN_SOURCE: ${{ inputs.source }}
           POLL_SECONDS: 0
@@ -58,6 +59,7 @@ jobs:
           WBM_SEND: ${{ vars.WBM_SEND }}               # 1 = HOWOGE, Gewobag, Berlinovo wirklich anfragen, sonst Trockenlauf
           MAX_WARM_SEND: ${{ secrets.MAX_WARM_SEND || vars.MAX_WARM_SEND }}      # höchste Gesamtmiete für Anfragen; leer = keine Grenze
           WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
+          WBM_HAUSNUMMER: ${{ secrets.WBM_HAUSNUMMER }}
           HAUSHALT_EINKOMMEN: ${{ secrets.HAUSHALT_EINKOMMEN }}   # Einkommensfragen (Gewobag, Berlinovo)
           ANFRAGE_TEXT: ${{ secrets.ANFRAGE_TEXT }}             # optional: eigener Text statt Standardtext
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -87,6 +89,7 @@ jobs:
           WBM_SEND: ${{ vars.WBM_SEND }}               # 1 = wirklich senden, sonst Trockenlauf
           MAX_WARM_SEND: ${{ secrets.MAX_WARM_SEND || vars.MAX_WARM_SEND }}     # höchste Gesamtmiete für Anfragen; leer = keine Grenze
           WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
+          WBM_HAUSNUMMER: ${{ secrets.WBM_HAUSNUMMER }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RUN_SOURCE: ${{ inputs.source }}
           POLL_SECONDS: 75     # passt in den 2-Minuten-Takt ohne Warteschlange
@@ -98,6 +101,7 @@ jobs:
         env:
           WBM_SEND: ${{ vars.WBM_SEND }}
           WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
+          WBM_HAUSNUMMER: ${{ secrets.WBM_HAUSNUMMER }}
           HOWOGE_PASSWORT: ${{ secrets.HOWOGE_PASSWORT }}   # Login ins HOWOGE-Portal (E-Mail aus WBM_PERSON_JSON)
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python howoge_portal.py
@@ -108,6 +112,7 @@ jobs:
         env:
           WBM_SEND: ${{ vars.WBM_SEND }}
           WBM_PERSON_JSON: ${{ secrets.WBM_PERSON_JSON }}
+          WBM_HAUSNUMMER: ${{ secrets.WBM_HAUSNUMMER }}
           HAUSHALT_EINKOMMEN: ${{ secrets.HAUSHALT_EINKOMMEN }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python degewo_form.py

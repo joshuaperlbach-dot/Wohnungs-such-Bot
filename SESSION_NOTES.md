@@ -314,3 +314,4 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
   3 Läufen erneut (store.request_retry), Push nur bei Erfolg.
 - 8.12.2026: Alle Gesellschaften fragen ab 3 Sternen an (SEND_MIN_STARS leer), vorher Browser-Formulare ab 4.
 - 8.12.2026: Gewobag-Feld "Nr." blieb leer (Hausnummer nicht aus der Straße erkannt). split_street robuster, "hausnummer" im Secret erlaubt, klare Push-Meldung, tools/person_pruefen.py prüft ohne Werte.
+- WBM_HAUSNUMMER (Secret) wird an die Straße gehängt, wenn dort keine Nummer steht (WBM_PERSON_JSON hat keine).
