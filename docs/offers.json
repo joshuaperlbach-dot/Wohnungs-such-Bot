@@ -7831,7 +7831,8 @@
    "address": "Danziger Straße 176, 10407 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796763124-kKcbySeibm.webp?q=80&w=900&fm=jpg"
+    "img/aff6a2243001/01.jpg",
+    "img/aff6a2243001/02.jpg"
    ],
    "rooms": 1,
    "price": 508.74,
@@ -7898,10 +7899,18 @@
     52.53224503,
     13.44041411
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "requested": "unklar",
+   "requested_at": "2026-12-08T20:55:50Z",
+   "confirm": "offen",
+   "photos_checked": 9,
+   "plans": [
+    "img/aff6a2243001/grundriss-01.gif"
+   ],
+   "photos_kept": true
   }
  },
- "updated": "2026-12-08T20:54:43Z",
+ "updated": "2026-12-08T20:57:14Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7966,7 +7975,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T20:54:43Z",
+ "last_auto": "2026-12-08T20:57:14Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9414,8 +9423,5 @@
  },
  "fix_duncker_photos": 1,
  "fix_joachimsthaler": 1,
- "fix_cauerstr": 1,
- "request_retry": {
-  "ibw-25420": 0
- }
+ "fix_cauerstr": 1
 }
