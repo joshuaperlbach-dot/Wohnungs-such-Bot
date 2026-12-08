@@ -4561,7 +4561,7 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 5,
+   "photo_tries": 6,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_GE_002_MO_00022_GR01_1001_6360_00022.jpg.jpg"
@@ -4640,7 +4640,7 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 5,
+   "photo_tries": 6,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_GE_008_MO_00089_GR01_1001_6136_00089.jpg.jpg"
@@ -5069,7 +5069,7 @@
     52.47538438,
     13.4872298
    ],
-   "photo_tries": 3,
+   "photo_tries": 4,
    "photos_checked": 8,
    "requested": "gesendet",
    "requested_at": "2026-12-03T14:46:07Z",
@@ -5510,7 +5510,7 @@
     52.57288142,
     13.50679173
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-25247": {
    "source": "ibw",
@@ -5526,9 +5526,9 @@
     "https://www.howoge.de/fileadmin/_processed_/8/9/csm_2759a09b23a137297b5585a46661e162_105a2934d4.webp",
     "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
     "https://www.howoge.de/fileadmin/_processed_/3/5/csm_9f4776c4e06cd2ad708c85b5a908d1ae_89d9ee1734.webp",
-    "https://www.howoge.de/fileadmin/_processed_/f/b/csm_70bad67043aa742c9a102deee8ce5e90_4190354dd4.webp"
+    "https://www.howoge.de/fileadmin/_processed_/4/2/csm_b2312cec9e10724148929554caee7ece_7043c4fb91.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/c/3/csm_27e801f52d81e4818f43a490962cc9ae_37d5b78228.webp"
    ],
@@ -5596,7 +5596,8 @@
    "coord": [
     52.51724182,
     13.50888039
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25254": {
    "source": "ibw",
@@ -7585,7 +7586,7 @@
    ]
   }
  },
- "updated": "2026-12-08T17:21:35Z",
+ "updated": "2026-12-08T17:23:45Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7650,7 +7651,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T17:21:35Z",
+ "last_auto": "2026-12-08T17:23:45Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
