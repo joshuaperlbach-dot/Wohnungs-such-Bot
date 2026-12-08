@@ -5759,7 +5759,7 @@
     52.48934555,
     13.51427779
    ],
-   "photo_tries": 7
+   "photo_tries": 8
   },
   "ibw-25267": {
    "source": "ibw",
@@ -5915,7 +5915,7 @@
     ]
    },
    "online_since": "2026-12-04T13:04:06Z",
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-25283": {
    "source": "ibw",
@@ -6713,7 +6713,7 @@
     13.43568725
    ],
    "photo_tries": 0,
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/cf3da4a4b2be/grundriss-01.gif"
    ],
@@ -6737,7 +6737,7 @@
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00160-0301-0127/gewobag_c1e588a4-1159-47ba-a42c-30262e34b57a.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00160-0301-0127/gewobag_aa3e5da5-5660-4333-8c6c-d5f6557253bb.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00160-0301-0127/gewobag_1c6ea951-4375-450d-ac60-bfcc10a79f04.gif"
    ],
@@ -6805,7 +6805,8 @@
    "coord": [
     52.53752091,
     13.40605489
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25370": {
    "source": "ibw",
@@ -6824,7 +6825,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7252-degewo_8c378c4f-3b03-493a-b19e-04d4458707ff.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7252-degewo_4e7b31a9-537b-4c0f-a73b-b56eb002b50d.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/6/b/csm_7252-degewo_52132f3b-bda5-4db3-9cca-53db0e7dc48c_c9ba9066eb.jpg"
    ],
@@ -6892,7 +6893,8 @@
    "coord": [
     52.45307391,
     13.63218766
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25372": {
    "source": "ibw",
@@ -7590,7 +7592,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-08T17:53:45Z",
+ "updated": "2026-12-08T17:56:11Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7655,7 +7657,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T17:53:45Z",
+ "last_auto": "2026-12-08T17:56:11Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
