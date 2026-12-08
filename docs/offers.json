@@ -7732,9 +7732,86 @@
    "confirm": "offen",
    "requested_at": "2026-12-08T20:46:37Z",
    "photos_kept": true
+  },
+  "ibw-25419": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00268-0101-0001",
+   "title": "1 Zimmerwohnung ab sofort!",
+   "address": "Lilli-Henoch-Straße 19, 10405 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796762945-EJ2VDremPX.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 1,
+   "price": 510.97,
+   "cold": 299.97,
+   "size": 33.75,
+   "floor": 1,
+   "levels": 20,
+   "year": 1985,
+   "stars": 3,
+   "why": "33.75 m², zur Arbeit (Luftlinie) Kreuzberg ~4.1 km, Hohenschönhausen ~4.6 km, Kiez wenig los (44 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Aufzug, 1. Etage, Baujahr 1985, Hochhaus (20 Etagen)",
+   "points": 56,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     7.7,
+     16
+    ],
+    "Lage": [
+     5.0,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     2.2,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T20:49:05Z",
+   "coord": [
+    52.5401812,
+    13.43343526
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-08T20:48:16Z",
+ "updated": "2026-12-08T20:51:03Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7799,7 +7876,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T20:48:16Z",
+ "last_auto": "2026-12-08T20:51:03Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9247,5 +9324,8 @@
  },
  "fix_duncker_photos": 1,
  "fix_joachimsthaler": 1,
- "fix_cauerstr": 1
+ "fix_cauerstr": 1,
+ "request_retry": {
+  "ibw-25419": 0
+ }
 }
