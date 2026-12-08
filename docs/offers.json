@@ -2912,7 +2912,7 @@
     "img/89ebbe50b522/04.webp",
     "img/89ebbe50b522/05.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 3,
    "price": 699.25,
    "cold": 456.63,
@@ -2982,7 +2982,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-01T15:19:40Z",
    "photos_kept": true,
-   "photo_tries": 10
+   "photo_tries": 11
   },
   "ibw-25114": {
    "source": "ibw",
@@ -2994,7 +2994,7 @@
    "images": [
     "https://www.inberlinwohnen.de/img/images/apartments/1796146325-E51wlJEwKd.webp?q=80&w=900&fm=jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/f/0/csm_6de0132f04c376701172a8eec888f662_6e4a718b34.webp"
    ],
@@ -3063,7 +3063,7 @@
     52.57712116,
     13.51023936
    ],
-   "photo_tries": 10
+   "photo_tries": 11
   },
   "ibw-25121": {
    "source": "ibw",
@@ -3091,7 +3091,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_3a580056-a0f8-4b6d-a2b0-be3caf4d261a.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7082-degewo_44edf662-7439-4528-a6ee-b4f8670b7a21.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/9/6/csm_7082-degewo_6ea9c810-8136-4a1a-aa40-49a4be3f8d01_581b301a4f.jpg"
    ],
@@ -3179,7 +3179,7 @@
     "img/a180f8589c33/07.jpg",
     "img/a180f8589c33/08.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/a180f8589c33/grundriss-01.gif"
    ],
@@ -3274,7 +3274,7 @@
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_1af5b83a-8b1e-44c4-88fc-1a4e89c47f3b.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_8c7e1219-db80-4e37-af4a-c7ee625dccea.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01704-0403-0077/gewobag_1dae3369-9633-499a-a13a-4bfd4be81bd9.gif"
    ],
@@ -7592,7 +7592,7 @@
    ]
   }
  },
- "updated": "2026-12-08T16:56:14Z",
+ "updated": "2026-12-08T16:58:32Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7657,7 +7657,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T16:56:14Z",
+ "last_auto": "2026-12-08T16:58:32Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
