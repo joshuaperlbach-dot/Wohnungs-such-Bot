@@ -4988,7 +4988,7 @@
     52.47538438,
     13.4872298
    ],
-   "photo_tries": 8,
+   "photo_tries": 9,
    "photos_checked": 8,
    "requested": "gesendet",
    "requested_at": "2026-12-03T14:46:07Z",
@@ -5429,7 +5429,7 @@
     52.57288142,
     13.50679173
    ],
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-25247": {
    "source": "ibw",
@@ -5759,7 +5759,7 @@
     52.48934555,
     13.51427779
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25267": {
    "source": "ibw",
@@ -5774,7 +5774,7 @@
     "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
     "https://www.howoge.de/fileadmin/_processed_/f/e/csm_8cfa4b765f1ba149b6eb166fa13fd9ce_59b29ec9ef.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/d/a/csm_2d98483fe5faaef08e372b17e2609038_9700d49518.webp"
    ],
@@ -5842,7 +5842,8 @@
    "coord": [
     52.48002621,
     13.51729213
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25272": {
    "source": "ibw",
@@ -5851,15 +5852,7 @@
    "title": "Schöne Wohnung ab sofort Verfügbar!",
    "address": "Karl-Marx-Straße 206H1,A3,2GL, 12055 Berlin",
    "bezirk": "Neukölln",
-   "images": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_295334d1-89e2-468f-bf4d-97a53206624b.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_7394a1a6-58e4-4c27-8a4c-70546506fd55.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_c646a2af-f0a2-4d86-93b0-cff0bf446c17.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_4717dd63-02e7-4f6d-acf6-d725edc00453.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_40fe37bb-bc8e-446e-b178-260349ceb5d0.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_8b8a0a79-ffcc-4c42-bcb6-68b711fc9549.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_7bf0174c-5fc9-47b4-9799-2db96cbad7dd.jpg"
-   ],
+   "images": [],
    "photos_checked": 8,
    "rooms": 2,
    "price": 544.0,
@@ -5921,7 +5914,8 @@
      5
     ]
    },
-   "online_since": "2026-12-04T13:04:06Z"
+   "online_since": "2026-12-04T13:04:06Z",
+   "photo_tries": 1
   },
   "ibw-25283": {
    "source": "ibw",
@@ -7586,7 +7580,7 @@
    ]
   }
  },
- "updated": "2026-12-08T17:37:54Z",
+ "updated": "2026-12-08T17:41:53Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7651,7 +7645,7 @@
    "chars": 3650
   }
  ],
- "last_auto": "2026-12-08T17:37:54Z",
+ "last_auto": "2026-12-08T17:41:53Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
