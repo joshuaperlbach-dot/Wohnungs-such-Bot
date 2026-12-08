@@ -7507,7 +7507,7 @@
    ]
   }
  },
- "updated": "2026-12-08T13:03:36Z",
+ "updated": "2026-12-08T13:05:31Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7572,7 +7572,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T13:03:36Z",
+ "last_auto": "2026-12-08T13:05:31Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -7665,6 +7665,95 @@
    "dream": 88,
    "why_not": [
     "1050 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25394": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20320-72.html?t=ibw",
+   "title": "Helle 2-Raum-Wohnung mit Balkon",
+   "address": "Rathausstraße 11D, 10367 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796735046-esri5RZuV8.webp?q=80&w=900&fm=jpg",
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/0/e/csm_2c76f6824197b9020123e319e785d2a4_2479899ae1.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/3/5/csm_c1e69a8e94f3634ef08ed79d44c52d96_5064d0829a.webp"
+   ],
+   "rooms": 2,
+   "price": 1340.0,
+   "cold": 1080.0,
+   "size": 60.0,
+   "floor": 4,
+   "levels": 6,
+   "year": 2018,
+   "stars": 3,
+   "why": "60 m², zur Arbeit (Luftlinie) Kreuzberg ~4.5 km, Hohenschönhausen ~4.2 km, Kiez mittel (128 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 4. Etage, Baujahr 2018",
+   "points": 66,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     12.3,
+     16
+    ],
+    "Lage": [
+     4.8,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     7.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T13:04:06.000000Z",
+   "request_url": null,
+   "coord": [
+    52.51418812,
+    13.48098036
+   ],
+   "dream": 82,
+   "why_not": [
+    "1340 € warm"
    ],
    "dream_checked": true
   },
