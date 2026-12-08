@@ -7741,7 +7741,12 @@
    "address": "Lilli-Henoch-Straße 19, 10405 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796762945-EJ2VDremPX.webp?q=80&w=900&fm=jpg"
+    "img/2e5b8327e863/01.jpg",
+    "img/2e5b8327e863/02.jpg",
+    "img/2e5b8327e863/03.jpg",
+    "img/2e5b8327e863/04.jpg",
+    "img/2e5b8327e863/05.jpg",
+    "img/2e5b8327e863/06.jpg"
    ],
    "rooms": 1,
    "price": 510.97,
@@ -7808,10 +7813,95 @@
     52.5401812,
     13.43343526
    ],
+   "photo_tries": 0,
+   "requested": "unklar",
+   "requested_at": "2026-12-08T20:52:15Z",
+   "confirm": "offen",
+   "photos_checked": 9,
+   "plans": [
+    "img/2e5b8327e863/grundriss-01.gif"
+   ],
+   "photos_kept": true
+  },
+  "ibw-25420": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00157-0112-0190",
+   "title": "1 Zimmerwohung sucht neuen Mieter!",
+   "address": "Danziger Straße 176, 10407 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796763124-kKcbySeibm.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 1,
+   "price": 508.74,
+   "cold": 365.48,
+   "size": 37.5,
+   "floor": 1,
+   "levels": 5,
+   "year": 1957,
+   "stars": 3,
+   "why": "37.5 m², zur Arbeit (Luftlinie) Kreuzberg ~3.5 km, Hohenschönhausen ~4.5 km, Kiez mittel (87 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, 1. Etage, Baujahr 1957",
+   "points": 68,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     10.6,
+     16
+    ],
+    "Lage": [
+     5.6,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     2.4,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.7,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T20:52:04Z",
+   "coord": [
+    52.53224503,
+    13.44041411
+   ],
    "photo_tries": 1
   }
  },
- "updated": "2026-12-08T20:51:03Z",
+ "updated": "2026-12-08T20:54:43Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7876,7 +7966,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T20:51:03Z",
+ "last_auto": "2026-12-08T20:54:43Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9326,6 +9416,6 @@
  "fix_joachimsthaler": 1,
  "fix_cauerstr": 1,
  "request_retry": {
-  "ibw-25419": 0
+  "ibw-25420": 0
  }
 }
