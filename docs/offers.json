@@ -5429,7 +5429,7 @@
     52.57288142,
     13.50679173
    ],
-   "photo_tries": 8
+   "photo_tries": 9
   },
   "ibw-25247": {
    "source": "ibw",
@@ -5759,7 +5759,7 @@
     52.48934555,
     13.51427779
    ],
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25267": {
    "source": "ibw",
@@ -5915,7 +5915,7 @@
     ]
    },
    "online_since": "2026-12-04T13:04:06Z",
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25283": {
    "source": "ibw",
@@ -6088,7 +6088,7 @@
     13.44619005
    ],
    "photo_tries": 0,
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00281-0101-0036/gewobag_b805a44a-14a2-4cd0-842c-ead1431a39b4.gif"
    ]
@@ -6111,7 +6111,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7188-degewo_04bc928a-5b19-4973-b50c-e1bfe361cb3a.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7188-degewo_9fa2ab82-2a19-4cd3-aff1-4c306d6e88f5.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/a/3/csm_7188-degewo_9e249f83-dede-4457-94b0-f1aa386ba35f_b90928e7c9.jpg"
    ],
@@ -6179,7 +6179,8 @@
    "coord": [
     52.44033365,
     13.57654151
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25292": {
    "source": "ibw",
@@ -7580,7 +7581,7 @@
    ]
   }
  },
- "updated": "2026-12-08T17:44:07Z",
+ "updated": "2026-12-08T17:46:17Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7645,7 +7646,7 @@
    "chars": 3650
   }
  ],
- "last_auto": "2026-12-08T17:44:07Z",
+ "last_auto": "2026-12-08T17:46:17Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
