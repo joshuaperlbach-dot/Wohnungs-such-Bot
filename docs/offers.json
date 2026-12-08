@@ -7241,7 +7241,7 @@
    "address": "Biesenbrower Straße 115, 13057 Berlin",
    "bezirk": "Lichtenberg",
    "images": [],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/5/1/csm_4d48e8fa6e0265928284fd69412249ce_f8779fde06.webp"
    ],
@@ -7310,7 +7310,7 @@
     52.56275129,
     13.52285868
    ],
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25395": {
    "source": "ibw",
@@ -7320,7 +7320,7 @@
    "address": "Kottbusser Damm 65, 10967 Berlin",
    "bezirk": "Neukölln",
    "images": [],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 1,
    "price": 514.88,
    "cold": 440.88,
@@ -7386,7 +7386,7 @@
     52.48870869,
     13.42505334
    ],
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25406": {
    "source": "ibw",
@@ -7567,7 +7567,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-08T18:38:29Z",
+ "updated": "2026-12-08T18:40:56Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7632,7 +7632,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T18:38:29Z",
+ "last_auto": "2026-12-08T18:40:56Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
