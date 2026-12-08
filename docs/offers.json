@@ -7059,7 +7059,7 @@
     52.40082122,
     13.52413682
    ],
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25377": {
    "source": "ibw",
@@ -7138,7 +7138,7 @@
     52.63036522,
     13.49658515
    ],
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25388": {
    "source": "ibw",
@@ -7310,7 +7310,7 @@
     52.56275129,
     13.52285868
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25395": {
    "source": "ibw",
@@ -7386,7 +7386,7 @@
     52.48870869,
     13.42505334
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25406": {
    "source": "ibw",
@@ -7407,7 +7407,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7257-degewo_98e4fcfd-9242-44e1-bfe2-320d2375a61c.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7257-degewo_1c655f81-987f-4ba6-9f53-29d52ceeb225.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/5/csm_7257-degewo_92b9a554-3ad8-4b4c-a2c6-641f8dcd0c01_ba08aaa107.jpg"
    ],
@@ -7475,7 +7475,8 @@
    "coord": [
     52.44307283,
     13.56717537
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25414": {
    "source": "ibw",
@@ -7566,7 +7567,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-08T18:11:15Z",
+ "updated": "2026-12-08T18:13:35Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7631,7 +7632,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T18:11:15Z",
+ "last_auto": "2026-12-08T18:13:35Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
