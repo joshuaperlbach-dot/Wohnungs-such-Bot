@@ -463,7 +463,7 @@
     "img/b95eae6e4779/05.webp",
     "img/b95eae6e4779/06.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 2,
    "price": 687.57,
    "cold": 440.88,
@@ -531,7 +531,7 @@
    "reply": "absage",
    "reply_at": "2026-11-30T00:40:40Z",
    "photos_kept": true,
-   "photo_tries": 11
+   "photo_tries": 12
   },
   "ibw-24429": {
    "source": "ibw",
@@ -543,7 +543,7 @@
    "images": [
     "img/efa4b7bea4a7/01.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 2,
    "price": 743.72,
    "cold": 544.72,
@@ -628,7 +628,7 @@
     "img/4f18b57313b1/03.webp",
     "img/4f18b57313b1/04.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 2,
    "price": 609.0,
    "cold": 386.0,
@@ -697,7 +697,7 @@
    "reply_at": "2026-12-06T00:33:37Z",
    "photos_kept": true,
    "termin": "2026-11-20T12:00:00Z",
-   "photo_tries": 11
+   "photo_tries": 12
   },
   "https://www.wbm.de/wohnungen-berlin/angebote/details/mit-wbs100-1402-zimmer-wohnung-in-friedrichshain/": {
    "source": "wbm",
@@ -951,7 +951,7 @@
    },
    "online_since": "2026-11-17T06:13:05Z",
    "photo_tries": 0,
-   "photos_checked": 8,
+   "photos_checked": 9,
    "requested": "gesendet",
    "requested_at": "2026-11-17T07:30:46Z",
    "confirm": "formular",
@@ -976,7 +976,7 @@
     "img/317fb64d63e5/04.webp",
     "img/317fb64d63e5/05.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 1,
    "price": 562.88,
    "cold": 413.92,
@@ -1046,7 +1046,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-17T17:21:24Z",
    "photos_kept": true,
-   "photo_tries": 11
+   "photo_tries": 12
   },
   "ibw-24541": {
    "source": "ibw",
@@ -7592,7 +7592,7 @@
    ]
   }
  },
- "updated": "2026-12-08T16:43:23Z",
+ "updated": "2026-12-08T16:45:55Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7657,7 +7657,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T16:43:23Z",
+ "last_auto": "2026-12-08T16:45:55Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
