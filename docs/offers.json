@@ -7421,9 +7421,89 @@
     52.55564156,
     13.36848642
    ]
+  },
+  "ibw-25373": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1050%2F5230%2F00265",
+   "title": "Uranusstr. 11, 7. OG mitte links",
+   "address": "Uranusstraße 11, 12524 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_3e002ad0-15bf-4c69-a8a2-a77cb67f9925.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_8493d8d7-92c5-4b34-a839-73eb2c62b561.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_7a848c6c-4646-4c9f-99f9-fc70b7e617c0.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_f7ec6f18-0ec4-4ac4-b957-f44b8f63e85f.jpg"
+   ],
+   "photos_checked": 8,
+   "rooms": 2,
+   "price": 509.52,
+   "cold": 323.52,
+   "size": 45.76,
+   "floor": 7,
+   "levels": 8,
+   "year": 1990,
+   "stars": 2,
+   "why": "45.76 m², zur Arbeit (Luftlinie) Kreuzberg ~13.7 km, Hohenschönhausen ~16.7 km, Kiez wenig los (19 Lokale/Läden), Park nah, 9,2 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 7. Etage, Baujahr 1990",
+   "points": 46,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     4.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     3.0,
+     5
+    ],
+    "Größe": [
+     3.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T07:43:05Z",
+   "coord": [
+    52.40082122,
+    13.52413682
+   ]
   }
  },
- "updated": "2026-12-08T07:43:01Z",
+ "updated": "2026-12-08T07:45:05Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7488,7 +7568,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T07:43:01Z",
+ "last_auto": "2026-12-08T07:45:05Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
