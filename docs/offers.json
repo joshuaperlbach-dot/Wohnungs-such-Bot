@@ -7908,9 +7908,94 @@
     "img/aff6a2243001/grundriss-01.gif"
    ],
    "photos_kept": true
+  },
+  "ibw-25424": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02571-0205-0507",
+   "title": "1 Zimmerwohnung sucht neuen Mieter!",
+   "address": "Dolgenseestraße 9C, 10319 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02571-0205-0507/gewobag_e962ef37-9204-4509-a809-a5167f4eadd6.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02571-0205-0507/gewobag_9fdd94a1-b5f1-4141-97d3-7183b98c47e8.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02571-0205-0507/gewobag_8ba0251c-dbc5-48b5-89be-4aa54925f67c.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02571-0205-0507/gewobag_81649033-1cf0-445a-8062-72c55fc27d09.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02571-0205-0507/gewobag_70727ecc-e983-46f2-a6d1-d5bee8de7d46.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02571-0205-0507/gewobag_5d5cda4e-e582-4b97-9291-d982be75a3bc.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02571-0205-0507/gewobag_3d44ca7a-734e-4b6b-8440-eaa9a8b9a36c.gif"
+   ],
+   "rooms": 1,
+   "price": 920.32,
+   "cold": 720.32,
+   "size": 45.02,
+   "floor": 8,
+   "levels": 10,
+   "year": 2020,
+   "stars": 2,
+   "why": "45.02 m², zur Arbeit (Luftlinie) Kreuzberg ~6.3 km, Hohenschönhausen ~6.3 km, Kiez wenig los (23 Lokale/Läden), Park nah, 2,8 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 8. Etage, Baujahr 2020, Hochhaus (10 Etagen)",
+   "points": 41,
+   "parts": {
+    "Kosten": [
+     3.6,
+     20
+    ],
+    "Kiez": [
+     5.0,
+     16
+    ],
+    "Lage": [
+     2.2,
+     8
+    ],
+    "Zentrum": [
+     3.7,
+     10
+    ],
+    "ÖPNV": [
+     2.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     2.9,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T23:01:05Z",
+   "coord": [
+    52.49340692,
+    13.50792946
+   ]
   }
  },
- "updated": "2026-12-08T23:00:29Z",
+ "updated": "2026-12-08T23:03:05Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7975,7 +8060,7 @@
    "chars": 1912
   }
  ],
- "last_auto": "2026-12-08T23:00:29Z",
+ "last_auto": "2026-12-08T23:03:05Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
