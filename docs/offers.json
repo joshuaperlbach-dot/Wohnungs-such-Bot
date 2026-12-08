@@ -7592,9 +7592,94 @@
     52.45425223,
     13.6076809
    ]
+  },
+  "ibw-25392": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-13478-30.html?t=ibw",
+   "title": "Wohnung in Berlin",
+   "address": "Biesenbrower Straße 115, 13057 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/5/4/csm_4f81a26936775481cdbdb34e83b1f645_731116cba1.webp",
+    "https://www.howoge.de/fileadmin/_processed_/f/1/csm_f7c82207211049b9f448b020bc7630b5_b004ca5393.webp",
+    "https://www.howoge.de/fileadmin/_processed_/d/4/csm_046a4c91edaa08213aa71128088e26bd_ff66490f22.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/c/f/csm_d45826cda9c50a1c68e738ab34ce8f44_51b25e3594.webp"
+   ],
+   "photos_checked": 8,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/5/1/csm_4d48e8fa6e0265928284fd69412249ce_f8779fde06.webp"
+   ],
+   "rooms": 3,
+   "price": 710.17,
+   "cold": 459.47,
+   "size": 69.5,
+   "floor": 6,
+   "levels": 6,
+   "year": 1988,
+   "stars": 2,
+   "why": "69.5 m², zur Arbeit (Luftlinie) Kreuzberg ~9.7 km, Hohenschönhausen ~2.1 km, Kiez wenig los (9 Lokale/Läden), Park nah, 5,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 6. Etage, Baujahr 1988",
+   "points": 56,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     2.6,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     9.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     0.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-08T12:44:06Z",
+   "coord": [
+    52.56275129,
+    13.52285868
+   ]
   }
  },
- "updated": "2026-12-08T12:44:14Z",
+ "updated": "2026-12-08T12:47:10Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7659,7 +7744,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T12:44:14Z",
+ "last_auto": "2026-12-08T12:47:10Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
