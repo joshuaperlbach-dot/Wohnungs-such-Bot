@@ -2004,7 +2004,7 @@
     "img/5e84ceeff4ed/04.webp",
     "img/5e84ceeff4ed/05.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/5e84ceeff4ed/grundriss-01.webp"
    ],
@@ -2077,7 +2077,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T09:17:26Z",
    "photos_kept": true,
-   "photo_tries": 10
+   "photo_tries": 11
   },
   "ibw-24910": {
    "source": "ibw",
@@ -2092,7 +2092,7 @@
     "img/d938debffb03/03.jpg",
     "img/d938debffb03/04.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 1,
    "price": 599.0,
    "cold": 438.14,
@@ -2181,7 +2181,7 @@
     "img/07cee0cc9a58/05.webp",
     "img/07cee0cc9a58/06.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/07cee0cc9a58/grundriss-01.webp"
    ],
@@ -2254,7 +2254,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-27T13:57:55Z",
    "photos_kept": true,
-   "photo_tries": 10
+   "photo_tries": 11
   },
   "ibw-24940": {
    "source": "ibw",
@@ -2270,7 +2270,7 @@
     "img/23e3efa98bfb/04.webp",
     "img/23e3efa98bfb/05.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/23e3efa98bfb/grundriss-01.webp"
    ],
@@ -2359,7 +2359,7 @@
     "img/5ac70a64ef1d/04.webp",
     "img/5ac70a64ef1d/05.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/5ac70a64ef1d/grundriss-01.webp"
    ],
@@ -2432,7 +2432,7 @@
    "requested_at": "2026-11-28T11:59:55Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 10,
+   "photo_tries": 11,
    "reply": "einladung",
    "reply_at": "2026-12-01T14:47:27Z"
   },
@@ -7592,7 +7592,7 @@
    ]
   }
  },
- "updated": "2026-12-08T16:50:39Z",
+ "updated": "2026-12-08T16:54:04Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7657,7 +7657,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T16:50:39Z",
+ "last_auto": "2026-12-08T16:54:04Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
