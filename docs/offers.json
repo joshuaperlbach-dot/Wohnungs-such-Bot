@@ -2803,93 +2803,6 @@
    "reply": "absage",
    "reply_at": "2026-12-07T09:45:50Z"
   },
-  "ibw-25073": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01611-1702-0652",
-   "title": "2-Zimmer-Wohnung mit Balkon - Selbstrenovierer gesucht",
-   "address": "Leuningerpfad 4, 13627 Berlin",
-   "bezirk": "Charlottenburg-Wilmersdorf",
-   "images": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_import_2019-07-02_01_0100-01611-bild1-hausansicht.jpg.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_483512ba-812e-4cef-a7dc-a9fd722cb21b.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_9c1c580f-2543-471d-bc0a-336d1c37c008.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_dab487ca-b9d8-463c-8d31-ec5d64901b87.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_c351d41e-78bb-4553-878e-f54291333d13.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_9d456fc1-9f88-41d6-a6cb-16e6d2088bf9.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_07b59a0a-4071-431b-befe-5d40e2e32712.jpg"
-   ],
-   "rooms": 2,
-   "price": 716.63,
-   "cold": 500.63,
-   "size": 55.98,
-   "floor": 1,
-   "levels": 5,
-   "year": 1964,
-   "stars": 3,
-   "why": "55.98 m², ~13.4 km zur Arbeit (Luftlinie), Kiez wenig los (10 Lokale/Läden), Park nah, 0,6 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1964",
-   "points": 63,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     8.7,
-     10
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-01T12:54:05Z",
-   "coord": [
-    52.53623308,
-    13.30355733
-   ],
-   "photo_tries": 0,
-   "photos_checked": 8,
-   "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01611-1702-0652/gewobag_be267947-c473-4dc0-b92e-95c63103b46c.gif"
-   ]
-  },
   "ibw-25076": {
    "source": "ibw",
    "company": "gewobag",
@@ -7594,7 +7507,7 @@
    ]
   }
  },
- "updated": "2026-12-08T12:53:44Z",
+ "updated": "2026-12-08T12:55:41Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7659,7 +7572,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T12:53:44Z",
+ "last_auto": "2026-12-08T12:55:41Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
