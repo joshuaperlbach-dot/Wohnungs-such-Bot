@@ -4561,7 +4561,7 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 1,
+   "photo_tries": 2,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_GE_002_MO_00022_GR01_1001_6360_00022.jpg.jpg"
@@ -4640,7 +4640,7 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 1,
+   "photo_tries": 2,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_GE_008_MO_00089_GR01_1001_6136_00089.jpg.jpg"
@@ -4656,7 +4656,7 @@
    "images": [
     "https://www.inberlinwohnen.de/img/images/apartments/1796288587-1COumvFzq3.webp?q=80&w=900&fm=jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/b/d/csm_368f168ec5c648c65bd4d5ef7ad7ce7f_ffc189e816.webp"
    ],
@@ -4725,7 +4725,7 @@
     52.4954608,
     13.50453899
    ],
-   "photo_tries": 10
+   "photo_tries": 11
   },
   "ibw-25194": {
    "source": "ibw",
@@ -4807,7 +4807,7 @@
     13.41375873
    ],
    "photo_tries": 0,
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/f83f524ffd44/grundriss-01.gif"
    ],
@@ -4897,7 +4897,7 @@
     13.43761874
    ],
    "photo_tries": 0,
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/737af7c56d25/grundriss-01.gif"
    ],
@@ -7587,7 +7587,7 @@
    ]
   }
  },
- "updated": "2026-12-08T17:09:59Z",
+ "updated": "2026-12-08T17:12:22Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7652,7 +7652,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T17:09:59Z",
+ "last_auto": "2026-12-08T17:12:22Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
