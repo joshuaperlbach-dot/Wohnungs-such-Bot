@@ -2457,7 +2457,7 @@
     "img/374913646c88/11.webp",
     "img/374913646c88/12.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/374913646c88/grundriss-01.webp"
    ],
@@ -2547,7 +2547,7 @@
     "img/1d11d78d94cc/05.webp",
     "img/1d11d78d94cc/06.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/1d11d78d94cc/grundriss-01.webp"
    ],
@@ -2620,7 +2620,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-11-30T12:22:27Z",
    "photos_kept": true,
-   "photo_tries": 10
+   "photo_tries": 11
   },
   "ibw-25033": {
    "source": "ibw",
@@ -2634,7 +2634,7 @@
     "img/bff3f5162950/02.jpg",
     "img/bff3f5162950/03.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "rooms": 2,
    "price": 834.44,
    "cold": 627.9,
@@ -2726,7 +2726,7 @@
     "img/df743396d4a4/07.jpg",
     "img/df743396d4a4/08.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/df743396d4a4/grundriss-01.gif"
    ],
@@ -2821,7 +2821,7 @@
     "img/a72e2579de2c/08.jpg",
     "img/a72e2579de2c/09.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/a72e2579de2c/grundriss-01.gif"
    ],
@@ -7592,7 +7592,7 @@
    ]
   }
  },
- "updated": "2026-12-08T16:54:04Z",
+ "updated": "2026-12-08T16:56:14Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7657,7 +7657,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T16:54:04Z",
+ "last_auto": "2026-12-08T16:56:14Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
