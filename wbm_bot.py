@@ -219,9 +219,14 @@ def load_person():
         "email": "WBM_EMAIL", "telefon": "WBM_TELEFON",
     }
     person = {k: os.environ.get(v, "") for k, v in keys.items()}
+    person["hausnummer"] = os.environ.get("WBM_HAUSNUMMER", "")  # freiwillig, sonst aus der Straße
     blob = os.environ.get("WBM_PERSON_JSON")  # alle Daten in einem Secret
     if blob:
-        person.update({k: str(v) for k, v in json.loads(blob).items() if k in keys})
+        data = json.loads(blob)
+        person.update({k: str(v) for k, v in data.items() if k in keys})
+        nr = next((data[k] for k in ("hausnummer", "hausnr", "nr", "Hausnummer") if data.get(k)), None)
+        if nr:
+            person["hausnummer"] = str(nr)
     missing = [v for k, v in keys.items() if k in ("name", "vorname", "email") and not person[k]]
     return person, missing
 
