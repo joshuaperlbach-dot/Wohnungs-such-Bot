@@ -1520,7 +1520,7 @@
     "img/085adb32c011/11.jpg",
     "img/085adb32c011/12.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/085adb32c011/grundriss-01.jpg"
    ],
@@ -1621,7 +1621,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_fcc8346e-dfb5-41c2-b88e-52b1de17d00a.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_8361c053-7b00-4455-a0cd-52050dc69880.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/4/0/csm_6789-degewo_85fdba0c-e8b2-4a6f-89d3-0cb95e5190e0_1ae6621727.jpg"
    ],
@@ -1793,7 +1793,7 @@
     13.34148579
    ],
    "photo_tries": 0,
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/dc3dad5c9bd8/grundriss-01.jpg"
    ],
@@ -1883,7 +1883,7 @@
     13.43632246
    ],
    "photo_tries": 0,
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/3ad6f8991736/grundriss-01.jpg"
    ],
@@ -1913,7 +1913,7 @@
     "img/7f3cea9db3ed/11.jpg",
     "img/7f3cea9db3ed/12.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "img/7f3cea9db3ed/grundriss-01.gif"
    ],
@@ -7592,7 +7592,7 @@
    ]
   }
  },
- "updated": "2026-12-08T16:47:58Z",
+ "updated": "2026-12-08T16:50:39Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7657,7 +7657,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T16:47:58Z",
+ "last_auto": "2026-12-08T16:50:39Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
