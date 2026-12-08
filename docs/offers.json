@@ -4561,7 +4561,7 @@
     ]
    },
    "online_since": "2026-12-03T07:53:06Z",
-   "photo_tries": 2,
+   "photo_tries": 3,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6360_GE_002_MO_00022_GR01_1001_6360_00022.jpg.jpg"
@@ -4640,7 +4640,7 @@
     52.47225133,
     13.47817025
    ],
-   "photo_tries": 2,
+   "photo_tries": 3,
    "photos_checked": 8,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6136_GE_008_MO_00089_GR01_1001_6136_00089.jpg.jpg"
@@ -4923,7 +4923,7 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7154-degewo_648c9226-f2a6-438b-b9d7-099fd1d2574b.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/d/csm_7154-degewo_644066d2-f088-4413-b51e-6e58a3663b5d_fa371b7840.webp"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/7/csm_7154-degewo_5450814a-1bb0-4767-8c6f-25fa6c41219b_99fdf3cdf7.jpg"
    ],
@@ -5069,7 +5069,7 @@
     52.47538438,
     13.4872298
    ],
-   "photo_tries": 0,
+   "photo_tries": 1,
    "photos_checked": 8,
    "requested": "gesendet",
    "requested_at": "2026-12-03T14:46:07Z",
@@ -5096,7 +5096,7 @@
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_2bf0c9e0-d994-4033-902e-61dd62aa0e88.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_e508b7bd-25b5-4260-950a-14e0cc240745.jpg"
    ],
-   "photos_checked": 8,
+   "photos_checked": 9,
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_9da70f06-b868-4633-9611-c9bccbcdc0dd.gif"
    ],
@@ -5164,7 +5164,8 @@
    "coord": [
     52.49922014,
     13.40862096
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25239": {
    "source": "ibw",
@@ -7587,7 +7588,7 @@
    ]
   }
  },
- "updated": "2026-12-08T17:12:22Z",
+ "updated": "2026-12-08T17:14:41Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7652,7 +7653,7 @@
    "chars": 2268
   }
  ],
- "last_auto": "2026-12-08T17:12:22Z",
+ "last_auto": "2026-12-08T17:14:41Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
