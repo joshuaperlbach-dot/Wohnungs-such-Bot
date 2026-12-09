@@ -8101,7 +8101,10 @@
    "address": "Dorotheenstraße 11, 12557 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796817064-CYBHeaNh5D.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7290-degewo_22b752a9-b14b-476c-abcf-026229a998e4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7290-degewo_a28f523f-42dc-4040-9d1a-f4742986beb6.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7290-degewo_16c18d6e-3215-4db0-b6b5-41c69234e7c9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7290-degewo_e3db3876-01d5-421d-af1b-01643d5c47bf.jpg"
    ],
    "rooms": 3,
    "price": 891.89,
@@ -8168,10 +8171,14 @@
     52.44077065,
     13.58534899
    ],
-   "photo_tries": 2
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/b/csm_7290-degewo_5ee4c1e4-bd4a-40b6-9358-e548e9e89f3b_ad55484d71.jpg"
+   ]
   }
  },
- "updated": "2026-12-09T11:56:04Z",
+ "updated": "2026-12-09T11:57:59Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8236,7 +8243,7 @@
    "chars": 2424
   }
  ],
- "last_auto": "2026-12-09T11:56:04Z",
+ "last_auto": "2026-12-09T11:57:59Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
