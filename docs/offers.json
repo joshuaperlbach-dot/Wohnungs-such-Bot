@@ -8269,7 +8269,15 @@
    "address": "Rhinstraße 143B, 10315 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796821985-jNrC2Tj6Th.webp?q=80&w=900&fm=jpg"
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_ceb54599-89c1-4af8-964c-d2e274abf3b1.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_a2c90d1a-b7d0-4160-8377-88834a361481.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_83de524b-6831-4528-8c3c-fcb3e289c524.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_fa972ca5-ef4e-4329-acc5-f6c5b8d791a9.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_6fd48c0b-7feb-49d4-ba28-f89ca8859de8.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_6e9fab1f-632a-4835-93dc-59a24691f55f.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_d2187fce-a98d-4b96-8de4-41ff912a23b5.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_54eb0142-9ce1-4820-9cfd-ef2ecbffa7c3.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_764f6173-be5d-4050-bb3c-136057d53cff.jpg"
    ],
    "rooms": 1,
    "price": 810.28,
@@ -8336,10 +8344,11 @@
     52.53186971,
     13.51653664
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9
   }
  },
- "updated": "2026-12-09T13:15:16Z",
+ "updated": "2026-12-09T13:17:31Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8404,7 +8413,7 @@
    "chars": 2818
   }
  ],
- "last_auto": "2026-12-09T13:15:16Z",
+ "last_auto": "2026-12-09T13:17:31Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
