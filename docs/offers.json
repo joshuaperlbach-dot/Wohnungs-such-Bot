@@ -8439,9 +8439,97 @@
     52.44030937,
     13.58000149
    ]
+  },
+  "ibw-25463": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F6168%2F00071",
+   "title": "Süße 3-Zimmer in Baumschulenweg  Kiefholzstr. 267, EG LI",
+   "address": "Kiefholzstraße 267, 12437 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "img/1cf3533e6cd4/01.jpg",
+    "img/1cf3533e6cd4/02.jpg",
+    "img/1cf3533e6cd4/03.jpg",
+    "img/1cf3533e6cd4/04.jpg",
+    "img/1cf3533e6cd4/05.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/1cf3533e6cd4/grundriss-01.jpg"
+   ],
+   "rooms": 3,
+   "price": 610.77,
+   "cold": 422.77,
+   "size": 56.22,
+   "floor": 0,
+   "levels": 5,
+   "year": 1959,
+   "stars": 3,
+   "why": "56.22 m², zur Arbeit (Luftlinie) Kreuzberg ~6.3 km, Hohenschönhausen ~9.3 km, Kiez mittel (99 Lokale/Läden), 2,1 km außerhalb S-Bahn-Ring, EG, Baujahr 1959",
+   "points": 66,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     9.6,
+     16
+    ],
+    "Lage": [
+     1.5,
+     8
+    ],
+    "Zentrum": [
+     5.3,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T15:08:06Z",
+   "coord": [
+    52.46698612,
+    13.48546763
+   ],
+   "requested": "unklar",
+   "confirm": "offen",
+   "requested_at": "2026-12-09T15:09:20Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-09T15:06:06Z",
+ "updated": "2026-12-09T15:10:59Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8506,7 +8594,7 @@
    "chars": 2798
   }
  ],
- "last_auto": "2026-12-09T15:06:06Z",
+ "last_auto": "2026-12-09T15:10:59Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
