@@ -3166,87 +3166,6 @@
    "photos_kept": true,
    "photo_tries": 11
   },
-  "ibw-25136": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-13283-76.html?t=ibw",
-   "title": "schöne 2- Zimmerwohnung ohne WBS",
-   "address": "Grevesmühlener Straße 18, 13059 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796207345-PTrgAm1nZs.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/e/2/csm_196979cb46863e125372df956a645927_fb0deaa1d9.webp"
-   ],
-   "rooms": 2,
-   "price": 642.41,
-   "cold": 446.03,
-   "size": 54.72,
-   "floor": 8,
-   "levels": 11,
-   "year": 1989,
-   "stars": 2,
-   "why": "54.72 m², ~2.4 km zur Arbeit (Luftlinie), Kiez wenig los (35 Lokale/Läden), Park nah, 6,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 8. Etage, Baujahr 1989, Hochhaus (11 Etagen)",
-   "points": 63,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     6.7,
-     16
-    ],
-    "Lage": [
-     7.5,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     5.6,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-02T10:29:06Z",
-   "coord": [
-    52.56888115,
-    13.51570292
-   ],
-   "photo_tries": 11
-  },
   "ibw-25144": {
    "source": "ibw",
    "company": "gewobag",
@@ -7982,9 +7901,86 @@
    "confirm": "offen",
    "requested_at": "2026-12-09T09:56:14Z",
    "photos_kept": true
+  },
+  "ibw-25438": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1140-00663-0320-0101.html",
+   "title": "2 Zimmer im EG",
+   "address": "Fritz-Erler-Allee 190, 12353 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796812084-e2pFH6yuwN.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 859.3,
+   "cold": 588.58,
+   "size": 70.87,
+   "floor": 1,
+   "levels": 12,
+   "year": 1967,
+   "stars": 2,
+   "why": "70.87 m², zur Arbeit (Luftlinie) Kreuzberg ~9.9 km, Hohenschönhausen ~14.0 km, Kiez wenig los (56 Lokale/Läden), Park nah, 5,5 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Garten, Aufzug, 1. Etage, Baujahr 1967, Hochhaus (12 Etagen)",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     10.9,
+     20
+    ],
+    "Kiez": [
+     8.7,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T10:28:05Z",
+   "coord": [
+    52.42507069,
+    13.48067204
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-09T10:28:40Z",
+ "updated": "2026-12-09T10:30:52Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8049,7 +8045,7 @@
    "chars": 2393
   }
  ],
- "last_auto": "2026-12-09T10:28:40Z",
+ "last_auto": "2026-12-09T10:30:52Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
