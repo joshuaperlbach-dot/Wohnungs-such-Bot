@@ -8000,9 +8000,86 @@
     52.42675672,
     13.46844758
    ]
+  },
+  "ibw-25445": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02520-0601-0378",
+   "title": "Renovierungsbedürftige Wohnung in Alt-Hohenschönhausen neu zu vermieten",
+   "address": "Große-Leege-Straße 75, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796816944-2hQRPp1GwE.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 587.87,
+   "cold": 364.87,
+   "size": 40.06,
+   "floor": 2,
+   "levels": 5,
+   "year": 1933,
+   "stars": 3,
+   "why": "40.06 m², zur Arbeit (Luftlinie) Kreuzberg ~6.2 km, Hohenschönhausen ~1.4 km, Kiez wenig los (32 Lokale/Läden), Park nah, 2,3 km außerhalb S-Bahn-Ring, 2. Etage, Baujahr 1933",
+   "points": 63,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     6.4,
+     16
+    ],
+    "Lage": [
+     4.2,
+     8
+    ],
+    "Zentrum": [
+     4.8,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     1.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T11:49:04Z",
+   "coord": [
+    52.53855334,
+    13.48987126
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-09T11:48:22Z",
+ "updated": "2026-12-09T11:51:17Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8067,7 +8144,7 @@
    "chars": 2393
   }
  ],
- "last_auto": "2026-12-09T11:48:22Z",
+ "last_auto": "2026-12-09T11:51:17Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9426,5 +9503,8 @@
  },
  "fix_duncker_photos": 1,
  "fix_joachimsthaler": 1,
- "fix_cauerstr": 1
+ "fix_cauerstr": 1,
+ "request_retry": {
+  "ibw-25445": 0
+ }
 }
