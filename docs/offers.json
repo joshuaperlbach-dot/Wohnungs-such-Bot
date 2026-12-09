@@ -7818,7 +7818,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-09T17:58:49Z",
+ "updated": "2026-12-09T18:01:22Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7883,7 +7883,7 @@
    "chars": 2798
   }
  ],
- "last_auto": "2026-12-09T17:58:49Z",
+ "last_auto": "2026-12-09T18:01:22Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8152,6 +8152,102 @@
     ]
    },
    "online_since": "2026-12-03T14:10:03.000000Z",
+   "coord": [
+    52.48494504,
+    13.33905179
+   ],
+   "dream": 77,
+   "why_not": [
+    "1893 € warm",
+    "Tempelhof-Schöneberg"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25465": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-70703-0101-0039",
+   "title": "Neubau mit Fußbodenheizung im Erstbezug am Mühlenberg",
+   "address": "Am Mühlenberg 2, 10825 Berlin",
+   "bezirk": "Tempelhof-Schöneberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796839144-QSommJAdNv.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0039/gewobag_c2249ec1-5781-49eb-a77f-7a27aa9f449d.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0039/gewobag_45739c96-3861-43e5-955c-0ab79612a4fb.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0039/gewobag_38b2e6d3-a0cb-4693-89a3-927642f7e3e2.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0039/gewobag_b4bb4a78-6539-4c00-8d29-727b08282f91.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0039/gewobag_d1c8a4e0-ce73-472d-8d10-c6f452baf4af.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0039/gewobag_0e4d5987-1023-471f-aca7-13a33b41dc68.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0039/gewobag_5bf59523-b939-44d8-8098-dee197c04449.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0039/gewobag_7b07f67e-cda5-4c1d-b9e6-50945a0b84d8.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0039/gewobag_930827a7-c596-4862-95f7-7f88237f3bca.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-70703-0101-0039/gewobag_b72ad337-bcb3-4760-a391-bc5ae31a5192.gif"
+   ],
+   "rooms": 3,
+   "price": 1893.24,
+   "cold": 1514.44,
+   "size": 75.76,
+   "floor": 10,
+   "levels": 12,
+   "year": 2026,
+   "stars": 3,
+   "why": "75.76 m², zur Arbeit (Luftlinie) Kreuzberg ~5.7 km, Hohenschönhausen ~13.1 km, Kiez mittel (152 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 10. Etage, Baujahr 2026, Hochhaus (12 Etagen)",
+   "points": 62,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     13.0,
+     16
+    ],
+    "Lage": [
+     2.1,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T17:59:05.000000Z",
+   "request_url": null,
    "coord": [
     52.48494504,
     13.33905179
