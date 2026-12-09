@@ -7986,18 +7986,97 @@
     52.4249471,
     13.48130864
    ]
+  },
+  "ibw-25437": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00153-0501-0071",
+   "title": "2 Zimmerwohnung im Bötzowviertel sucht Nachmieter!",
+   "address": "Erich-Boltze-Straße 15, 10407 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "img/3fe153f91f51/01.jpg",
+    "img/3fe153f91f51/02.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/3fe153f91f51/grundriss-01.gif"
+   ],
+   "rooms": 2,
+   "price": 704.48,
+   "cold": 429.48,
+   "size": 51.99,
+   "floor": 3,
+   "levels": 5,
+   "year": 1950,
+   "stars": 4,
+   "why": "51.99 m², zur Arbeit (Luftlinie) Kreuzberg ~3.5 km, Hohenschönhausen ~4.3 km, Kiez wenig los (28 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 3. Etage, Baujahr 1950",
+   "points": 74,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.8,
+     16
+    ],
+    "Lage": [
+     5.6,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     4.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T09:56:04Z",
+   "coord": [
+    52.53200305,
+    13.44381654
+   ],
+   "requested": "unklar",
+   "confirm": "offen",
+   "requested_at": "2026-12-09T09:56:14Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-09T09:55:29Z",
+ "updated": "2026-12-09T09:57:47Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-07T12:46:17Z",
-   "kind": "formular",
-   "matched": true,
-   "chars": 2766
-  },
   {
    "at": "2026-12-07T14:06:52Z",
    "kind": "einladung",
@@ -8051,9 +8130,15 @@
    "kind": "absage",
    "matched": true,
    "chars": 2907
+  },
+  {
+   "at": "2026-12-09T09:56:40Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 2393
   }
  ],
- "last_auto": "2026-12-09T09:55:29Z",
+ "last_auto": "2026-12-09T09:57:47Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
