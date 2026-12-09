@@ -8355,7 +8355,7 @@
    ]
   }
  },
- "updated": "2026-12-09T12:39:01Z",
+ "updated": "2026-12-09T12:41:00Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8420,7 +8420,7 @@
    "chars": 2818
   }
  ],
- "last_auto": "2026-12-09T12:39:01Z",
+ "last_auto": "2026-12-09T12:41:00Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9415,6 +9415,90 @@
    "dream": 66,
    "why_not": [
     "1018 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25450": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-20232-0057-0101.html",
+   "title": "Wohnung in ruhigem Kiez sucht nette Familie!",
+   "address": "Goethestraße 49, 12459 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796819946-pcSeR6Nsua.webp?q=80&w=900&fm=jpg"
+   ],
+   "photos_checked": null,
+   "plans": null,
+   "rooms": 3,
+   "price": 1069.75,
+   "cold": 793.79,
+   "size": 79.3,
+   "floor": 1,
+   "levels": 4,
+   "year": 1936,
+   "stars": 2,
+   "why": "79.3 m², zur Arbeit (Luftlinie) Kreuzberg ~8.4 km, Hohenschönhausen ~9.8 km, Kiez mittel (80 Lokale/Läden), Park nah, 4,5 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1936",
+   "points": 53,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     10.3,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.1,
+     10
+    ],
+    "ÖPNV": [
+     2.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T12:39:06.000000Z",
+   "request_url": null,
+   "coord": [
+    52.46235994,
+    13.51903661
+   ],
+   "dream": 66,
+   "why_not": [
+    "1070 € warm"
    ],
    "dream_checked": true
   },
