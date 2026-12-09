@@ -8260,9 +8260,86 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/0/csm_7292-degewo_45c68d35-c918-4a7e-8fb4-f7479e090535_b1a1a3f1a9.jpg"
    ]
+  },
+  "ibw-25455": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0103-0130",
+   "title": "Lichtenberger Singleappartement mit geräumigen Balkon im Zweitbezug neu zu vermieten",
+   "address": "Rhinstraße 143B, 10315 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796821985-jNrC2Tj6Th.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 1,
+   "price": 810.28,
+   "cold": 658.0,
+   "size": 47.0,
+   "floor": 7,
+   "levels": 8,
+   "year": 2022,
+   "stars": 2,
+   "why": "47 m², zur Arbeit (Luftlinie) Kreuzberg ~7.4 km, Hohenschönhausen ~2.3 km, Kiez wenig los (8 Lokale/Läden), Park nah, 3,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 7. Etage, Baujahr 2022",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     15.2,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     3.1,
+     8
+    ],
+    "Zentrum": [
+     2.4,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     3.0,
+     5
+    ],
+    "Größe": [
+     3.4,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T13:13:05Z",
+   "coord": [
+    52.53186971,
+    13.51653664
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-09T13:12:38Z",
+ "updated": "2026-12-09T13:15:16Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8327,7 +8404,7 @@
    "chars": 2818
   }
  ],
- "last_auto": "2026-12-09T13:12:38Z",
+ "last_auto": "2026-12-09T13:15:16Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
