@@ -8348,9 +8348,100 @@
    ],
    "photo_tries": 0,
    "photos_checked": 9
+  },
+  "ibw-25461": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-66221-0141-0503.html",
+   "title": "Wohnglück mit Balkon im Herzen von Köpenick",
+   "address": "Luisenstraße 26A, 12557 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_baf1eee0-b72b-4160-948c-4abfb9d1d409.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_e1cdaf5a-6377-47e5-adb5-d0bff0a32efa.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_d20ba164-7e96-41b4-bb16-6f7e24d8b217.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_e4082aca-effd-4457-b71f-2c025fa09d4f.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_4d930b03-00ee-4050-be58-2c14ec1ddb46.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_a094e0b6-4db8-45a6-96a7-12a0adaefa49.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_6f1cf82a-6fa8-40a8-99df-2f21caa5cd45.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_f0755a65-1ba5-4438-a56c-3c2d5e8e81b3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_800d20dc-5c5e-4b92-afd9-02b32c983c55.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_27646a69-9f54-48c6-8dcc-431538ea7607.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_3f4eb96f-f492-4e95-a3ba-494caf7f5ce2.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7299-degewo_30ca4d6d-60ed-42a7-9f74-0a0a28be329a.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/3/5/csm_7299-degewo_bd2b3f8c-b2c8-4c2f-9ab8-72f2912c3e3b_0fcb9b5b9d.jpg"
+   ],
+   "rooms": 2,
+   "price": 935.07,
+   "cold": 776.97,
+   "size": 48.5,
+   "floor": 5,
+   "levels": 5,
+   "year": 2019,
+   "stars": 1,
+   "why": "48.5 m², zur Arbeit (Luftlinie) Kreuzberg ~13.2 km, Hohenschönhausen ~13.3 km, Kiez wenig los (17 Lokale/Läden), 9,2 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 5. Etage, Baujahr 2019",
+   "points": 39,
+   "parts": {
+    "Kosten": [
+     1.8,
+     20
+    ],
+    "Kiez": [
+     2.1,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     3.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T14:14:04Z",
+   "coord": [
+    52.44030937,
+    13.58000149
+   ]
   }
  },
- "updated": "2026-12-09T14:14:34Z",
+ "updated": "2026-12-09T14:16:48Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8415,7 +8506,7 @@
    "chars": 2798
   }
  ],
- "last_auto": "2026-12-09T14:14:34Z",
+ "last_auto": "2026-12-09T14:16:48Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
