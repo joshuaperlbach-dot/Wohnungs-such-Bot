@@ -8275,7 +8275,13 @@
    "address": "Helmholtzstraße 14, 12459 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796819585-2Lwcci6Us4.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7292-degewo_4fc1e335-f256-4094-9a27-44670342035d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7292-degewo_3501a439-366d-42f5-a22e-150e5b447f0e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7292-degewo_d2bc3417-99d3-42ef-b59f-e518707ae9a6.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7292-degewo_016c8468-1f05-4195-9617-9210bd167c37.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7292-degewo_d412b91b-6957-4f8b-9d47-eaf9c018d829.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7292-degewo_05514a93-d6c1-4ac4-beb2-ae52244c71e4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7292-degewo_76200dcc-4b32-467e-9e4d-4260e1665b8c.jpg"
    ],
    "rooms": 3,
    "price": 752.01,
@@ -8342,10 +8348,14 @@
     52.46735799,
     13.51081127
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/0/csm_7292-degewo_45c68d35-c918-4a7e-8fb4-f7479e090535_b1a1a3f1a9.jpg"
+   ]
   }
  },
- "updated": "2026-12-09T12:35:10Z",
+ "updated": "2026-12-09T12:37:06Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8410,7 +8420,7 @@
    "chars": 2818
   }
  ],
- "last_auto": "2026-12-09T12:35:10Z",
+ "last_auto": "2026-12-09T12:37:06Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
