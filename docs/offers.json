@@ -7910,7 +7910,18 @@
    "address": "Fritz-Erler-Allee 190, 12353 Berlin",
    "bezirk": "Neukölln",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796812084-e2pFH6yuwN.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_c81910f4-b5d0-4e9a-8d23-58613d4dd504.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/0/csm_7283-degewo_dc27a38c-2797-4672-ab28-d03a678a0090_e6b24c7841.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_f500e707-39f1-4586-ace9-81d262293731.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_f1c53e4c-5116-49ad-9cd4-692266cb214a.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_48c60083-a4ae-471a-a9bc-6d1b73d2399b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_d3307bad-e3ad-4b61-b162-1cd4c537bc1d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_4c93eff5-8546-4055-8a87-a27d22096c44.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_f8088e7f-e8d4-40c5-8fb4-860c8b375677.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_0f1c1612-f206-4c54-a7e7-74a9e77d748d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_46f9935f-8ff3-41b8-b71a-e5e4c523ee6c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_12a2010f-7456-46a3-b68a-b866f1da82f7.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7283-degewo_3e627394-57db-4642-9cc5-31bf6b44f88d.jpg"
    ],
    "rooms": 2,
    "price": 859.3,
@@ -7977,10 +7988,106 @@
     52.42507069,
     13.48067204
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/7/csm_7283-degewo_545ade87-5b70-4a64-ae1e-2639299f3e15_8a2f718aea.jpg"
+   ]
+  },
+  "ibw-25439": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1100-12104-0309-0703.html",
+   "title": "2 Zimmer in der Gropiusstadt",
+   "address": "Fritz-Erler-Allee 112, 12351 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_9a3f0dd9-2fee-4403-90d3-0b15c11cea4d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_98cb8149-869d-4555-bec5-b299fce19fad.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_9de85f12-a8e0-4b03-9a39-0f69c2b6be78.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_cdfa9035-63a2-407b-88de-b8b6ce48f045.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/3/0/csm_7284-degewo_75e0f91a-a697-49b9-8080-e9554b240bde_ad9dd7f41e.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_cd6313bc-b6ed-4031-b77c-cd071d82b950.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_c9cad7c2-bbb8-4a56-aa34-b4ab54bd0d4e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_edb7c108-9673-4c6a-ab72-8cf6d5885ce3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_655f4093-7201-431d-9de2-e1a446d44e60.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_c1362337-eb3b-4bb8-badb-3ddce9be6680.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_d71d5d50-00e7-48ce-a863-7cd63d2fe0c9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_d609f9f5-b570-4654-ae9a-08dbb5f2f6e9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7284-degewo_99fde8b5-8261-4bba-bcf4-e0bb421bf527.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/e/csm_7284-degewo_6d5d226a-b00f-4458-a121-8d7880cdd9e1_ac15e6bf2d.jpg"
+   ],
+   "rooms": 2,
+   "price": 831.46,
+   "cold": 563.87,
+   "size": 66.4,
+   "floor": 7,
+   "levels": 16,
+   "year": 1973,
+   "stars": 2,
+   "why": "66.4 m², zur Arbeit (Luftlinie) Kreuzberg ~9.4 km, Hohenschönhausen ~13.9 km, Kiez wenig los (16 Lokale/Läden), Park nah, 5,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 7. Etage, Baujahr 1973, Hochhaus (16 Etagen)",
+   "points": 43,
+   "parts": {
+    "Kosten": [
+     13.5,
+     20
+    ],
+    "Kiez": [
+     3.5,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     9.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     0.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T10:30:06Z",
+   "coord": [
+    52.42675672,
+    13.46844758
+   ]
   }
  },
- "updated": "2026-12-09T10:30:52Z",
+ "updated": "2026-12-09T10:33:05Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8045,7 +8152,7 @@
    "chars": 2393
   }
  ],
- "last_auto": "2026-12-09T10:30:52Z",
+ "last_auto": "2026-12-09T10:33:05Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
