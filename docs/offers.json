@@ -8176,9 +8176,97 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/b/csm_7290-degewo_5ee4c1e4-bd4a-40b6-9358-e548e9e89f3b_ad55484d71.jpg"
    ]
+  },
+  "ibw-25447": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1140-00663-0481-1306.html",
+   "title": "3 Zimmer in der Gropiusstadt",
+   "address": "Agnes-Straub-Weg 2, 12353 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7282-degewo_1e829383-938d-4aa6-8aaf-99b0ac53957b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7282-degewo_3c11c5c0-c3ff-46f6-8ace-e36426ea9ead.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7282-degewo_949cbdca-e195-498f-a6b5-3e00b59e1d7b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7282-degewo_ec916aad-7a49-490d-b258-11f61cd78756.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7282-degewo_60e36702-dcf4-4588-a77c-032cc0d144f0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7282-degewo_1feeff85-975d-4a09-ad65-726f90340783.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7282-degewo_43a90a0d-7e90-45e6-8025-f5d659b9dd63.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7282-degewo_889b1f26-5205-49e1-9538-faa980ecd537.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7282-degewo_4ea240b5-56b2-4876-8399-cdb89fc765f5.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/f/csm_7282-degewo_f7c30798-17a5-4d9d-a388-d3c1c4c4b801_c7a4a0b854.jpg"
+   ],
+   "rooms": 3,
+   "price": 822.1,
+   "cold": 551.31,
+   "size": 70.89,
+   "floor": 13,
+   "levels": 17,
+   "year": 1967,
+   "stars": 2,
+   "why": "70.89 m², zur Arbeit (Luftlinie) Kreuzberg ~9.9 km, Hohenschönhausen ~14.0 km, Kiez wenig los (57 Lokale/Läden), Park nah, 5,6 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 13. Etage, Baujahr 1967, Hochhaus (17 Etagen)",
+   "points": 55,
+   "parts": {
+    "Kosten": [
+     14.2,
+     20
+    ],
+    "Kiez": [
+     8.8,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T12:06:06Z",
+   "coord": [
+    52.4249471,
+    13.48130864
+   ]
   }
  },
- "updated": "2026-12-09T12:07:01Z",
+ "updated": "2026-12-09T12:09:16Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8243,7 +8331,7 @@
    "chars": 2424
   }
  ],
- "last_auto": "2026-12-09T12:07:01Z",
+ "last_auto": "2026-12-09T12:09:16Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
