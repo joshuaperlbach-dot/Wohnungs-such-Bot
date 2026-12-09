@@ -8266,9 +8266,86 @@
     52.4249471,
     13.48130864
    ]
+  },
+  "ibw-25449": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-10602-0024-0202.html",
+   "title": "Ruhig wohnen, neu genießen: Wohnung mit Renovierungsupgrade",
+   "address": "Helmholtzstraße 14, 12459 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796819585-2Lwcci6Us4.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 3,
+   "price": 752.01,
+   "cold": 527.64,
+   "size": 57.24,
+   "floor": 2,
+   "levels": 5,
+   "year": 1960,
+   "stars": 2,
+   "why": "57.24 m², zur Arbeit (Luftlinie) Kreuzberg ~7.6 km, Hohenschönhausen ~9.2 km, Kiez wenig los (33 Lokale/Läden), 3,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 2. Etage, Baujahr 1960",
+   "points": 58,
+   "parts": {
+    "Kosten": [
+     19.8,
+     20
+    ],
+    "Kiez": [
+     4.9,
+     16
+    ],
+    "Lage": [
+     0.3,
+     8
+    ],
+    "Zentrum": [
+     1.6,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T12:33:05Z",
+   "coord": [
+    52.46735799,
+    13.51081127
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-09T12:33:11Z",
+ "updated": "2026-12-09T12:35:10Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8333,7 +8410,7 @@
    "chars": 2818
   }
  ],
- "last_auto": "2026-12-09T12:33:11Z",
+ "last_auto": "2026-12-09T12:35:10Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
