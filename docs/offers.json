@@ -8350,7 +8350,7 @@
    "photos_checked": 9
   }
  },
- "updated": "2026-12-09T14:07:22Z",
+ "updated": "2026-12-09T14:09:30Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8415,7 +8415,7 @@
    "chars": 2798
   }
  ],
- "last_auto": "2026-12-09T14:07:22Z",
+ "last_auto": "2026-12-09T14:09:30Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9242,6 +9242,90 @@
    "why_not": [
     "1465 € warm",
     "Tempelhof-Schöneberg"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25460": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W3110-00237-0116-0501.html",
+   "title": "Wohnungsglück für Renovierungswillige",
+   "address": "Barstraße 48, 10713 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796825285-8sAjMyzqMy.webp?q=80&w=900&fm=jpg"
+   ],
+   "photos_checked": null,
+   "plans": null,
+   "rooms": 3,
+   "price": 1073.8,
+   "cold": 806.23,
+   "size": 83.1,
+   "floor": 5,
+   "levels": 8,
+   "year": 1964,
+   "stars": 3,
+   "why": "83.1 m², zur Arbeit (Luftlinie) Kreuzberg ~7.2 km, Hohenschönhausen ~14.4 km, Kiez mittel (71 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 5. Etage, Baujahr 1964",
+   "points": 55,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     9.8,
+     16
+    ],
+    "Lage": [
+     0.7,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     3.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-09T14:08:05.000000Z",
+   "request_url": null,
+   "coord": [
+    52.48613858,
+    13.31431558
+   ],
+   "dream": 69,
+   "why_not": [
+    "1074 € warm"
    ],
    "dream_checked": true
   },
