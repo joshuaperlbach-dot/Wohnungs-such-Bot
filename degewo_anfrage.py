@@ -19,8 +19,9 @@ from wohnungshelden import MESSAGE, REJECTED
 FIELD = "form input[name$='[{}]'], form textarea[name$='[{}]']"
 SOLVED = """() => { const s = document.querySelector('input[name=frc-captcha-response], input[name=frc-captcha-solution]');
   return s ? s.value : null; }"""
-CAPTCHA_WAIT_S = 60
+CAPTCHA_WAIT_S = 90  # 10.12.2026: 60 s reichten auf GitHub nicht immer
 NO_FORM = "kein Anfrageformular (evtl. schon vergeben)"
+CAPTCHA_SLOW = f"Captcha nach {CAPTCHA_WAIT_S} s nicht fertig, wird beim nächsten Lauf nochmal versucht"
 FORM_RETRIES = 3
 FORM_WAIT_MS = 8_000
 
@@ -75,7 +76,7 @@ def send_request(listing, person, send):
                 return "fehler", "Captcha meldet Fehler, bitte selbst anfragen"
             page.wait_for_timeout(500)
         else:
-            return "fehler", f"Captcha nach {CAPTCHA_WAIT_S} s nicht fertig, bitte selbst anfragen"
+            return "fehler", CAPTCHA_SLOW
         if not send:
             return "trockenlauf", "ausgefüllt, Captcha fertig, nichts gesendet"
         button = form.locator("button[type=submit], input[type=submit]").first

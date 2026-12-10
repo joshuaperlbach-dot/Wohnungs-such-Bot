@@ -448,7 +448,7 @@ def check_dream(store, limit=DREAM_PAGES):
 
 REQUEST_RETRIES = 3
 # Fehler, bei denen die Seite nur noch nicht so weit war: in den nächsten Läufen erneut versuchen
-NOT_YET = (wohnungshelden.NO_BUTTON, degewo_anfrage.NO_FORM)
+NOT_YET = (wohnungshelden.NO_BUTTON, degewo_anfrage.NO_FORM, degewo_anfrage.CAPTCHA_SLOW)
 
 
 def retry_requests(store, person, send, now, skip=()):
