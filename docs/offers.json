@@ -8202,20 +8202,14 @@
    ],
    "requested": "gesendet",
    "requested_at": "2026-12-10T14:01:15Z",
-   "confirm": "offen",
+   "confirm": "formular_gesendet",
    "photos_kept": true
   }
  },
- "updated": "2026-12-10T14:12:59Z",
+ "updated": "2026-12-10T14:15:23Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-08T17:36:34Z",
-   "kind": "bestaetigung",
-   "matched": false,
-   "chars": 3650
-  },
   {
    "at": "2026-12-08T17:49:12Z",
    "kind": "eingang",
@@ -8269,9 +8263,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 3486
+  },
+  {
+   "at": "2026-12-10T14:14:00Z",
+   "kind": "formular",
+   "matched": true,
+   "chars": 2791
   }
  ],
- "last_auto": "2026-12-10T14:12:59Z",
+ "last_auto": "2026-12-10T14:15:23Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
