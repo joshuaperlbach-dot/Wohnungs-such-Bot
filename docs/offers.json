@@ -8117,9 +8117,86 @@
    "confirm": "offen",
    "requested_at": "2026-12-10T13:43:16Z",
    "photos_kept": true
+  },
+  "ibw-25498": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1500-00742-0178-0603.html",
+   "title": "Wohnen zwischen Volta- und Bernauer Straße",
+   "address": "Brunnenstraße 63, 13355 Berlin",
+   "bezirk": "Mitte",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796910724-lJ9x4keVVV.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 758.98,
+   "cold": 490.47,
+   "size": 64.24,
+   "floor": 6,
+   "levels": 8,
+   "year": 1982,
+   "stars": 4,
+   "why": "64.24 m², zur Arbeit (Luftlinie) Kreuzberg ~4.2 km, Hohenschönhausen ~7.2 km, Kiez mittel (93 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 6. Etage, Baujahr 1982",
+   "points": 78,
+   "parts": {
+    "Kosten": [
+     19.3,
+     20
+    ],
+    "Kiez": [
+     10.9,
+     16
+    ],
+    "Lage": [
+     3.8,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     2.1,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     3.0,
+     5
+    ],
+    "Größe": [
+     8.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T13:52:05Z",
+   "coord": [
+    52.54019679,
+    13.3950192
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-10T13:51:19Z",
+ "updated": "2026-12-10T13:54:02Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8184,7 +8261,7 @@
    "chars": 3486
   }
  ],
- "last_auto": "2026-12-10T13:51:19Z",
+ "last_auto": "2026-12-10T13:54:02Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9732,5 +9809,8 @@
  },
  "fix_duncker_photos": 1,
  "fix_joachimsthaler": 1,
- "fix_cauerstr": 1
+ "fix_cauerstr": 1,
+ "request_retry": {
+  "ibw-25498": 0
+ }
 }
