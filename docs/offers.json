@@ -7681,9 +7681,86 @@
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/2/d/csm_7331-degewo_228bbcc3-4a23-4be2-80e4-7fce2f0d941b_bb7f27446b.jpg",
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/b/9/csm_7331-degewo_44a45e87-dcf3-4182-a81e-7a5037ce6bb1_a55b86a324.jpg"
    ]
+  },
+  "ibw-25485": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1140-00690-0006-0203.html",
+   "title": "2 Zimmer im Frauenviertel",
+   "address": "Elly-Heuss-Knapp-Straße 40, 12355 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796904546-vEVsCR6s1r.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 802.3,
+   "cold": 661.5,
+   "size": 42.54,
+   "floor": 2,
+   "levels": 4,
+   "year": 2015,
+   "stars": 2,
+   "why": "42.54 m², zur Arbeit (Luftlinie) Kreuzberg ~13.0 km, Hohenschönhausen ~16.5 km, Kiez wenig los (19 Lokale/Läden), Park nah, 8,6 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 2. Etage, Baujahr 2015",
+   "points": 47,
+   "parts": {
+    "Kosten": [
+     15.8,
+     20
+    ],
+    "Kiez": [
+     4.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     2.2,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T12:09:06Z",
+   "coord": [
+    52.40177924,
+    13.50723999
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-10T12:09:01Z",
+ "updated": "2026-12-10T12:11:03Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7748,7 +7825,7 @@
    "chars": 3486
   }
  ],
- "last_auto": "2026-12-10T12:09:01Z",
+ "last_auto": "2026-12-10T12:11:03Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
