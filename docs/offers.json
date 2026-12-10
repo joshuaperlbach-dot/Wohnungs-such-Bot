@@ -8202,7 +8202,7 @@
    ]
   }
  },
- "updated": "2026-12-10T13:56:37Z",
+ "updated": "2026-12-10T14:00:12Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8267,7 +8267,7 @@
    "chars": 3486
   }
  ],
- "last_auto": "2026-12-10T13:56:37Z",
+ "last_auto": "2026-12-10T14:00:12Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9817,6 +9817,6 @@
  "fix_joachimsthaler": 1,
  "fix_cauerstr": 1,
  "request_retry": {
-  "ibw-25498": 1
+  "ibw-25498": 2
  }
 }
