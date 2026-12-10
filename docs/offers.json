@@ -7773,7 +7773,7 @@
    ]
   }
  },
- "updated": "2026-12-10T12:34:55Z",
+ "updated": "2026-12-10T12:36:59Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7838,7 +7838,7 @@
    "chars": 3486
   }
  ],
- "last_auto": "2026-12-10T12:34:55Z",
+ "last_auto": "2026-12-10T12:36:59Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9199,6 +9199,100 @@
    "why_not": [
     "1229 € warm",
     "Marzahn-Hellersdorf"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25489": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-71407-0002-0102.html",
+   "title": "Flanieren auf der Bölschestraße",
+   "address": "Josef-Nawrocki-Straße 38, 12587 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796906104-QwXwxkjZD6.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7338-degewo_a135309f-0c7c-4327-a2a8-6a11bc29e2e2.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7338-degewo_63afeec0-170e-4f9e-801c-ec4a69c7317e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7338-degewo_a1d16ce0-b935-4566-9021-4637476c7a69.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7338-degewo_461bc2e9-6113-4863-a524-c072cffcb5a1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7338-degewo_0706e744-f7cd-4a99-af7e-4abca5b4ffc7.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7338-degewo_ec5d9279-c85c-4ae5-b7b7-810d2e7aa62c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7338-degewo_7f2240dd-f2eb-45ec-a229-7953db8165c0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7338-degewo_22c66e27-4ac0-477d-af88-e4f4422d4f89.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/b/1/csm_7338-degewo_90bc3060-d80d-4159-907c-0d57ec27c2ab_639a43011a.jpg"
+   ],
+   "rooms": 2,
+   "price": 1076.23,
+   "cold": 851.49,
+   "size": 69.8,
+   "floor": 1,
+   "levels": 3,
+   "year": 1907,
+   "stars": 2,
+   "why": "69.8 m², zur Arbeit (Luftlinie) Kreuzberg ~15.8 km, Hohenschönhausen ~14.5 km, Kiez wenig los (52 Lokale/Läden), Park nah, 12,1 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1907",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     8.4,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     9.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T12:35:04.000000Z",
+   "request_url": null,
+   "coord": [
+    52.44581893,
+    13.628558
+   ],
+   "dream": 64,
+   "why_not": [
+    "1076 € warm"
    ],
    "dream_checked": true
   },
