@@ -3435,92 +3435,6 @@
    "reply": "absage",
    "reply_at": "2026-12-04T06:24:20Z"
   },
-  "ibw-25234": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02204-0104-0096",
-   "title": "2-Zimmer mit Balkon",
-   "address": "Gitschiner Straße 67, 10969 Berlin",
-   "bezirk": "Friedrichshain-Kreuzberg",
-   "images": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_import_2019-07-02_01_0100-02204-bild1-hausansicht.jpg.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_6941781c-daee-4dcd-9447-3fc66c53de26.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_f6981aaa-2097-4790-b71b-40dbd708a86e.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_992d719f-6b8e-438a-874d-9b5fa6594e79.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_2bf0c9e0-d994-4033-902e-61dd62aa0e88.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_e508b7bd-25b5-4260-950a-14e0cc240745.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02204-0104-0096/gewobag_9da70f06-b868-4633-9611-c9bccbcdc0dd.gif"
-   ],
-   "rooms": 2,
-   "price": 719.6,
-   "cold": 346.6,
-   "size": 57.81,
-   "floor": 1,
-   "levels": 11,
-   "year": 1975,
-   "stars": 4,
-   "why": "57.81 m², zur Arbeit (Luftlinie) Kreuzberg ~0.8 km, Hohenschönhausen ~8.4 km, Kiez mittel (61 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 1. Etage, Baujahr 1975, Hochhaus (11 Etagen)",
-   "points": 75,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     9.1,
-     16
-    ],
-    "Lage": [
-     5.3,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     2.1,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     6.5,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-03T15:51:06Z",
-   "coord": [
-    52.49922014,
-    13.40862096
-   ],
-   "photo_tries": 0
-  },
   "ibw-25239": {
    "source": "ibw",
    "company": "howoge",
@@ -8299,7 +8213,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-10T15:49:23Z",
+ "updated": "2026-12-10T15:52:41Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8364,7 +8278,7 @@
    "chars": 3494
   }
  ],
- "last_auto": "2026-12-10T15:49:23Z",
+ "last_auto": "2026-12-10T15:52:41Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
