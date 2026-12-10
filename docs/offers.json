@@ -7690,7 +7690,16 @@
    "address": "Elly-Heuss-Knapp-Straße 40, 12355 Berlin",
    "bezirk": "Neukölln",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796904546-vEVsCR6s1r.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7337-degewo_39ce314a-0d1f-4f7d-89dd-bda594baf724.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7337-degewo_78c84417-e7f2-4433-8d63-423779e4ac2a.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7337-degewo_b02061d4-2346-4ae7-a84c-a1e46e759eeb.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7337-degewo_dffa1f35-987c-4cb9-95d2-15356901d300.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7337-degewo_43827e56-b7df-49f3-8851-a561b5370989.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7337-degewo_ba10fd14-9a44-4aaa-843c-2beb65b75b2b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7337-degewo_8b72049b-a5f0-44bc-8ef6-0ab16ac3e6d4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7337-degewo_e241355c-3e94-450b-b1cb-e48c2a0c3c1c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7337-degewo_4b395886-6612-461f-b21d-de4203b965c8.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7337-degewo_7107d56a-d87d-49bd-9ae1-5ec1cf8b1a20.jpg"
    ],
    "rooms": 2,
    "price": 802.3,
@@ -7757,10 +7766,14 @@
     52.40177924,
     13.50723999
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/c/csm_7337-degewo_7ac6b6d1-e538-4a00-800f-31fbf5f82003_9607d73f38.jpg"
+   ]
   }
  },
- "updated": "2026-12-10T12:11:03Z",
+ "updated": "2026-12-10T12:13:06Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7825,7 +7838,7 @@
    "chars": 3486
   }
  ],
- "last_auto": "2026-12-10T12:11:03Z",
+ "last_auto": "2026-12-10T12:13:06Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
