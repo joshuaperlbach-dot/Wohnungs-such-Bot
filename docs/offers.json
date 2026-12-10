@@ -8032,9 +8032,94 @@
     52.45521358,
     13.60973313
    ]
+  },
+  "ibw-25497": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F0176%2F00049",
+   "title": "Weihnachten im neuen Zuhause!",
+   "address": "Delphinstraße 14, 12057 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "img/f9892aeff6bb/01.jpg",
+    "img/f9892aeff6bb/02.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/f9892aeff6bb/grundriss-01.jpg"
+   ],
+   "rooms": 3,
+   "price": 683.52,
+   "cold": 450.52,
+   "size": 53.89,
+   "floor": 1,
+   "levels": 4,
+   "year": 1937,
+   "stars": 3,
+   "why": "53.89 m², zur Arbeit (Luftlinie) Kreuzberg ~5.2 km, Hohenschönhausen ~9.4 km, Kiez wenig los (26 Lokale/Läden), Park nah, 0,8 km außerhalb S-Bahn-Ring, 1. Etage, Baujahr 1937",
+   "points": 70,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.5,
+     16
+    ],
+    "Lage": [
+     2.5,
+     8
+    ],
+    "Zentrum": [
+     8.2,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T13:43:04Z",
+   "coord": [
+    52.4680449,
+    13.46398923
+   ],
+   "requested": "unklar",
+   "confirm": "offen",
+   "requested_at": "2026-12-10T13:43:16Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-10T13:42:16Z",
+ "updated": "2026-12-10T13:45:07Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8099,7 +8184,7 @@
    "chars": 3486
   }
  ],
- "last_auto": "2026-12-10T13:42:16Z",
+ "last_auto": "2026-12-10T13:45:07Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
