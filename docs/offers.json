@@ -7780,7 +7780,12 @@
    "address": "Löbauer Weg 28, 12587 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796906524-oSi86UsEro.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_af08fd6f-ef71-4663-8b9e-d3e19341fa9d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_a92d92dc-6548-4968-97b5-abde5787b7e4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_f1eedf25-4a5b-4a87-af54-e7107657d505.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_21ec8815-32d8-447a-9864-173494f35c4b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_1aa06196-3ac5-40b9-9332-2832a4625673.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_98c7104f-54d3-4407-9a55-f9e2cdba3012.jpg"
    ],
    "rooms": 1,
    "price": 523.41,
@@ -7847,10 +7852,102 @@
     52.45511464,
     13.61451096
    ],
-   "photo_tries": 2
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/a/csm_7341-degewo_7a23a619-5c32-4cd6-ad14-1e85f58a0d63_606d44dff9.jpg"
+   ]
+  },
+  "ibw-25491": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-71914-0002-0102.html",
+   "title": "Kleine, hübsche Wohnung für Sie",
+   "address": "Mühlweg 4, 12587 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7342-degewo_8845b868-24b7-4cfc-8bd4-bd380fc7d993.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7342-degewo_75ac1868-92c1-4e97-8e71-9db95f7704c7.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/3/f/csm_7342-degewo_c28d35f3-2827-4dcd-8b48-413c47ea81f7_e0d8a829b6.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7342-degewo_5fbeea6c-b0ff-4b81-b0bf-c16ccc677b42.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7342-degewo_5fa0fa2f-5830-43c4-a7e9-69ef875ecaca.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7342-degewo_cd538012-0989-48bd-9d02-4d7b6b52d7f0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7342-degewo_62740812-96ac-4ece-89e5-237c97210102.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7342-degewo_94c1bc61-5842-4e52-afa1-c1acd5e3deb2.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7342-degewo_2dd53d48-e79c-4e90-80cc-007133f1e010.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/8/csm_7342-degewo_32e7c303-d375-4d9d-a827-9adc26db81e5_abc8a27ed8.jpg"
+   ],
+   "rooms": 2,
+   "price": 628.07,
+   "cold": 422.99,
+   "size": 48.37,
+   "floor": 1,
+   "levels": 3,
+   "year": 1957,
+   "stars": 2,
+   "why": "48.37 m², zur Arbeit (Luftlinie) Kreuzberg ~14.4 km, Hohenschönhausen ~13.1 km, Kiez wenig los (2 Lokale/Läden), Park nah, 10,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1957",
+   "points": 55,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     3.8,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T12:45:06Z",
+   "coord": [
+    52.45461049,
+    13.61254864
+   ]
   }
  },
- "updated": "2026-12-10T12:45:45Z",
+ "updated": "2026-12-10T12:47:57Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7915,7 +8012,7 @@
    "chars": 3486
   }
  ],
- "last_auto": "2026-12-10T12:45:45Z",
+ "last_auto": "2026-12-10T12:47:57Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
