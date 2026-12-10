@@ -8220,7 +8220,12 @@
    "address": "Heckerdamm 233, 13627 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796917985-llw0rvS9m3.webp?q=80&w=900&fm=jpg"
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01608-0501-0308/gewobag_d4dfca44-1bea-4fd5-8895-180ac152fe45.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01608-0501-0308/gewobag_5ada7650-0dc8-4a74-a01c-f90269301e45.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01608-0501-0308/gewobag_a52aa987-3b28-498f-9e01-726159127517.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01608-0501-0308/gewobag_c83522ec-9fdb-4294-b391-02f510ad16d5.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01608-0501-0308/gewobag_be4d004b-49aa-415a-be71-2845aadbf042.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01608-0501-0308/gewobag_a924c394-9bee-4b3a-bbf9-ab92d00d3f3b.jpg"
    ],
    "rooms": 1,
    "price": 465.61,
@@ -8287,10 +8292,14 @@
     52.53913524,
     13.29881266
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01608-0501-0308/gewobag_908e4df3-8988-4b52-a43e-b9532df8c7dd.gif"
+   ]
   }
  },
- "updated": "2026-12-10T15:54:49Z",
+ "updated": "2026-12-10T15:57:28Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8355,7 +8364,7 @@
    "chars": 3494
   }
  ],
- "last_auto": "2026-12-10T15:54:49Z",
+ "last_auto": "2026-12-10T15:57:28Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
