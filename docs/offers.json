@@ -8387,9 +8387,86 @@
    "confirm": "offen",
    "requested_at": "2026-12-10T16:06:34Z",
    "photos_kept": true
+  },
+  "ibw-25506": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01602-1001-0332",
+   "title": "2-Zimmer-Wohnung in Charlottenburg Nord - Selbstrenovierer gesucht",
+   "address": "Heilmannring 26, 13627 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796920325-EP4ShRzDnE.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 665.15,
+   "cold": 526.15,
+   "size": 52.62,
+   "floor": 1,
+   "levels": 4,
+   "year": 1958,
+   "stars": 3,
+   "why": "52.62 m², zur Arbeit (Luftlinie) Kreuzberg ~9.3 km, Hohenschönhausen ~14.3 km, Kiez wenig los (5 Lokale/Läden), Park nah, 1,0 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1958",
+   "points": 64,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     7.8,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T16:32:05Z",
+   "coord": [
+    52.53721216,
+    13.29000172
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-10T16:32:55Z",
+ "updated": "2026-12-10T16:35:44Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8454,7 +8531,7 @@
    "chars": 3494
   }
  ],
- "last_auto": "2026-12-10T16:32:55Z",
+ "last_auto": "2026-12-10T16:35:44Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9812,5 +9889,8 @@
  },
  "fix_duncker_photos": 1,
  "fix_joachimsthaler": 1,
- "fix_cauerstr": 1
+ "fix_cauerstr": 1,
+ "request_retry": {
+  "ibw-25506": 0
+ }
 }
