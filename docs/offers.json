@@ -7572,9 +7572,86 @@
    "confirm": "offen",
    "requested_at": "2026-12-09T15:09:20Z",
    "photos_kept": true
+  },
+  "ibw-25471": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W3110-00614-0005-0202.html",
+   "title": "2-Zimmer-Wohnung in Britz sucht neue Mieter!",
+   "address": "Am Straßenbahnhof 30, 12347 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796891825-0cPaiRPmcS.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 697.31,
+   "cold": 511.45,
+   "size": 57.19,
+   "floor": 2,
+   "levels": 4,
+   "year": 1963,
+   "stars": 3,
+   "why": "57.19 m², zur Arbeit (Luftlinie) Kreuzberg ~5.7 km, Hohenschönhausen ~11.5 km, Kiez wenig los (54 Lokale/Läden), Park nah, 1,4 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1963",
+   "points": 70,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     8.6,
+     16
+    ],
+    "Lage": [
+     2.1,
+     8
+    ],
+    "Zentrum": [
+     6.9,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T08:37:05Z",
+   "coord": [
+    52.45488598,
+    13.43289806
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-10T08:38:12Z",
+ "updated": "2026-12-10T08:40:18Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7639,7 +7716,7 @@
    "chars": 2798
   }
  ],
- "last_auto": "2026-12-10T08:38:12Z",
+ "last_auto": "2026-12-10T08:40:18Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
