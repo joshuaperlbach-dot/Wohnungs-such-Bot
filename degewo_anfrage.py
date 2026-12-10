@@ -20,6 +20,9 @@ FIELD = "form input[name$='[{}]'], form textarea[name$='[{}]']"
 SOLVED = """() => { const s = document.querySelector('input[name=frc-captcha-response], input[name=frc-captcha-solution]');
   return s ? s.value : null; }"""
 CAPTCHA_WAIT_S = 60
+NO_FORM = "kein Anfrageformular (evtl. schon vergeben)"
+FORM_RETRIES = 3
+FORM_WAIT_MS = 8_000
 
 
 def send_request(listing, person, send):
@@ -38,8 +41,16 @@ def send_request(listing, person, send):
             return "fehler", f"HTTP {resp.status}"
         page.wait_for_timeout(3_000)
         first = page.locator(FIELD.format("firstname", "firstname")).first
+        # degewo schaltet das Formular manchmal erst kurz nach dem Erscheinen auf inberlinwohnen frei
+        # (10.12.2026 Am Straßenbahnhof 30): ein paar Mal neu laden
+        for _ in range(FORM_RETRIES):
+            if first.count():
+                break
+            page.wait_for_timeout(FORM_WAIT_MS)
+            page.reload(wait_until="domcontentloaded", timeout=30_000)
+            page.wait_for_timeout(2_000)
         if first.count() == 0:
-            return "fehler", "kein Anfrageformular (evtl. schon vergeben)"
+            return "fehler", NO_FORM
         if not first.is_visible():  # Bereich "Vermietung" aufklappen
             summary = first.locator("xpath=ancestor::details[1]/summary")
             if summary.count():

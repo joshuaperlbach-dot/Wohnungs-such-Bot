@@ -447,6 +447,8 @@ def check_dream(store, limit=DREAM_PAGES):
 
 
 REQUEST_RETRIES = 3
+# Fehler, bei denen die Seite nur noch nicht so weit war: in den nächsten Läufen erneut versuchen
+NOT_YET = (wohnungshelden.NO_BUTTON, degewo_anfrage.NO_FORM)
 
 
 def retry_requests(store, person, send, now, skip=()):
@@ -466,7 +468,7 @@ def retry_requests(store, person, send, now, skip=()):
             o.update(requested=status, requested_at=offers.iso(now), confirm="offen")
             wbm_bot.notify(f"Anfrage nachgeholt: {o.get('address', '')}\nAnfrage: {status} ({info})\n{o.get('url', '')}")
             del retry[key]
-        elif retry[key] >= REQUEST_RETRIES or info != wohnungshelden.NO_BUTTON:
+        elif retry[key] >= REQUEST_RETRIES or info not in NOT_YET:
             del retry[key]
     if not retry:
         store.pop("request_retry", None)
@@ -600,7 +602,7 @@ def main():
     # Knopf fehlte: in den nächsten Läufen noch einmal versuchen (Seite oft erst kurz danach frei)
     retry_requests(store, person, send, now, skip={f"ibw-{h[1]['id']}" for h in hits})
     for _, l, _, _, request in hits:
-        if request and request[0] == "fehler" and request[1] == wohnungshelden.NO_BUTTON:
+        if request and request[0] == "fehler" and request[1] in NOT_YET:
             store.setdefault("request_retry", {})[f"ibw-{l['id']}"] = 0
     add_missing_photos(store)
     check_dream(store)
