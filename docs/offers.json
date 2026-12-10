@@ -6254,7 +6254,7 @@
     13.44073919
    ],
    "requested": "unklar",
-   "confirm": "offen",
+   "confirm": "abgelaufen",
    "requested_at": "2026-12-08T20:46:37Z",
    "photos_kept": true
   },
@@ -6341,7 +6341,7 @@
    "photo_tries": 0,
    "requested": "unklar",
    "requested_at": "2026-12-08T20:52:15Z",
-   "confirm": "offen",
+   "confirm": "abgelaufen",
    "photos_checked": 9,
    "plans": [
     "img/2e5b8327e863/grundriss-01.gif"
@@ -6427,7 +6427,7 @@
    "photo_tries": 0,
    "requested": "unklar",
    "requested_at": "2026-12-08T20:55:50Z",
-   "confirm": "offen",
+   "confirm": "abgelaufen",
    "photos_checked": 9,
    "plans": [
     "img/aff6a2243001/grundriss-01.gif"
@@ -7591,18 +7591,18 @@
    "address": "Fritz-Reuter-Allee 23, 12359 Berlin",
    "bezirk": "Neukölln",
    "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_4a161945-2593-4aff-b7b0-08aec9ff488b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_442b232c-5f75-466b-b954-30df4404b0b2.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_6bf3c837-e560-4db8-85c2-53a3416b61f4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_5615e586-6ccd-4c67-b75a-dff382fa469f.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_fb82d0f8-9125-44c4-897b-ca4536594e5e.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_052f8733-f04a-47a6-a0b7-bab2b25ab78b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_4cea0e75-318b-4f1b-ab6c-cae5b9b9d69b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_539fce13-99bb-4228-b341-183b2bd5c04b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_ccce6eb3-d72b-4507-93ac-a1c7e50e2690.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_5e589644-6cc2-40fd-96d0-c6802425b750.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_0d73b66a-379f-400c-a2e0-1ee132983ac9.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7326-degewo_0101704a-dc36-452b-9314-87c43ab9954f.jpg"
+    "img/6989ccf28427/01.jpg",
+    "img/6989ccf28427/02.jpg",
+    "img/6989ccf28427/03.jpg",
+    "img/6989ccf28427/04.jpg",
+    "img/6989ccf28427/05.jpg",
+    "img/6989ccf28427/06.jpg",
+    "img/6989ccf28427/07.jpg",
+    "img/6989ccf28427/08.jpg",
+    "img/6989ccf28427/09.jpg",
+    "img/6989ccf28427/10.jpg",
+    "img/6989ccf28427/11.jpg",
+    "img/6989ccf28427/12.jpg"
    ],
    "rooms": 2,
    "price": 726.84,
@@ -7672,8 +7672,12 @@
    "photo_tries": 0,
    "photos_checked": 9,
    "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/c/csm_7326-degewo_1ffaf0ff-a2d0-4457-ad95-2ec8a4f6863c_5a83d92638.jpg"
-   ]
+    "img/6989ccf28427/grundriss-01.jpg"
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-10T09:37:53Z",
+   "confirm": "formular",
+   "photos_kept": true
   },
   "ibw-25478": {
    "source": "ibw",
@@ -7765,16 +7769,10 @@
    ]
   }
  },
- "updated": "2026-12-10T09:37:02Z",
+ "updated": "2026-12-10T09:39:39Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-07T16:30:36Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 2248
-  },
   {
    "at": "2026-12-07T16:30:36Z",
    "kind": "eingang",
@@ -7828,9 +7826,15 @@
    "kind": "absage",
    "matched": true,
    "chars": 2798
+  },
+  {
+   "at": "2026-12-10T09:37:53Z",
+   "kind": "formular",
+   "matched": true,
+   "chars": 2783
   }
  ],
- "last_auto": "2026-12-10T09:37:02Z",
+ "last_auto": "2026-12-10T09:39:39Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
