@@ -8396,7 +8396,12 @@
    "address": "Heilmannring 26, 13627 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796920325-EP4ShRzDnE.webp?q=80&w=900&fm=jpg"
+    "img/110be5b90b4d/01.jpg",
+    "img/110be5b90b4d/02.jpg",
+    "img/110be5b90b4d/03.jpg",
+    "img/110be5b90b4d/04.jpg",
+    "img/110be5b90b4d/05.jpg",
+    "img/110be5b90b4d/06.jpg"
    ],
    "rooms": 2,
    "price": 665.15,
@@ -8463,10 +8468,18 @@
     52.53721216,
     13.29000172
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "requested": "unklar",
+   "requested_at": "2026-12-10T16:36:42Z",
+   "confirm": "offen",
+   "photos_checked": 9,
+   "plans": [
+    "img/110be5b90b4d/grundriss-01.gif"
+   ],
+   "photos_kept": true
   }
  },
- "updated": "2026-12-10T16:35:44Z",
+ "updated": "2026-12-10T16:38:08Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8531,7 +8544,7 @@
    "chars": 3494
   }
  ],
- "last_auto": "2026-12-10T16:35:44Z",
+ "last_auto": "2026-12-10T16:38:08Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9889,8 +9902,5 @@
  },
  "fix_duncker_photos": 1,
  "fix_joachimsthaler": 1,
- "fix_cauerstr": 1,
- "request_retry": {
-  "ibw-25506": 0
- }
+ "fix_cauerstr": 1
 }
