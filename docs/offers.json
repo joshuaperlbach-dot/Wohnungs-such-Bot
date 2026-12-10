@@ -7945,9 +7945,96 @@
     52.45461049,
     13.61254864
    ]
+  },
+  "ibw-25492": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-72307-0011-0202.html",
+   "title": "Herzlich Willkommen",
+   "address": "Stillerzeile 55, 12587 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7343-degewo_6f540d0a-d500-4a54-87a5-971cf7cf5a7f.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7343-degewo_81edbaff-a6d7-4e75-9e25-5519e8af5f26.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7343-degewo_3ba801ca-6b96-4be1-9a0a-33c60be5394f.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7343-degewo_e961cfe1-bfcb-4cce-91b3-494166989425.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7343-degewo_b99f315a-8ee9-47e3-9265-b9d447a9d37d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7343-degewo_82f60b73-5db6-4d26-b826-79941dc2e6c1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7343-degewo_f6e5f90d-4327-45a6-8363-f72623208591.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7343-degewo_9f76970c-c116-49de-9eb7-295497e0b0b0.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/d/csm_7343-degewo_896a74e6-d625-4f27-97a5-8a680617de63_00a4c3dcb4.jpg"
+   ],
+   "rooms": 3,
+   "price": 779.54,
+   "cold": 537.96,
+   "size": 65.12,
+   "floor": 2,
+   "levels": 3,
+   "year": 1957,
+   "stars": 2,
+   "why": "65.12 m², zur Arbeit (Luftlinie) Kreuzberg ~14.2 km, Hohenschönhausen ~12.9 km, Kiez wenig los (0 Lokale/Läden), Park nah, 10,6 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 2. Etage, Baujahr 1957",
+   "points": 56,
+   "parts": {
+    "Kosten": [
+     17.6,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     8.6,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T12:51:05Z",
+   "coord": [
+    52.45521358,
+    13.60973313
+   ]
   }
  },
- "updated": "2026-12-10T12:52:04Z",
+ "updated": "2026-12-10T12:54:08Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8012,7 +8099,7 @@
    "chars": 3486
   }
  ],
- "last_auto": "2026-12-10T12:52:04Z",
+ "last_auto": "2026-12-10T12:54:08Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
