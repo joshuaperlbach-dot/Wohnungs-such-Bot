@@ -8206,16 +8206,10 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-10T14:15:23Z",
+ "updated": "2026-12-10T14:20:00Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-08T17:49:12Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1928
-  },
   {
    "at": "2026-12-08T17:49:12Z",
    "kind": "eingang",
@@ -8269,9 +8263,15 @@
    "kind": "formular",
    "matched": true,
    "chars": 2791
+  },
+  {
+   "at": "2026-12-10T14:18:50Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 3494
   }
  ],
- "last_auto": "2026-12-10T14:15:23Z",
+ "last_auto": "2026-12-10T14:20:00Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
