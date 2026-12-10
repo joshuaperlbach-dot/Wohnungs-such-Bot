@@ -8297,9 +8297,99 @@
    "plans": [
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01608-0501-0308/gewobag_908e4df3-8988-4b52-a43e-b9532df8c7dd.gif"
    ]
+  },
+  "ibw-25505": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01611-1702-0652",
+   "title": "2-Zimmer-Wohnung mit Balkon - Selbstrenovierer gesucht",
+   "address": "Leuningerpfad 4, 13627 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "img/0a8a04c44e16/01.jpg",
+    "img/0a8a04c44e16/02.jpg",
+    "img/0a8a04c44e16/03.jpg",
+    "img/0a8a04c44e16/04.jpg",
+    "img/0a8a04c44e16/05.jpg",
+    "img/0a8a04c44e16/06.jpg",
+    "img/0a8a04c44e16/07.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/0a8a04c44e16/grundriss-01.gif"
+   ],
+   "rooms": 2,
+   "price": 716.63,
+   "cold": 500.63,
+   "size": 55.98,
+   "floor": 1,
+   "levels": 5,
+   "year": 1964,
+   "stars": 3,
+   "why": "55.98 m², zur Arbeit (Luftlinie) Kreuzberg ~8.4 km, Hohenschönhausen ~13.4 km, Kiez wenig los (10 Lokale/Läden), Park nah, 0,6 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1964",
+   "points": 63,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     8.7,
+     10
+    ],
+    "ÖPNV": [
+     2.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T16:05:07Z",
+   "coord": [
+    52.53623308,
+    13.30355733
+   ],
+   "requested": "unklar",
+   "confirm": "offen",
+   "requested_at": "2026-12-10T16:06:34Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-10T16:05:22Z",
+ "updated": "2026-12-10T16:08:06Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8364,7 +8454,7 @@
    "chars": 3494
   }
  ],
- "last_auto": "2026-12-10T16:05:22Z",
+ "last_auto": "2026-12-10T16:08:06Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
