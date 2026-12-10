@@ -1520,16 +1520,21 @@ def test_retry_request_when_button_missing():
     from datetime import datetime, timezone
     now = datetime(2026, 12, 7, 16, 10, tzinfo=timezone.utc)
     store = {"offers": {"ibw-1": {"company": "gewobag", "url": "https://x/1", "address": "Grellstraße 51"},
-                        "ibw-2": {"company": "gewobag", "url": "https://x/2"}},
-             "request_retry": {"ibw-1": 0, "ibw-2": 0}}
+                        "ibw-2": {"company": "gewobag", "url": "https://x/2"},
+                        "ibw-3": {"company": "degewo", "url": "https://x/3"}},
+             "request_retry": {"ibw-1": 0, "ibw-2": 0, "ibw-3": 0}}
+    import degewo_anfrage
     answers = {"https://x/1": [("fehler", wohnungshelden.NO_BUTTON), ("gesendet", "ok")],
+               "https://x/3": [("fehler", degewo_anfrage.NO_FORM), ("gesendet", "ok")],
                "https://x/2": [("fehler", wohnungshelden.NO_BUTTON)] * 5}
     notes = []
-    with mock.patch.dict(ibw_bot.SENDERS, {"gewobag": lambda o, p, s: answers[o["url"]].pop(0)}), \
+    send = lambda o, p, s: answers[o["url"]].pop(0)
+    with mock.patch.dict(ibw_bot.SENDERS, {"gewobag": send, "degewo": send}), \
             mock.patch("wbm_bot.notify", notes.append):
         for _ in range(4):
             ibw_bot.retry_requests(store, {}, True, now)
-    assert store["offers"]["ibw-1"]["requested"] == "gesendet" and len(notes) == 1 and "nachgeholt" in notes[0]
+    assert store["offers"]["ibw-1"]["requested"] == "gesendet" and store["offers"]["ibw-3"]["requested"] == "gesendet"
+    assert len(notes) == 2 and all("nachgeholt" in n for n in notes)
     assert "request_retry" not in store and not store["offers"]["ibw-2"].get("requested")
     assert len(answers["https://x/2"]) == 5 - ibw_bot.REQUEST_RETRIES  # nur so oft versucht
 
