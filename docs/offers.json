@@ -8126,7 +8126,9 @@
    "address": "Brunnenstraße 63, 13355 Berlin",
    "bezirk": "Mitte",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796910724-lJ9x4keVVV.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7347-degewo_23118ee9-7f93-4bc5-a2e2-828fd911d4f9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7347-degewo_960e68c0-17f5-4ad6-aecd-ee2c42ffd681.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/0/csm_7347-degewo_d145eb19-5b1e-484a-8cba-c23fb8f4adb0_dd26404a5a.webp"
    ],
    "rooms": 2,
    "price": 758.98,
@@ -8193,10 +8195,14 @@
     52.54019679,
     13.3950192
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/2/c/csm_7347-degewo_c3509a34-47f5-43f7-a6f7-3c6760208d79_1ca9b2070b.jpg"
+   ]
   }
  },
- "updated": "2026-12-10T13:54:02Z",
+ "updated": "2026-12-10T13:56:37Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8261,7 +8267,7 @@
    "chars": 3486
   }
  ],
- "last_auto": "2026-12-10T13:54:02Z",
+ "last_auto": "2026-12-10T13:56:37Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9811,6 +9817,6 @@
  "fix_joachimsthaler": 1,
  "fix_cauerstr": 1,
  "request_retry": {
-  "ibw-25498": 0
+  "ibw-25498": 1
  }
 }
