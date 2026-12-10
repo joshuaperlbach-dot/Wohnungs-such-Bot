@@ -7683,7 +7683,14 @@
    "address": "Naunynstraße 9, 10997 Berlin",
    "bezirk": "Friedrichshain-Kreuzberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796894884-2euORna4oh.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_06667083-70ed-4841-8016-a81ee3f7dcb6.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/8/csm_7331-degewo_86dd64d3-098e-4c6e-bc5e-a27a469832c4_49c4385396.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_b4384bbf-15ac-41bf-8c10-6840cf4141ac.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_1d67dd00-b2ae-441e-acb3-6f71a72154c4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_15510929-1ce1-4759-81ed-94ecdb19f0e4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_0e77c6fa-47e4-4dd3-be0f-66c950566e3b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_11252d9d-6598-4797-9d7f-d0aa0fdf83f9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_57d7203c-e049-4487-8225-6c1c0185c16e.jpg"
    ],
    "rooms": 1,
    "price": 600.13,
@@ -7750,10 +7757,15 @@
     52.5010029,
     13.42496912
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/2/d/csm_7331-degewo_228bbcc3-4a23-4be2-80e4-7fce2f0d941b_bb7f27446b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/b/9/csm_7331-degewo_44a45e87-dcf3-4182-a81e-7a5037ce6bb1_a55b86a324.jpg"
+   ]
   }
  },
- "updated": "2026-12-10T09:30:39Z",
+ "updated": "2026-12-10T09:32:50Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7818,7 +7830,7 @@
    "chars": 2798
   }
  ],
- "last_auto": "2026-12-10T09:30:39Z",
+ "last_auto": "2026-12-10T09:32:50Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
