@@ -8204,9 +8204,102 @@
    "requested_at": "2026-12-10T14:01:15Z",
    "confirm": "formular_gesendet",
    "photos_kept": true
+  },
+  "ibw-25502": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02561-0101-0141",
+   "title": "Wohnung mit Balkon und Weitblick in Alt-Hohenschönhausen neu zu vermieten",
+   "address": "Altenhofer Straße 30, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/9214878a323b/01.jpg",
+    "img/9214878a323b/02.jpg",
+    "img/9214878a323b/03.jpg",
+    "img/9214878a323b/04.jpg",
+    "img/9214878a323b/05.jpg",
+    "img/9214878a323b/06.jpg",
+    "img/9214878a323b/07.jpg",
+    "img/9214878a323b/08.jpg",
+    "img/9214878a323b/09.jpg",
+    "img/9214878a323b/10.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/9214878a323b/grundriss-01.gif"
+   ],
+   "rooms": 3,
+   "price": 672.13,
+   "cold": 471.13,
+   "size": 64.6,
+   "floor": 15,
+   "levels": 18,
+   "year": 1976,
+   "stars": 3,
+   "why": "64.6 m², zur Arbeit (Luftlinie) Kreuzberg ~5.6 km, Hohenschönhausen ~2.0 km, Kiez wenig los (22 Lokale/Läden), Park nah, 1,7 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 15. Etage, Baujahr 1976, Hochhaus (18 Etagen)",
+   "points": 64,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     4.8,
+     16
+    ],
+    "Lage": [
+     4.8,
+     8
+    ],
+    "Zentrum": [
+     6.2,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     8.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T15:46:04Z",
+   "coord": [
+    52.53449843,
+    13.48362898
+   ],
+   "requested": "unklar",
+   "confirm": "offen",
+   "requested_at": "2026-12-10T15:47:57Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-10T15:47:12Z",
+ "updated": "2026-12-10T15:49:23Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8271,7 +8364,7 @@
    "chars": 3494
   }
  ],
- "last_auto": "2026-12-10T15:47:12Z",
+ "last_auto": "2026-12-10T15:49:23Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
