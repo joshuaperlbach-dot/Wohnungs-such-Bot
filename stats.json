@@ -10,5 +10,6 @@
  "sent": 0,
  "unclear": 0,
  "summary_day": "2026-12-09",
- "mail_checked_at": "2026-12-10T02:03:32Z"
+ "mail_checked_at": "2026-12-10T02:05:19Z",
+ "alert_day_ibw_since": "2026-12-10T02:05:18Z"
 }
