@@ -8211,9 +8211,86 @@
    "confirm": "offen",
    "requested_at": "2026-12-10T15:47:57Z",
    "photos_kept": true
+  },
+  "ibw-25503": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01608-0501-0308",
+   "title": "1-Zimmer-Wohnung mit Balkon - ab sofort verfügbar",
+   "address": "Heckerdamm 233, 13627 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1796917985-llw0rvS9m3.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 1,
+   "price": 465.61,
+   "cold": 322.61,
+   "size": 37.99,
+   "floor": 6,
+   "levels": 8,
+   "year": 1963,
+   "stars": 2,
+   "why": "37.99 m², zur Arbeit (Luftlinie) Kreuzberg ~8.8 km, Hohenschönhausen ~13.7 km, Kiez wenig los (12 Lokale/Läden), Park nah, 1,0 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 6. Etage, Baujahr 1963",
+   "points": 52,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     7.9,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     3.0,
+     5
+    ],
+    "Größe": [
+     0.9,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-10T15:53:05Z",
+   "coord": [
+    52.53913524,
+    13.29881266
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-10T15:52:41Z",
+ "updated": "2026-12-10T15:54:49Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8278,7 +8355,7 @@
    "chars": 3494
   }
  ],
- "last_auto": "2026-12-10T15:52:41Z",
+ "last_auto": "2026-12-10T15:54:49Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
