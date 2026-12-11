@@ -5888,7 +5888,9 @@
    "plans": [
     "img/ee08061ed1dd/grundriss-01.gif"
    ],
-   "photos_kept": true
+   "photos_kept": true,
+   "reply": "einladung",
+   "reply_at": "2026-12-11T15:23:05Z"
   },
   "ibw-25446": {
    "source": "ibw",
@@ -7122,7 +7124,7 @@
     13.46398923
    ],
    "requested": "unklar",
-   "confirm": "offen",
+   "confirm": "abgelaufen",
    "requested_at": "2026-12-10T13:43:16Z",
    "photos_kept": true
   },
@@ -7821,16 +7823,10 @@
    ]
   }
  },
- "updated": "2026-12-11T15:22:13Z",
+ "updated": "2026-12-11T15:24:12Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-09T09:56:40Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 2393
-  },
   {
    "at": "2026-12-09T11:52:49Z",
    "kind": "eingang",
@@ -7884,9 +7880,15 @@
    "kind": "absage",
    "matched": true,
    "chars": 2911
+  },
+  {
+   "at": "2026-12-11T15:23:05Z",
+   "kind": "einladung",
+   "matched": true,
+   "chars": 4051
   }
  ],
- "last_auto": "2026-12-11T15:22:13Z",
+ "last_auto": "2026-12-11T15:24:12Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
