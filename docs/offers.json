@@ -7734,7 +7734,7 @@
    "online_since": "2026-12-11T07:36:03Z"
   }
  },
- "updated": "2026-12-11T13:04:09Z",
+ "updated": "2026-12-11T13:07:13Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7799,7 +7799,7 @@
    "chars": 2911
   }
  ],
- "last_auto": "2026-12-11T13:04:09Z",
+ "last_auto": "2026-12-11T13:07:13Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8981,96 +8981,6 @@
    "dream": 64,
    "why_not": [
     "1076 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25273": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F0373%2F00018",
-   "title": "*Gemütliche Wohnung sucht neue Mieter*",
-   "address": "Crellestraße 9QU, 10827 Berlin",
-   "bezirk": "Tempelhof-Schöneberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796389564-AutMrOzrO5.webp?q=80&w=900&fm=jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_0bbf8b8d-11b0-4dd5-9f9d-b63ed232049f.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_92393e19-761c-426e-a0fe-dc4bb576f8b9.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_333cca0b-bada-47b2-b984-20c00132e814.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_1746165d-733e-4300-a893-594d68b4bfc0.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_542e8202-e131-4ec7-bcf3-0cf527ef3e14.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_aaa4dd26-de84-486e-b309-dc40b438abc1.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_7fab66cc-cdca-40d8-9894-4dc99ab55380.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_afc295a8-3c65-4be7-9efb-7cdf62e36278.jpg"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_0373_GE_003_MO_00018_GR01_1001_0373_00018.jpg.jpg"
-   ],
-   "rooms": 2,
-   "price": 886.09,
-   "cold": 689.09,
-   "size": 65.69,
-   "floor": 3,
-   "levels": 5,
-   "year": 1889,
-   "stars": 3,
-   "why": "65.69 m², 3. Etage, Baujahr 1889",
-   "points": 58,
-   "parts": {
-    "Kosten": [
-     7.7,
-     20
-    ],
-    "Kiez": [
-     8.0,
-     16
-    ],
-    "Lage": [
-     4.0,
-     8
-    ],
-    "Zentrum": [
-     5.0,
-     10
-    ],
-    "ÖPNV": [
-     1.5,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     8.8,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-12-04T13:06:04.000000Z",
-   "coord": null,
-   "dream": 63,
-   "why_not": [
-    "Tempelhof-Schöneberg"
    ],
    "dream_checked": true
   }
