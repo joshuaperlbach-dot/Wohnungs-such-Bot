@@ -3441,85 +3441,6 @@
    "photos_kept": true,
    "photo_tries": 0
   },
-  "ibw-25265": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-26314-10.html?t=ibw",
-   "title": "Pärchenwohnung in gepflegter Anlage",
-   "address": "Odinstraße 12, 10318 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/f/a/csm_051a30bb41b8768a5dac9012685f590f_5c58fcce75.webp"
-   ],
-   "rooms": 2,
-   "price": 825.0,
-   "cold": 618.66,
-   "size": 57.39,
-   "floor": 2,
-   "levels": 3,
-   "year": 1933,
-   "stars": 2,
-   "why": "57.39 m², zur Arbeit (Luftlinie) Kreuzberg ~6.9 km, Hohenschönhausen ~6.8 km, Kiez wenig los (2 Lokale/Läden), Park nah, 3,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 2. Etage, Baujahr 1933",
-   "points": 59,
-   "parts": {
-    "Kosten": [
-     14.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     1.5,
-     8
-    ],
-    "Zentrum": [
-     2.4,
-     10
-    ],
-    "ÖPNV": [
-     1.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-04T11:49:06Z",
-   "coord": [
-    52.48934555,
-    13.51427779
-   ],
-   "photo_tries": 10
-  },
   "ibw-25267": {
    "source": "ibw",
    "company": "howoge",
@@ -7969,7 +7890,7 @@
    "online_since": "2026-12-11T07:36:03Z"
   }
  },
- "updated": "2026-12-11T11:47:25Z",
+ "updated": "2026-12-11T11:49:35Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8034,7 +7955,7 @@
    "chars": 2911
   }
  ],
- "last_auto": "2026-12-11T11:47:25Z",
+ "last_auto": "2026-12-11T11:49:35Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
