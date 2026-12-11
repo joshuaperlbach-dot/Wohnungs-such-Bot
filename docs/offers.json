@@ -3441,78 +3441,6 @@
    "photos_kept": true,
    "photo_tries": 0
   },
-  "ibw-25272": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F5140%2F00052",
-   "title": "Schöne Wohnung ab sofort Verfügbar!",
-   "address": "Karl-Marx-Straße 206H1,A3,2GL, 12055 Berlin",
-   "bezirk": "Neukölln",
-   "images": [],
-   "photos_checked": 9,
-   "rooms": 2,
-   "price": 544.0,
-   "cold": 445.0,
-   "size": 55.44,
-   "floor": 2,
-   "levels": 5,
-   "year": 1910,
-   "stars": 3,
-   "why": "55.44 m², 2. Etage, Baujahr 1910",
-   "points": 69,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     8.0,
-     16
-    ],
-    "Lage": [
-     4.0,
-     8
-    ],
-    "Zentrum": [
-     5.0,
-     10
-    ],
-    "ÖPNV": [
-     1.5,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     5.8,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-04T13:04:06Z",
-   "photo_tries": 10
-  },
   "ibw-25283": {
    "source": "ibw",
    "company": "gewobag",
@@ -7806,7 +7734,7 @@
    "online_since": "2026-12-11T07:36:03Z"
   }
  },
- "updated": "2026-12-11T13:02:05Z",
+ "updated": "2026-12-11T13:04:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7871,7 +7799,7 @@
    "chars": 2911
   }
  ],
- "last_auto": "2026-12-11T13:02:05Z",
+ "last_auto": "2026-12-11T13:04:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8233,94 +8161,6 @@
    "why_not": [
     "1893 € warm",
     "Tempelhof-Schöneberg"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25271": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01832-0101-0020",
-   "title": "Schöner Neubau mit Dachterrasse sucht Nachmieter*in zum 16.01.2027",
-   "address": "Kurfürstenstraße 55, 10785 Berlin",
-   "bezirk": "Mitte",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796389444-FfT9J8fcEg.webp?q=80&w=900&fm=jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01832-0101-0020/gewobag_18efc393-9974-4379-85d9-4a366be267f0.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01832-0101-0020/gewobag_import_2019-07-02_01_0100-01832-bild1-hausansicht.jpg.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01832-0101-0020/gewobag_import_2019-07-02_01_0100-01832-bild2-hausansicht.jpg.jpg"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-01832-0101-0020/gewobag_fa8ce772-03d9-4664-846b-a259578be8ef.gif"
-   ],
-   "rooms": 2,
-   "price": 1103.29,
-   "cold": 862.29,
-   "size": 47.28,
-   "floor": 6,
-   "levels": 6,
-   "year": 2018,
-   "stars": 3,
-   "why": "47.28 m², zur Arbeit (Luftlinie) Kreuzberg ~4.1 km, Hohenschönhausen ~11.1 km, Kiez mittel (155 Lokale/Läden), innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 6. Etage, Baujahr 2018",
-   "points": 61,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     11.5,
-     16
-    ],
-    "Lage": [
-     3.5,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     2.1,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     3.5,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-04T13:04:05.000000Z",
-   "coord": [
-    52.50167855,
-    13.35618514
-   ],
-   "dream": 76,
-   "why_not": [
-    "1103 € warm"
    ],
    "dream_checked": true
   },
