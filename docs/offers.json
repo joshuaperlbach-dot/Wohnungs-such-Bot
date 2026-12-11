@@ -7636,9 +7636,92 @@
     52.48011305,
     13.48159905
    ]
+  },
+  "ibw-25528": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20778-183.html?t=ibw",
+   "title": "1-Zimmer-Wohnung (ohne WBS)",
+   "address": "Genslerstraße 17D, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/c/8/csm_c02d15a03f82c68e72d563cb124b19f9_64cb53ebdd.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/5/d/csm_affb1e0574b093c539c6f9c212187b9a_9c593121f5.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/2/8/csm_5e214e0dc0c0f61a5830fca6138c7c15_7762761603.webp"
+   ],
+   "rooms": 1,
+   "price": 763.11,
+   "cold": 600.0,
+   "size": 40.0,
+   "floor": 5,
+   "levels": 6,
+   "year": 2019,
+   "stars": 3,
+   "why": "40 m², zur Arbeit (Luftlinie) Kreuzberg ~6.8 km, Hohenschönhausen ~1.2 km, Kiez wenig los (31 Lokale/Läden), Park nah, 2,8 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 5. Etage, Baujahr 2019",
+   "points": 60,
+   "parts": {
+    "Kosten": [
+     19.0,
+     20
+    ],
+    "Kiez": [
+     6.2,
+     16
+    ],
+    "Lage": [
+     3.8,
+     8
+    ],
+    "Zentrum": [
+     3.7,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     1.4,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-11T17:16:07Z",
+   "coord": [
+    52.53968866,
+    13.49823341
+   ]
   }
  },
- "updated": "2026-12-11T17:16:00Z",
+ "updated": "2026-12-11T17:18:01Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7703,7 +7786,7 @@
    "chars": 4409
   }
  ],
- "last_auto": "2026-12-11T17:16:00Z",
+ "last_auto": "2026-12-11T17:18:01Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
