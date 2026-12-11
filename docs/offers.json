@@ -3525,94 +3525,6 @@
    "photos_kept": true,
    "photo_tries": 0
   },
-  "ibw-25241": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-63818-0062-0905.html",
-   "title": "Wald- und Wassernähe",
-   "address": "Müggelschlößchenweg 36, 12559 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_3551cf32-ad05-46f0-b415-13644a696009.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_7bde2ffa-7a84-4f1f-90af-74de790e4f8b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_5b582a91-1f40-4477-a52e-91bb3f58d8c6.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_b5ddabf5-12e8-4945-bfb2-bfc7382c29cb.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_2455df0a-c329-40a7-9ace-85b1197a3d62.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_69b154f2-2971-4a39-888a-a7976dcbfe59.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_ce5a0fb0-fdad-4996-975f-7cbf68b68ece.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7177-degewo_54efa40f-fce6-4ccd-b395-e236a0de11b9.jpg"
-   ],
-   "rooms": 2,
-   "price": 512.93,
-   "cold": 346.08,
-   "size": 46.61,
-   "floor": 9,
-   "levels": 21,
-   "year": 1982,
-   "stars": 2,
-   "why": "46.61 m², zur Arbeit (Luftlinie) Kreuzberg ~14.3 km, Hohenschönhausen ~13.9 km, Kiez wenig los (8 Lokale/Läden), Park nah, 10,4 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 9. Etage, Baujahr 1982, Hochhaus (21 Etagen)",
-   "points": 42,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     0.0,
-     5
-    ],
-    "Größe": [
-     3.3,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-04T07:22:05Z",
-   "coord": [
-    52.44134524,
-    13.60038615
-   ],
-   "photo_tries": 0,
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/e/csm_7177-degewo_1fff9988-09fc-4f99-99ad-9e006b7c819c_5267c3667b.jpg"
-   ]
-  },
   "ibw-25242": {
    "source": "ibw",
    "company": "degewo",
@@ -8483,7 +8395,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-11T07:22:00Z",
+ "updated": "2026-12-11T07:23:57Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8548,7 +8460,7 @@
    "chars": 2911
   }
  ],
- "last_auto": "2026-12-11T07:22:00Z",
+ "last_auto": "2026-12-11T07:23:57Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
