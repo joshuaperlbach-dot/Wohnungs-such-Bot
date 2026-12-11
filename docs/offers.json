@@ -7638,7 +7638,7 @@
    ]
   }
  },
- "updated": "2026-12-11T16:08:55Z",
+ "updated": "2026-12-11T16:11:03Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7703,7 +7703,7 @@
    "chars": 4409
   }
  ],
- "last_auto": "2026-12-11T16:08:55Z",
+ "last_auto": "2026-12-11T16:11:03Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8794,6 +8794,91 @@
    "dream": 64,
    "why_not": [
     "1076 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25525": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01122-0101-0019",
+   "title": "Pärchenwohnung im Neubau zwei Monate mietfreie Grundmiete",
+   "address": "Groenerstraße 3, 13585 Berlin",
+   "bezirk": "Spandau",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797005285-SFR9Wuzoks.webp?q=80&w=900&fm=jpg"
+   ],
+   "photos_checked": null,
+   "plans": null,
+   "rooms": 2,
+   "price": 1463.13,
+   "cold": 1216.45,
+   "size": 64.67,
+   "floor": 4,
+   "levels": 5,
+   "year": 2024,
+   "stars": 2,
+   "why": "64.67 m², zur Arbeit (Luftlinie) Kreuzberg ~15.1 km, Hohenschönhausen ~20.2 km, Kiez mittel (82 Lokale/Läden), Park nah, 6,2 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 4. Etage, Baujahr 2024",
+   "points": 50,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     10.4,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     8.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-11T16:08:05.000000Z",
+   "request_url": null,
+   "coord": [
+    52.54199977,
+    13.20142979
+   ],
+   "dream": 63,
+   "why_not": [
+    "1463 € warm",
+    "Spandau"
    ],
    "dream_checked": true
   }
