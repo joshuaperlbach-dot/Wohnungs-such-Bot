@@ -8135,7 +8135,7 @@
    "online_since": "2026-12-11T07:36:03Z"
   }
  },
- "updated": "2026-12-11T10:54:22Z",
+ "updated": "2026-12-11T10:56:27Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8200,7 +8200,7 @@
    "chars": 2911
   }
  ],
- "last_auto": "2026-12-11T10:54:22Z",
+ "last_auto": "2026-12-11T10:56:27Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
