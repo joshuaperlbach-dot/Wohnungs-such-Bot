@@ -5174,7 +5174,6 @@
     13.44073919
    ],
    "requested": "unklar",
-   "confirm": "abgelaufen",
    "requested_at": "2026-12-08T20:46:37Z",
    "photos_kept": true
   },
@@ -5261,7 +5260,6 @@
    "photo_tries": 0,
    "requested": "unklar",
    "requested_at": "2026-12-08T20:52:15Z",
-   "confirm": "abgelaufen",
    "photos_checked": 9,
    "plans": [
     "img/2e5b8327e863/grundriss-01.gif"
@@ -5347,7 +5345,6 @@
    "photo_tries": 0,
    "requested": "unklar",
    "requested_at": "2026-12-08T20:55:50Z",
-   "confirm": "abgelaufen",
    "photos_checked": 9,
    "plans": [
     "img/aff6a2243001/grundriss-01.gif"
@@ -5608,7 +5605,6 @@
     13.44381654
    ],
    "requested": "unklar",
-   "confirm": "abgelaufen",
    "requested_at": "2026-12-09T09:56:14Z",
    "photos_kept": true,
    "reply": "absage",
@@ -5881,16 +5877,16 @@
     13.48987126
    ],
    "photo_tries": 0,
-   "requested": "unklar",
+   "requested": "gesendet",
    "requested_at": "2026-12-09T11:52:24Z",
-   "confirm": "abgelaufen",
    "photos_checked": 9,
    "plans": [
     "img/ee08061ed1dd/grundriss-01.gif"
    ],
    "photos_kept": true,
    "reply": "einladung",
-   "reply_at": "2026-12-11T15:23:05Z"
+   "reply_at": "2026-12-11T15:23:05Z",
+   "termin": "2026-12-15T09:00:00Z"
   },
   "ibw-25446": {
    "source": "ibw",
@@ -6412,7 +6408,6 @@
     13.48546763
    ],
    "requested": "unklar",
-   "confirm": "abgelaufen",
    "requested_at": "2026-12-09T15:09:20Z",
    "photos_kept": true
   },
@@ -7124,7 +7119,6 @@
     13.46398923
    ],
    "requested": "unklar",
-   "confirm": "abgelaufen",
    "requested_at": "2026-12-10T13:43:16Z",
    "photos_kept": true
   },
@@ -7304,7 +7298,6 @@
     13.48362898
    ],
    "requested": "unklar",
-   "confirm": "offen",
    "requested_at": "2026-12-10T15:47:57Z",
    "photos_kept": true
   },
@@ -7480,7 +7473,6 @@
     13.30355733
    ],
    "requested": "unklar",
-   "confirm": "offen",
    "requested_at": "2026-12-10T16:06:34Z",
    "photos_kept": true
   },
@@ -7567,7 +7559,6 @@
    "photo_tries": 0,
    "requested": "unklar",
    "requested_at": "2026-12-10T16:36:42Z",
-   "confirm": "offen",
    "photos_checked": 9,
    "plans": [
     "img/110be5b90b4d/grundriss-01.gif"
@@ -7823,7 +7814,7 @@
    ]
   }
  },
- "updated": "2026-12-11T15:30:05Z",
+ "updated": "2026-12-11T15:32:20Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7888,7 +7879,7 @@
    "chars": 4409
   }
  ],
- "last_auto": "2026-12-11T15:30:05Z",
+ "last_auto": "2026-12-11T15:32:20Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8985,5 +8976,6 @@
  },
  "fix_duncker_photos": 1,
  "fix_joachimsthaler": 1,
- "fix_cauerstr": 1
+ "fix_cauerstr": 1,
+ "fix_leege": 1
 }
