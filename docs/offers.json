@@ -1,89 +1,5 @@
 {
  "offers": {
-  "ibw-24260": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1950-33551-23.html?t=ibw",
-   "title": "2 Zimmerwohnung für Pärchen",
-   "address": "Mellenseestraße 42, 10319 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/528dbdf05736/02.jpg",
-    "img/528dbdf05736/03.webp",
-    "img/528dbdf05736/04.webp",
-    "img/528dbdf05736/05.webp",
-    "img/528dbdf05736/06.webp",
-    "img/528dbdf05736/07.webp",
-    "img/528dbdf05736/08.webp"
-   ],
-   "photos_checked": 9,
-   "rooms": 2,
-   "price": 728.96,
-   "cold": 542.08,
-   "size": 62.38,
-   "floor": 8,
-   "levels": 10,
-   "year": 1971,
-   "stars": 3,
-   "why": "62.38 m², ~7.1 km zur Arbeit (Luftlinie), Kiez wenig los (24 Lokale/Läden), Park nah, Ringbahn weit, Balkon/Terrasse, Aufzug, 8. Etage, Baujahr 1971, Hochhaus (10 Etagen)",
-   "points": 58,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     5.1,
-     16
-    ],
-    "Lage": [
-     1.5,
-     10
-    ],
-    "Ringbahn": [
-     0.0,
-     6
-    ],
-    "ÖPNV": [
-     2.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.9,
-     9
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     7.8,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     6.0,
-     6
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-11T11:27:05Z",
-   "requested": "gesendet",
-   "confirm": "bestaetigt",
-   "requested_at": "2026-11-11T11:28:22Z",
-   "photos_kept": true,
-   "photo_tries": 12
-  },
   "ibw-24318": {
    "source": "ibw",
    "company": "degewo",
@@ -8135,7 +8051,7 @@
    "online_since": "2026-12-11T07:36:03Z"
   }
  },
- "updated": "2026-12-11T11:26:34Z",
+ "updated": "2026-12-11T11:29:32Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8200,7 +8116,7 @@
    "chars": 2911
   }
  ],
- "last_auto": "2026-12-11T11:26:34Z",
+ "last_auto": "2026-12-11T11:29:32Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
