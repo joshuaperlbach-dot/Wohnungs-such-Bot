@@ -7732,9 +7732,181 @@
     ]
    },
    "online_since": "2026-12-11T07:36:03Z"
+  },
+  "ibw-25523": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F7255%2F00004",
+   "title": "Orionstr. 29, EG LI",
+   "address": "Orionstraße 29, 12435 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_7255_AA02_1001_7255.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_7255_AA01_1001_7255.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_fe4b9707-2ad7-462e-badf-21179e65feae.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_4f885280-53d1-4fee-a348-7e4f6d5de99a.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_4ce95fa2-dd0c-44b2-98c2-4ce5c8f5777c.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_6cef47e5-faee-4522-b48f-08327b52e669.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_a88b4bce-1a3b-4a0e-aa27-20c0dce67c79.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_0aa89b3d-fcf1-4a4b-b29f-7c76c6125090.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_7255_GE_001_MO_00004_GR01_1001_7255_00004.jpg.jpg"
+   ],
+   "rooms": 1,
+   "price": 286.37,
+   "cold": 158.37,
+   "size": 21.91,
+   "floor": 0,
+   "levels": 4,
+   "year": 1960,
+   "stars": 2,
+   "why": "21.91 m², zur Arbeit (Luftlinie) Kreuzberg ~5.2 km, Hohenschönhausen ~7.8 km, Kiez wenig los (6 Lokale/Läden), Park nah, 1,6 km außerhalb S-Bahn-Ring, EG, Baujahr 1960",
+   "points": 48,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     2.6,
+     8
+    ],
+    "Zentrum": [
+     6.5,
+     10
+    ],
+    "ÖPNV": [
+     2.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-11T13:08:06Z",
+   "coord": [
+    52.48044975,
+    13.48119693
+   ]
+  },
+  "ibw-25522": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F7255%2F00115",
+   "title": "Orionstr. 37, 2.G LI",
+   "address": "Orionstraße 37, 12435 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_7255_AA02_1001_7255.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_7255_AA01_1001_7255.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_6297dd10-c72b-434f-ac08-23df7c8c076f.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_c4256902-ffd3-41e6-9475-46cb6df193bf.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_7b078d2a-5744-4c5a-a3a2-e91ecea86859.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_f0b23781-6869-482f-9c01-6fa120966781.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_7255_GE_004_MO_00115_GR01_1001_7255_00115.jpg.jpg"
+   ],
+   "rooms": 1,
+   "price": 313.23,
+   "cold": 194.23,
+   "size": 22.69,
+   "floor": 2,
+   "levels": 4,
+   "year": 1960,
+   "stars": 2,
+   "why": "22.69 m², zur Arbeit (Luftlinie) Kreuzberg ~5.2 km, Hohenschönhausen ~7.9 km, Kiez wenig los (6 Lokale/Läden), Park nah, 1,6 km außerhalb S-Bahn-Ring, 2. Etage, Baujahr 1960",
+   "points": 48,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     2.5,
+     8
+    ],
+    "Zentrum": [
+     6.4,
+     10
+    ],
+    "ÖPNV": [
+     2.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-11T13:06:06Z",
+   "coord": [
+    52.48011305,
+    13.48159905
+   ]
   }
  },
- "updated": "2026-12-11T13:07:13Z",
+ "updated": "2026-12-11T13:10:33Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7799,7 +7971,7 @@
    "chars": 2911
   }
  ],
- "last_auto": "2026-12-11T13:07:13Z",
+ "last_auto": "2026-12-11T13:10:33Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
