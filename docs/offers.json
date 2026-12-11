@@ -8305,9 +8305,85 @@
     "img/110be5b90b4d/grundriss-01.gif"
    ],
    "photos_kept": true
+  },
+  "ibw-25508": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1140-00610-0168-0402.html",
+   "title": "Klein aber fein!",
+   "address": "Parchimer Allee 40/42, 12359 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7360-degewo_7875fc2f-c32c-468b-96ae-ce32e5f2b55c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7360-degewo_1b312085-5a28-4426-9c1a-ea5035997432.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7360-degewo_bc98646e-e763-4e9c-8a22-daba6bc044b1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7360-degewo_ba52f62b-4723-4921-b81d-a3113f08a6a2.jpg"
+   ],
+   "photos_checked": 9,
+   "rooms": 1,
+   "price": 440.23,
+   "cold": 346.15,
+   "size": 32.11,
+   "floor": 4,
+   "levels": 5,
+   "year": 1952,
+   "stars": 2,
+   "why": "32.11 m², 4. Etage, Baujahr 1952",
+   "points": 52,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     8.0,
+     16
+    ],
+    "Lage": [
+     4.0,
+     8
+    ],
+    "Zentrum": [
+     5.0,
+     10
+    ],
+    "ÖPNV": [
+     1.5,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-11T07:36:03Z"
   }
  },
- "updated": "2026-12-11T07:36:19Z",
+ "updated": "2026-12-11T07:38:26Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8372,7 +8448,7 @@
    "chars": 2911
   }
  ],
- "last_auto": "2026-12-11T07:36:19Z",
+ "last_auto": "2026-12-11T07:38:26Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
