@@ -199,7 +199,7 @@ def expire_confirmations(store, now):
     damit eine spätere Bestätigungsmail nicht dem falschen Angebot zugeordnet wird."""
     for o in store["offers"].values():
         since = offers.parse_time(o.get("requested_at"))
-        if o.get("confirm") == "offen" and since and now - since > CONFIRM_VALID:
+        if o.get("confirm") == "offen" and since and now - since > CONFIRM_VALID and o.get("company", "howoge") == "howoge":
             o["confirm"] = "abgelaufen"
 
 
@@ -471,6 +471,18 @@ def main():
         store["fix_selbstauskunft"] = 1
         offers.save(store, now)
     if promote_requested_dream(store):
+        offers.save(store, now)
+    if store.get("fix_leege") != 1:
+        # 11.12.2026: Einladung Große-Leege-Straße 75, Besichtigung Di 15.12. 10 Uhr (Josh, Mail kommt noch).
+        # Außerdem: "confirm" (HOWOGE-Bestätigungslink) war auch bei anderen Gesellschaften gesetzt und lief ab,
+        # dann stand die Anfrage fälschlich unter "Nicht bekommen"
+        for o in store["offers"].values():
+            if o.get("company") != "howoge" and o.get("confirm") in ("offen", "abgelaufen"):
+                o.pop("confirm")
+            if str(o.get("address", "")).startswith("Große-Leege-Straße 75"):
+                o.update(requested="gesendet", reply="einladung", termin=o.get("termin") or "2026-12-15T09:00:00Z")
+                o.setdefault("reply_at", "2026-12-11T12:00:00Z")
+        store["fix_leege"] = 1
         offers.save(store, now)
     if store.get("fix_cauerstr") != 1:
         # 7.12.2026: degewo-Eingang zur Cauerstraße 15 wurde als Einladung gewertet: zurücknehmen

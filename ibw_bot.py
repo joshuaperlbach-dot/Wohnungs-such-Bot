@@ -465,7 +465,9 @@ def retry_requests(store, person, send, now, skip=()):
         retry[key] += 1
         status, info = SENDERS[o["company"]](o, person, send)
         if status in offers.REQUESTED:
-            o.update(requested=status, requested_at=offers.iso(now), confirm="offen")
+            o.update(requested=status, requested_at=offers.iso(now))
+            if o.get("company") == "howoge":  # nur die HOWOGE schickt einen Bestätigungslink per Mail
+                o["confirm"] = "offen"
             wbm_bot.notify(f"Anfrage nachgeholt: {o.get('address', '')}\nAnfrage: {status} ({info})\n{o.get('url', '')}")
             del retry[key]
         elif retry[key] >= REQUEST_RETRIES or info not in NOT_YET:
@@ -594,7 +596,9 @@ def main():
             if len(old.get("images") or []) > len(entry["images"]):  # Seite gerade nicht erreichbar
                 entry["images"] = old["images"]
             if request and request[0] in offers.REQUESTED:
-                entry.update(requested=request[0], confirm="offen")  # wartet auf den Link per Mail
+                entry.update(requested=request[0])
+                if l["company"] == "howoge":  # nur die HOWOGE schickt einen Bestätigungslink per Mail
+                    entry["confirm"] = "offen"
             offers.add(store, f"ibw-{l['id']}", entry, now)
         if fresh and r.stars >= MIN_STARS:
             hits.append((r.stars, l, r[0], r[1], request))

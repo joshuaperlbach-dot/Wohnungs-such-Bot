@@ -588,7 +588,9 @@ function renderDream(list) {
 function isMine(key, o) {
   return o.requested === "gesendet" || o.requested === "unklar" || !!marks[key] || !!o.reply;
 }
-function isLost(o) { return o.reply === "absage" || o.confirm === "abgelaufen"; }
+function isLost(o) {   // abgelaufener HOWOGE-Bestätigungslink zählt nicht, wenn danach doch eine Antwort kam
+  return o.reply === "absage" || (o.confirm === "abgelaufen" && !o.reply && !o.termin);
+}
 // Wohl nichts geworden: Die HOWOGE lädt meist nach 1–3 Tagen ein, sonst nie; eine Einladung ohne gebuchten
 // Termin verfällt nach 24 Stunden; sonst (WBM-Los, degewo, Gewobag ...) nach zwei Wochen ohne Nachricht.
 function quietReason(o) {
@@ -613,7 +615,11 @@ function renderMine(list) {
   const when = o => new Date(o.reply_at || o.requested_at || o.online_since).getTime() || 0;
   const gone = mine.filter(([k]) => dropped[k]);
   const live = mine.filter(([k]) => !dropped[k]);
-  const open = live.filter(([, o]) => !isLost(o) && !isQuiet(o)).sort(([, a], [, b]) => when(b) - when(a));
+  // Besichtigungen und Einladungen ganz oben, die nächste Besichtigung zuerst
+  const soon = o => o.termin && new Date(o.termin).getTime() > Date.now() - 6 * 3600e3;
+  const rank = o => soon(o) ? 0 : o.reply === "einladung" ? 1 : 2;
+  const open = live.filter(([, o]) => !isLost(o) && !isQuiet(o)).sort(([, a], [, b]) =>
+    rank(a) - rank(b) || (rank(a) === 0 ? new Date(a.termin) - new Date(b.termin) : when(b) - when(a)));
   const quiet = live.filter(([, o]) => isQuiet(o)).sort(([, a], [, b]) => when(b) - when(a));
   const lost = live.filter(([, o]) => isLost(o)).sort(([, a], [, b]) => when(b) - when(a));
   document.getElementById("count").textContent = `(${open.length})`;
