@@ -3525,85 +3525,6 @@
    "photos_kept": true,
    "photo_tries": 0
   },
-  "ibw-25246": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12696-25.html?t=ibw",
-   "title": "Wohnung mit Dusche",
-   "address": "Egon-Erwin-Kisch-Straße 41, 13059 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/8/7/csm_74e38787399f126a2473db76d9e3aa83_f958373b12.webp"
-   ],
-   "rooms": 3,
-   "price": 737.29,
-   "cold": 470.77,
-   "size": 69.93,
-   "floor": 1,
-   "levels": 6,
-   "year": 1986,
-   "stars": 2,
-   "why": "69.93 m², zur Arbeit (Luftlinie) Kreuzberg ~9.7 km, Hohenschönhausen ~2.6 km, Kiez wenig los (25 Lokale/Läden), Park nah, 5,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1986",
-   "points": 62,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     5.3,
-     16
-    ],
-    "Lage": [
-     2.4,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-04T09:03:09Z",
-   "coord": [
-    52.57288142,
-    13.50679173
-   ],
-   "photo_tries": 10
-  },
   "ibw-25247": {
    "source": "ibw",
    "company": "howoge",
@@ -8383,7 +8304,7 @@
    "online_since": "2026-12-11T07:36:03Z"
   }
  },
- "updated": "2026-12-11T09:02:37Z",
+ "updated": "2026-12-11T09:04:35Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8448,7 +8369,7 @@
    "chars": 2911
   }
  ],
- "last_auto": "2026-12-11T09:02:37Z",
+ "last_auto": "2026-12-11T09:04:35Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
