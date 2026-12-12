@@ -1,97 +1,5 @@
 {
  "offers": {
-  "ibw-24318": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1140-00635-0104-0101.html",
-   "title": "Wohnen an der U7!",
-   "address": "Bruno-Taut-Ring 15B, 12359 Berlin",
-   "bezirk": "Neukölln",
-   "images": [
-    "img/30f01a07ba46/01.jpg",
-    "img/30f01a07ba46/02.jpg",
-    "img/30f01a07ba46/03.jpg",
-    "img/30f01a07ba46/04.jpg",
-    "img/30f01a07ba46/05.jpg",
-    "img/30f01a07ba46/06.jpg",
-    "img/30f01a07ba46/07.jpg",
-    "img/30f01a07ba46/08.jpg",
-    "img/30f01a07ba46/09.jpg",
-    "img/30f01a07ba46/10.webp"
-   ],
-   "photos_checked": 9,
-   "rooms": 2,
-   "price": 612.65,
-   "cold": 481.15,
-   "size": 56.44,
-   "floor": 1,
-   "levels": 4,
-   "year": 1958,
-   "stars": 3,
-   "why": "56.44 m², ~7.7 km zur Arbeit (Luftlinie), Kiez wenig los (27 Lokale/Läden), Park nah, Ringbahn weit, Balkon/Terrasse, Garten, 1. Etage, Baujahr 1958",
-   "points": 63,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     5.6,
-     16
-    ],
-    "Lage": [
-     0.4,
-     10
-    ],
-    "Ringbahn": [
-     0.0,
-     6
-    ],
-    "ÖPNV": [
-     2.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     3.6,
-     9
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.1,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     6.0,
-     6
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-12T08:12:06Z",
-   "requested": "gesendet",
-   "requested_at": "2026-11-12T16:54:25Z",
-   "confirm": "formular",
-   "photos_kept": true,
-   "photo_tries": 0,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/6/0/csm_6214-degewo_afa9cf62-8b5a-44f7-87da-ce416e0dfea7_46da9cc6a3.jpg"
-   ],
-   "reply": "absage",
-   "reply_at": "2026-11-23T11:23:26Z"
-  },
   "ibw-24364": {
    "source": "ibw",
    "company": "gewobag",
@@ -8191,7 +8099,7 @@
    ]
   }
  },
- "updated": "2026-12-12T08:10:47Z",
+ "updated": "2026-12-12T08:12:47Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8256,7 +8164,7 @@
    "chars": 3650
   }
  ],
- "last_auto": "2026-12-12T08:10:47Z",
+ "last_auto": "2026-12-12T08:12:47Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
