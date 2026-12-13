@@ -1,98 +1,5 @@
 {
  "offers": {
-  "ibw-24377": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12345-39.html?t=ibw",
-   "title": "2-Zimmer-Wohnung ohne WBS in Neu-Hohenschönhausen",
-   "address": "Zingster Straße 21, 13051 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/b95eae6e4779/02.jpg",
-    "img/b95eae6e4779/03.webp",
-    "img/b95eae6e4779/04.webp",
-    "img/b95eae6e4779/05.webp",
-    "img/b95eae6e4779/06.webp"
-   ],
-   "photos_checked": 9,
-   "rooms": 2,
-   "price": 687.57,
-   "cold": 440.88,
-   "size": 64.23,
-   "floor": 6,
-   "levels": 19,
-   "year": 1987,
-   "stars": 3,
-   "why": "64.23 m², ~9.2 km zur Arbeit (Luftlinie), Kiez mittel (136 Lokale/Läden), Park nah, Ringbahn weit, Aufzug, 6. Etage, Baujahr 1987, Hochhaus (19 Etagen)",
-   "points": 57,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     12.6,
-     16
-    ],
-    "Lage": [
-     0.0,
-     10
-    ],
-    "Ringbahn": [
-     0.0,
-     6
-    ],
-    "ÖPNV": [
-     2.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.9,
-     9
-    ],
-    "Hochhaus": [
-     0.0,
-     5
-    ],
-    "Größe": [
-     8.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     6
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-13T10:20:10Z",
-   "requested": "gesendet",
-   "confirm": "bestaetigt",
-   "requested_at": "2026-11-13T10:20:33Z",
-   "reply": "absage",
-   "reply_at": "2026-11-30T00:40:40Z",
-   "photos_kept": true,
-   "photo_tries": 12,
-   "mails": [
-    {
-     "id": "383ea7672e9cca68",
-     "at": "2026-11-30T00:31:39Z",
-     "from": "easysquare.com",
-     "kind": "absage",
-     "box": "zXO2/p91wYJIX8ADwpOI8Ax/Bb+E9zkKCFk8L69EOcId4uFWlQ2wzYDRBXXTFrSJGp37+gaVGXvYpRP2oylEX1m5NU0Ps7N6jhmk/rQOgsNP0qUZanPIhOwlwm/ZB1QqTnxcNJJArj4EQnxG7OAYJ5TOaabPMtiN5pKnqKQ2RcJJnApB9nHKw7fOsdm1Z3HiCSqRGGkSf9PwzuHTcs1aGqkNZLtOs2XZGwuyEIyyAxzWfb0xtQnSUmtzEftOJ1M26YEWzCJwsC9JZ9E2R7yh7MSpzvCeVyooMxiXCDKAEEimJJBtFNGwB0CZgyxouWtv/GgYnGCp3Wv0+HVFTLyTlc+InQEhfyrh0QvR7LrWO2/SGNi0Didb0BVql6OBzRLPCSpz14e+vipTcSQlqO+ZPwYYGsP+ZqtKjdSOQAP+PeK0lKNaRUg9uKV+wJbm4EHtzS4aDKKjvOnO+r10eZlni7NwZAVFeqgVDNnEBYm4ZFr8Ic2GkT57b9CL5r50p0b7xl1HhzHAGrZ3wF/NFfsSfh7vP36NO+jEE46AAD7enlXfvy2gebGwjZLChzWwTATcym+SyiIdpe2UsH3X+GoimW+tZSHk8j7cb0U9eofvPkw="
-    }
-   ]
-  },
   "ibw-24429": {
    "source": "ibw",
    "company": "degewo",
@@ -8011,7 +7918,7 @@
    ]
   }
  },
- "updated": "2026-12-13T10:19:38Z",
+ "updated": "2026-12-13T10:21:28Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8076,7 +7983,7 @@
    "chars": 404
   }
  ],
- "last_auto": "2026-12-13T10:19:38Z",
+ "last_auto": "2026-12-13T10:21:28Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
