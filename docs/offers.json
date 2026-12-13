@@ -1,100 +1,5 @@
 {
  "offers": {
-  "ibw-24364": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02520-0905-0617",
-   "title": "Grün gelegene Wohnung mit Balkon in Alt-Hohenschönhausen neu zu vermieten",
-   "address": "Strausberger Straße 12E, 13055 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/40078c97a123/01.jpg",
-    "img/40078c97a123/02.jpg",
-    "img/40078c97a123/03.jpg",
-    "img/40078c97a123/04.jpg",
-    "img/40078c97a123/05.jpg",
-    "img/40078c97a123/06.jpg",
-    "img/40078c97a123/07.jpg",
-    "img/40078c97a123/08.jpg",
-    "img/40078c97a123/09.jpg",
-    "img/40078c97a123/10.jpg",
-    "img/40078c97a123/11.jpg",
-    "img/40078c97a123/12.jpg",
-    "img/40078c97a123/13.jpg"
-   ],
-   "photos_checked": 9,
-   "rooms": 1.5,
-   "price": 628.06,
-   "cold": 430.06,
-   "size": 48.03,
-   "floor": 2,
-   "levels": 4,
-   "year": 1933,
-   "stars": 3,
-   "why": "48.03 m², ~6.7 km zur Arbeit (Luftlinie), Kiez wenig los (28 Lokale/Läden), Park nah, Ringbahn weit, Balkon/Terrasse, 2. Etage, Baujahr 1933",
-   "points": 63,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     5.8,
-     16
-    ],
-    "Lage": [
-     2.1,
-     10
-    ],
-    "Ringbahn": [
-     0.0,
-     6
-    ],
-    "ÖPNV": [
-     1.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     9.0,
-     9
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     3.7,
-     10
-    ],
-    "Zimmer": [
-     5.2,
-     7
-    ],
-    "Außenbereich": [
-     6.0,
-     6
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-13T07:40:05Z",
-   "requested": "gesendet",
-   "requested_at": "2026-11-13T10:12:40Z",
-   "via": "mail",
-   "photos_kept": true,
-   "reply": "absage",
-   "reply_at": "2026-11-18T15:59:34Z",
-   "photo_tries": 11,
-   "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/0100-02520-0905-0617/gewobag_1a7ac2b0-b10e-453e-b533-cd5985eacc43.gif"
-   ]
-  },
   "ibw-24377": {
    "source": "ibw",
    "company": "howoge",
@@ -8106,7 +8011,7 @@
    ]
   }
  },
- "updated": "2026-12-13T07:39:31Z",
+ "updated": "2026-12-13T07:41:49Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8171,7 +8076,7 @@
    "chars": 404
   }
  ],
- "last_auto": "2026-12-13T07:39:31Z",
+ "last_auto": "2026-12-13T07:41:49Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
