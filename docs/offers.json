@@ -7932,7 +7932,10 @@
    "address": "Erich-Weinert-Straße 34, 10439 Berlin",
    "bezirk": "Pankow",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797239525-GYZNIGWvFx.webp?q=80&w=900&fm=jpg"
+    "img/9511ad375b15/01.jpg",
+    "img/9511ad375b15/02.jpg",
+    "img/9511ad375b15/03.jpg",
+    "img/9511ad375b15/04.jpg"
    ],
    "rooms": 2.5,
    "price": 766.17,
@@ -7999,10 +8002,17 @@
     52.5508759,
     13.419176
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "requested": "unklar",
+   "requested_at": "2026-12-14T09:16:24Z",
+   "photos_checked": 9,
+   "plans": [
+    "img/9511ad375b15/grundriss-01.gif"
+   ],
+   "photos_kept": true
   }
  },
- "updated": "2026-12-14T09:15:26Z",
+ "updated": "2026-12-14T09:18:14Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8067,7 +8077,7 @@
    "chars": 2979
   }
  ],
- "last_auto": "2026-12-14T09:15:26Z",
+ "last_auto": "2026-12-14T09:18:14Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9342,8 +9352,5 @@
  "fix_joachimsthaler": 1,
  "fix_cauerstr": 1,
  "fix_leege": 1,
- "mail_texts": 1,
- "request_retry": {
-  "ibw-25537": 0
- }
+ "mail_texts": 1
 }
