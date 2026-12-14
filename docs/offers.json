@@ -8095,9 +8095,95 @@
     52.43373278,
     13.55301779
    ]
+  },
+  "ibw-25548": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1140-00667-0294-1404.html",
+   "title": "1 Zimmer in der Gropiusstadt",
+   "address": "Joachim-Gottschalk-Weg 14, 12353 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_a6dc060d-7eb1-4c9b-a65c-ca3b45cbaf31.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/d/csm_7368-degewo_5d0ef65e-88d2-45fe-ac84-00a6fedd9ca4_fbda63894e.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_663349bd-bd65-49a5-93be-a934785693fa.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_4700ccb9-b079-4c25-ab16-15a9f99fed09.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_b6a91ca2-ba45-491b-917d-80bcc7400348.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_112cd78b-a60e-4f39-9093-b7aebf1a19e0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_ffa59eab-b615-40a3-9fc3-92eac54f5a75.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/2/csm_7368-degewo_007b2228-5f80-4ebd-8279-382cb868fe7b_a0416d3506.jpg"
+   ],
+   "rooms": 1,
+   "price": 554.29,
+   "cold": 384.8,
+   "size": 45.08,
+   "floor": 14,
+   "levels": 18,
+   "year": 1969,
+   "stars": 2,
+   "why": "45.08 m², zur Arbeit (Luftlinie) Kreuzberg ~10.1 km, Hohenschönhausen ~14.3 km, Kiez wenig los (27 Lokale/Läden), Park nah, 5,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 14. Etage, Baujahr 1969, Hochhaus (18 Etagen)",
+   "points": 46,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     2.9,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-14T11:47:05Z",
+   "coord": [
+    52.42232081,
+    13.47672488
+   ]
   }
  },
- "updated": "2026-12-14T11:48:02Z",
+ "updated": "2026-12-14T11:50:04Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8162,7 +8248,7 @@
    "chars": 2979
   }
  ],
- "last_auto": "2026-12-14T11:48:02Z",
+ "last_auto": "2026-12-14T11:50:04Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
