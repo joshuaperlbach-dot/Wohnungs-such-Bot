@@ -8461,9 +8461,93 @@
     52.46257773,
     13.52810986
    ]
+  },
+  "ibw-25564": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1950-33551-276.html?t=ibw",
+   "title": "3-Zimmerwohnung zum Selbstrenovieren",
+   "address": "Mellenseestraße 55, 10319 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/b/8/csm_ba46a4327779f7eaed0c3ff8345b57c8_62d5b388fc.webp",
+    "https://www.howoge.de/fileadmin/_processed_/c/d/csm_f1a84b1053212d0bb914e8b7e71b160e_6e4d092743.webp",
+    "https://www.howoge.de/fileadmin/_processed_/5/f/csm_47f76298402416d4402e688750f14784_abe7e39f43.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/1/4/csm_2b4357afbc565b0fb0dc3c75ae3d7003_3da488d576.webp",
+    "https://www.howoge.de/fileadmin/_processed_/3/f/csm_b2aee193ddf6d31aaa4121a3f524ce63_e74fea75c0.webp",
+    "https://www.howoge.de/fileadmin/_processed_/c/3/csm_c4418ba9d156d9ddfa25e801f4665403_86cdacab7a.webp"
+   ],
+   "photos_checked": 9,
+   "rooms": 3,
+   "price": 872.31,
+   "cold": 648.54,
+   "size": 74.63,
+   "floor": 2,
+   "levels": 10,
+   "year": 1971,
+   "stars": 2,
+   "why": "74.63 m², zur Arbeit (Luftlinie) Kreuzberg ~6.8 km, Hohenschönhausen ~6.3 km, Kiez wenig los (14 Lokale/Läden), Park nah, 3,3 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 2. Etage, Baujahr 1971, Hochhaus (10 Etagen)",
+   "points": 44,
+   "parts": {
+    "Kosten": [
+     9.3,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     1.8,
+     8
+    ],
+    "Zentrum": [
+     2.8,
+     10
+    ],
+    "ÖPNV": [
+     2.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-14T17:37:06Z",
+   "coord": [
+    52.49360772,
+    13.51476903
+   ]
   }
  },
- "updated": "2026-12-14T17:36:34Z",
+ "updated": "2026-12-14T17:38:36Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8528,7 +8612,7 @@
    "chars": 3467
   }
  ],
- "last_auto": "2026-12-14T17:36:34Z",
+ "last_auto": "2026-12-14T17:38:36Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
