@@ -8380,9 +8380,90 @@
     52.53722502,
     13.51072422
    ]
+  },
+  "ibw-25563": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-21103-0046-0401.html",
+   "title": "Vormieter sucht Nachmieter - Küche kann übernommen werden!",
+   "address": "Kottmeierstraße 33, 12459 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797264905-M740vtwdWF.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7379-degewo_0211f022-329d-4071-b20a-3cbeaf17c83e.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/7/csm_7379-degewo_1f64eee7-f142-4e03-8e4c-2dad8db3df76_bebb3f8c69.jpg"
+   ],
+   "rooms": 2,
+   "price": 691.33,
+   "cold": 464.22,
+   "size": 50.36,
+   "floor": 4,
+   "levels": 4,
+   "year": 1960,
+   "stars": 2,
+   "why": "50.36 m², zur Arbeit (Luftlinie) Kreuzberg ~8.9 km, Hohenschönhausen ~9.9 km, Kiez wenig los (37 Lokale/Läden), Park nah, 5,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 4. Etage, Baujahr 1960",
+   "points": 53,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     7.0,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     4.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-14T16:15:05Z",
+   "coord": [
+    52.46257773,
+    13.52810986
+   ]
   }
  },
- "updated": "2026-12-14T16:15:22Z",
+ "updated": "2026-12-14T16:17:39Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8447,7 +8528,7 @@
    "chars": 3467
   }
  ],
- "last_auto": "2026-12-14T16:15:22Z",
+ "last_auto": "2026-12-14T16:17:39Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
