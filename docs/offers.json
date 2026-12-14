@@ -8547,7 +8547,7 @@
    ]
   }
  },
- "updated": "2026-12-14T20:39:23Z",
+ "updated": "2026-12-14T20:41:44Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8612,7 +8612,7 @@
    "chars": 3467
   }
  ],
- "last_auto": "2026-12-14T20:39:23Z",
+ "last_auto": "2026-12-14T20:41:44Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
