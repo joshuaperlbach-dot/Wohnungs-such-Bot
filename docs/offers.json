@@ -8010,9 +8010,94 @@
     "img/9511ad375b15/grundriss-01.gif"
    ],
    "photos_kept": true
+  },
+  "ibw-25538": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F6562%2F00083",
+   "title": "Großzügig und gut angebunden- Otto-Franke-Str. 57, EG MI",
+   "address": "Otto-Franke-Straße 57, 12489 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_966d33bd-a158-4aff-ac88-6f0b05097c89.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_7450a4c0-b712-46ae-aa0c-e34b60f22dea.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_2d5a080a-4f8a-4c04-86ca-7fceeea96f2e.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_bad7f1a7-f9d6-480d-92e7-dc01b2e02ccf.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_a289318f-47ec-4582-ad38-1dce4f5179ee.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6562_AA01_1001_6562.jpg.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6562_GE_011_MO_00083_GR01_1001_6562_00083.jpg.jpg"
+   ],
+   "rooms": 2,
+   "price": 799.45,
+   "cold": 588.45,
+   "size": 59.62,
+   "floor": 0,
+   "levels": 4,
+   "year": 1931,
+   "stars": 2,
+   "why": "59.62 m², zur Arbeit (Luftlinie) Kreuzberg ~12.2 km, Hohenschönhausen ~13.4 km, Kiez wenig los (24 Lokale/Läden), 7,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, EG, Baujahr 1931",
+   "points": 57,
+   "parts": {
+    "Kosten": [
+     16.0,
+     20
+    ],
+    "Kiez": [
+     1.9,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     7.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-14T09:20:06Z",
+   "coord": [
+    52.43373278,
+    13.55301779
+   ]
   }
  },
- "updated": "2026-12-14T09:20:40Z",
+ "updated": "2026-12-14T09:23:06Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8077,7 +8162,7 @@
    "chars": 2979
   }
  ],
- "last_auto": "2026-12-14T09:20:40Z",
+ "last_auto": "2026-12-14T09:23:06Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
