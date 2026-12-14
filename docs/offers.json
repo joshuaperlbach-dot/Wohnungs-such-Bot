@@ -8296,9 +8296,93 @@
     52.4267949,
     13.46788946
    ]
+  },
+  "ibw-25562": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6027-32596-0101-0004",
+   "title": "Klein und erschwinglich, Neubauwohnung mit Fußbodenheizung und Balkon im Erstbezug",
+   "address": "Hofheimer Straße 24, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_76f3dad4-9247-4763-a90a-8927c74af104.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_f8db42ea-2127-499a-abc0-d8b81122a3e6.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_e4872606-cd40-46c5-a5f6-9330004d0c3f.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_83aa61a9-f370-4ef9-a188-4bc5d1817c21.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_ba8fa08b-4b93-4ca4-93d0-09dc83b6a6e7.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_742fb5d6-7061-4b30-ae1e-d0dd6061a144.gif"
+   ],
+   "rooms": 1,
+   "price": 465.53,
+   "cold": 371.83,
+   "size": 18.74,
+   "floor": 1,
+   "levels": 7,
+   "year": 2026,
+   "stars": 2,
+   "why": "18.74 m², zur Arbeit (Luftlinie) Kreuzberg ~7.3 km, Hohenschönhausen ~1.6 km, Kiez wenig los (9 Lokale/Läden), Park nah, 3,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 1. Etage, Baujahr 2026",
+   "points": 53,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     3.3,
+     8
+    ],
+    "Zentrum": [
+     2.4,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     3.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-14T15:27:04Z",
+   "coord": [
+    52.53722502,
+    13.51072422
+   ]
   }
  },
- "updated": "2026-12-14T15:26:35Z",
+ "updated": "2026-12-14T15:29:08Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8363,7 +8447,7 @@
    "chars": 3467
   }
  ],
- "last_auto": "2026-12-14T15:26:35Z",
+ "last_auto": "2026-12-14T15:29:08Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
