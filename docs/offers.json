@@ -7923,9 +7923,86 @@
     52.53968866,
     13.49823341
    ]
+  },
+  "ibw-25537": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00476-0102-0024",
+   "title": "Einkommensgrenzen beachten...",
+   "address": "Erich-Weinert-Straße 34, 10439 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797239525-GYZNIGWvFx.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2.5,
+   "price": 766.17,
+   "cold": 526.17,
+   "size": 59.77,
+   "floor": 4,
+   "levels": 5,
+   "year": 1958,
+   "stars": 4,
+   "why": "59.77 m², zur Arbeit (Luftlinie) Kreuzberg ~5.1 km, Hohenschönhausen ~5.5 km, Kiez lebendig (256 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1958",
+   "points": 82,
+   "parts": {
+    "Kosten": [
+     18.7,
+     20
+    ],
+    "Kiez": [
+     15.3,
+     16
+    ],
+    "Lage": [
+     3.7,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     7.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-14T09:12:05Z",
+   "coord": [
+    52.5508759,
+    13.419176
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-14T09:12:40Z",
+ "updated": "2026-12-14T09:15:26Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7990,7 +8067,7 @@
    "chars": 2979
   }
  ],
- "last_auto": "2026-12-14T09:12:40Z",
+ "last_auto": "2026-12-14T09:15:26Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9265,5 +9342,8 @@
  "fix_joachimsthaler": 1,
  "fix_cauerstr": 1,
  "fix_leege": 1,
- "mail_texts": 1
+ "mail_texts": 1,
+ "request_retry": {
+  "ibw-25537": 0
+ }
 }
