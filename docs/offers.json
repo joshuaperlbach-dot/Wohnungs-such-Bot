@@ -8223,9 +8223,94 @@
    "requested": "unklar",
    "requested_at": "2026-12-15T09:37:33Z",
    "photos_kept": true
+  },
+  "ibw-25570": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1950-33561-49.html?t=ibw",
+   "title": "Wohnung in Berlin",
+   "address": "Mellenseestraße 47, 10319 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/f/8/csm_f2fcb4779ddef5904fb7f9dd92b577f7_d2820a8fb7.webp",
+    "https://www.howoge.de/fileadmin/_processed_/8/f/csm_2ecc0834c1c7f9aa685f2d7ca4816e21_464628be16.webp",
+    "https://www.howoge.de/fileadmin/_processed_/b/3/csm_d27a0dc86917f575817feaba0f1fa3d1_b52d1e9475.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/5/4/csm_cd3610217126044c0f1aaffa70623560_19cfa73c5b.webp",
+    "https://www.howoge.de/fileadmin/_processed_/f/a/csm_7fdd96581edaffd78ad7f21fbf6227d1_be799812a7.webp",
+    "https://www.howoge.de/fileadmin/_processed_/3/6/csm_a09764e87e3c9cae60954ce66629b49e_6eb447902b.webp",
+    "https://www.howoge.de/fileadmin/_processed_/a/3/csm_e9f1e6b2eb4431b2df1122676aadf843_a4ee351a70.webp"
+   ],
+   "photos_checked": 9,
+   "rooms": 3,
+   "price": 884.64,
+   "cold": 632.37,
+   "size": 72.77,
+   "floor": 7,
+   "levels": 10,
+   "year": 1971,
+   "stars": 2,
+   "why": "72.77 m², zur Arbeit (Luftlinie) Kreuzberg ~6.8 km, Hohenschönhausen ~6.5 km, Kiez wenig los (8 Lokale/Läden), Park nah, 3,3 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 7. Etage, Baujahr 1971, Hochhaus (10 Etagen)",
+   "points": 47,
+   "parts": {
+    "Kosten": [
+     7.8,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     1.7,
+     8
+    ],
+    "Zentrum": [
+     2.7,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-15T09:43:06Z",
+   "coord": [
+    52.49242697,
+    13.51463388
+   ]
   }
  },
- "updated": "2026-12-15T09:43:39Z",
+ "updated": "2026-12-15T09:45:41Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8290,7 +8375,7 @@
    "chars": 2339
   }
  ],
- "last_auto": "2026-12-15T09:43:39Z",
+ "last_auto": "2026-12-15T09:45:41Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
