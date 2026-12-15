@@ -8310,7 +8310,7 @@
    ]
   }
  },
- "updated": "2026-12-15T09:52:17Z",
+ "updated": "2026-12-15T09:54:25Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8375,7 +8375,7 @@
    "chars": 2339
   }
  ],
- "last_auto": "2026-12-15T09:52:17Z",
+ "last_auto": "2026-12-15T09:54:25Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -9371,6 +9371,91 @@
    "dream": 64,
    "why_not": [
     "1076 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25572": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1150-01422-0042-0101.html",
+   "title": "Familienwohnung im Erdgeschoss in Lankwitz!",
+   "address": "Kaiser-Wilhelm-Straße 51A, 12247 Berlin",
+   "bezirk": "Steglitz-Zehlendorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797328385-v0whLk4Eck.webp?q=80&w=900&fm=jpg"
+   ],
+   "photos_checked": null,
+   "plans": null,
+   "rooms": 3,
+   "price": 1049.61,
+   "cold": 784.08,
+   "size": 78.33,
+   "floor": 1,
+   "levels": 4,
+   "year": 1930,
+   "stars": 2,
+   "why": "78.33 m², zur Arbeit (Luftlinie) Kreuzberg ~9.4 km, Hohenschönhausen ~16.8 km, Kiez wenig los (56 Lokale/Läden), Park nah, 4,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1930",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     8.7,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-15T09:53:05.000000Z",
+   "request_url": null,
+   "coord": [
+    52.43343417,
+    13.34117494
+   ],
+   "dream": 64,
+   "why_not": [
+    "1050 € warm",
+    "Steglitz-Zehlendorf"
    ],
    "dream_checked": true
   },
