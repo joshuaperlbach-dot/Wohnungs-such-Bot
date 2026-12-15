@@ -8051,9 +8051,93 @@
     52.45479877,
     13.61345074
    ]
+  },
+  "ibw-25590": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F6468%2F00022",
+   "title": "Modern und Geräumig - Nipkowstr. 56, EG MI",
+   "address": "Nipkowstraße 56, 12489 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_7d074e2f-1325-41b4-b1fb-de12d830b61c.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_b2a05ac0-b72e-4ae4-b944-317709e80624.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_3b9ccf09-86c4-4e16-90cd-43e117d8ed77.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_d8127b4c-cc27-414d-9d7e-11094d62095c.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_b356f3a6-403c-453b-aa17-7ac544f4a6ee.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6468_GE_004_MO_00022_GR01_1001_6468_00022.jpg.jpg"
+   ],
+   "rooms": 1,
+   "price": 537.0,
+   "cold": 410.0,
+   "size": 36.64,
+   "floor": 0,
+   "levels": 3,
+   "year": 1930,
+   "stars": 2,
+   "why": "36.64 m², zur Arbeit (Luftlinie) Kreuzberg ~12.1 km, Hohenschönhausen ~13.4 km, Kiez wenig los (25 Lokale/Läden), 7,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, EG, Baujahr 1930",
+   "points": 50,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     2.1,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.5,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-15T15:28:05Z",
+   "coord": [
+    52.43409091,
+    13.55266409
+   ]
   }
  },
- "updated": "2026-12-15T15:28:33Z",
+ "updated": "2026-12-15T15:31:22Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8118,7 +8202,7 @@
    "chars": 2339
   }
  ],
- "last_auto": "2026-12-15T15:28:33Z",
+ "last_auto": "2026-12-15T15:31:22Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
