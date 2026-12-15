@@ -8060,9 +8060,90 @@
     52.49242697,
     13.51463388
    ]
+  },
+  "ibw-25586": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-71004-0013-0301.html",
+   "title": "Nachmieter gesucht für 3-Zimmer-Wohnung in Hirschgarten",
+   "address": "Fürstenwalder Damm 395, 12587 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7410-degewo_a6b2cd11-219d-4c19-94da-2b516ef0fea5.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7410-degewo_27bfe602-61c6-498c-87d2-f87fa41f4c87.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/c/csm_7410-degewo_a633ddcf-2e2e-418a-99bd-ed335d2b178f_a5b3a5a6a8.jpg"
+   ],
+   "rooms": 3,
+   "price": 863.78,
+   "cold": 610.24,
+   "size": 66.2,
+   "floor": 3,
+   "levels": 4,
+   "year": 1957,
+   "stars": 2,
+   "why": "66.2 m², zur Arbeit (Luftlinie) Kreuzberg ~14.5 km, Hohenschönhausen ~13.1 km, Kiez wenig los (3 Lokale/Läden), Park nah, 10,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 3. Etage, Baujahr 1957",
+   "points": 48,
+   "parts": {
+    "Kosten": [
+     10.3,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     8.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-15T13:31:04Z",
+   "coord": [
+    52.45479877,
+    13.61345074
+   ]
   }
  },
- "updated": "2026-12-15T13:31:07Z",
+ "updated": "2026-12-15T13:33:20Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8127,7 +8208,7 @@
    "chars": 2339
   }
  ],
- "last_auto": "2026-12-15T13:31:07Z",
+ "last_auto": "2026-12-15T13:33:20Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
