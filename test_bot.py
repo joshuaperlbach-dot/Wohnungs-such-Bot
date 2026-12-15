@@ -1572,6 +1572,24 @@ def test_berlinovo_only_flat_photos():
     assert ibw_bot.page_images(menu + flat, base) == ["https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_abc.jpg"]
 
 
+def test_gewobag_reminder_is_not_rejection():
+    import mail_check
+    from datetime import datetime, timezone
+    from email.message import EmailMessage
+    m = EmailMessage()
+    m["Message-ID"], m["From"] = "<g1@x>", "Gewobag <do-not-reply@gewobag.de>"
+    m["Subject"] = 'Terminerinnerung - Immobilienanfrage "Renovierungsbedürftige Wohnung"'
+    m["Date"] = "Mon, 14 Dec 2026 09:09:22 +0000"
+    m.set_content("wir freuen uns auf den bevorstehenden Termin und möchten Sie nochmals an die Besichtigung erinnern. "
+                  "Der Termin für das Objekt in 13055 Berlin, Große-Leege-Str. 75 findet am 15.12.2026 um 10:00 Uhr statt."
+                  "\n\nTermin ändern/absagen:\nhttps://app.wohnungshelden.de/x")
+    store = {"offers": {"g": {"address": "Große-Leege-Straße 75, 13055 Berlin", "company": "gewobag",
+                              "requested": "gesendet", "reply": "einladung"}}}
+    notes = mail_check.process([m], store, set(), datetime(2026, 12, 14, 9, 15, tzinfo=timezone.utc))
+    o = store["offers"]["g"]
+    assert o["reply"] == "einladung" and o["termin"] == "2026-12-15T09:00:00Z" and notes == [], (o, notes)
+
+
 def test_dream_tab():
     import ibw_bot
     from datetime import datetime, timezone

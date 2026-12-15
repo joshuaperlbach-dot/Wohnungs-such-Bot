@@ -53,7 +53,9 @@ RECEIPT = (r"Formularbestätigung|für das Ausfüllen des Formulars"
            # HOWOGE: Bestätigung eines schon gebuchten Termins (kein neuer Alarm)
            r"|Terminbestätigung|Besichtigungstermin \(\w+\) bestätigen zu können"
            # HOWOGE: Erinnerung an einen schon gebuchten Termin
-           r"|Erinnerung Besichtigungstermin|in Kürze findet Ihr Wohnungsbesichtigungstermin")
+           r"|Erinnerung Besichtigungstermin|in Kürze findet Ihr Wohnungsbesichtigungstermin"
+           # Gewobag: Erinnerung an den gebuchten Termin, enthält "Termin ändern/absagen" (15.12.2026 als Absage gewertet)
+           r"|Terminerinnerung|an die Besichtigung erinnern|freuen uns auf den bevorstehenden Termin")
 # Echte Einladung der HOWOGE. Sie enthält unten "Terminbestätigung: Link zu Termin buchen" und wurde deshalb
 # am 1.12.2026 (Joachimsthaler Str. 20) als Eingang gewertet, ohne Push. Darum VOR dem Eingang prüfen.
 # Nur die festen HOWOGE-Formulierungen: degewo schreibt im Eingang "Sofern wir Ihnen einen Besichtigungstermin
@@ -68,7 +70,7 @@ FORM_LINK = re.compile(r"https://[a-z.]*degewo\.de/\S*/application/form/\S+")
 SELF_DISCLOSURE = r"Selbstauskunft|Ihr Profil innerhalb der nächsten 24 Stunden"
 
 # Absage zuerst prüfen: auch sie enthält das Wort "Besichtigung"
-DECLINE = r"nicht möglich, alle Anfragen|leider|nicht berücksichtig|bereits vergeben|abgesagt|Absage"
+DECLINE = r"nicht möglich, alle Anfragen|leider|nicht berücksichtig|bereits vergeben|abgesagt|\bAbsage\b"
 INVITE = r"einlad|Besichtigungstermin|Termin (am|für|zur)|laden wir Sie|Bitte bestätigen Sie"
 
 
@@ -219,7 +221,7 @@ def mail_id(msg):
 
 
 # HOWOGE-Terminbestätigung: "Der Termin findet in Damerowstraße 59, ... am 20.11.2026 um 13:00 Uhr statt."
-TERMIN = re.compile(r"Termin findet .{0,120}? am (\d{1,2})\.(\d{1,2})\.(\d{4}) um (\d{1,2}):(\d{2})", re.S)
+TERMIN = re.compile(r"Termin (?:für [^\n]{0,120}? )?findet\b.{0,120}?\bam (\d{1,2})\.(\d{1,2})\.(\d{4}) um (\d{1,2}):(\d{2})", re.S)
 
 
 def note_termin(store, key, text):
@@ -483,6 +485,16 @@ def main():
                 o.update(requested="gesendet", reply="einladung", termin=o.get("termin") or "2026-12-15T09:00:00Z")
                 o.setdefault("reply_at", "2026-12-11T12:00:00Z")
         store["fix_leege"] = 1
+        offers.save(store, now)
+    if store.get("fix_leege2") != 1:
+        # 15.12.2026: Gewobag-Terminerinnerung ("Termin ändern/absagen") wurde als Absage gewertet
+        for o in store["offers"].values():
+            if str(o.get("address", "")).startswith("Große-Leege-Straße 75") and o.get("reply") == "absage":
+                o.update(reply="einladung")
+                for m in o.get("mails") or []:
+                    if m.get("kind") == "absage":
+                        m["kind"] = "eingang"
+        store["fix_leege2"] = 1
         offers.save(store, now)
     if store.get("fix_cauerstr") != 1:
         # 7.12.2026: degewo-Eingang zur Cauerstraße 15 wurde als Einladung gewertet: zurücknehmen
