@@ -4015,82 +4015,6 @@
     }
    ]
   },
-  "ibw-25373": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1050%2F5230%2F00265",
-   "title": "Uranusstr. 11, 7. OG mitte links",
-   "address": "Uranusstraße 11, 12524 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [],
-   "photos_checked": 9,
-   "rooms": 2,
-   "price": 509.52,
-   "cold": 323.52,
-   "size": 45.76,
-   "floor": 7,
-   "levels": 8,
-   "year": 1990,
-   "stars": 2,
-   "why": "45.76 m², zur Arbeit (Luftlinie) Kreuzberg ~13.7 km, Hohenschönhausen ~16.7 km, Kiez wenig los (19 Lokale/Läden), Park nah, 9,2 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 7. Etage, Baujahr 1990",
-   "points": 46,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     4.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     3.0,
-     5
-    ],
-    "Größe": [
-     3.1,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-08T07:43:05Z",
-   "coord": [
-    52.40082122,
-    13.52413682
-   ],
-   "photo_tries": 10
-  },
   "ibw-25377": {
    "source": "ibw",
    "company": "howoge",
@@ -8284,7 +8208,7 @@
    ]
   }
  },
- "updated": "2026-12-15T07:42:44Z",
+ "updated": "2026-12-15T07:44:41Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8349,7 +8273,7 @@
    "chars": 3467
   }
  ],
- "last_auto": "2026-12-15T07:42:44Z",
+ "last_auto": "2026-12-15T07:44:41Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
