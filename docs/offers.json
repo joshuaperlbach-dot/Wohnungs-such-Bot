@@ -4015,95 +4015,6 @@
     }
    ]
   },
-  "ibw-25372": {
-   "source": "ibw",
-   "company": "berlinovo",
-   "url": "https://www.berlinovo.de/de/wohnung-id/1230-2388-3411",
-   "title": "Iranische Straße 4b, 2 Zimmer, 4.OG, Rechts 6",
-   "address": "Iranische Straße 4B, 13347 Berlin",
-   "bezirk": "Mitte",
-   "images": [
-    "https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_4d799c45-3326-40ce-a54a-169a2fc08e20.jpg",
-    "https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_4bcf9e5c-b6cc-4f50-95ec-3d18f6b5fa42.jpg",
-    "https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_f39c88f9-b4ae-4f46-8864-be7c27b131fb.jpg",
-    "https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_80123b7a-da24-47f0-86b3-ca7f7f4ee7f1.jpg",
-    "https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_d008be81-8309-4fea-9c46-86869e450394.jpg",
-    "https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_9207b6ed-71fb-434c-a11e-50d4d798283d.jpg",
-    "https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_5066ed15-7b64-4e1f-ab86-c25aafe78836.jpg",
-    "https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_6e6d4a04-9432-4312-80a3-c3802e627299.jpg",
-    "https://www.berlinovo.de/sites/default/files/images/wohnungen/berlinovo_07b99dce-435d-4bda-9c19-b9f9c090875b.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.berlinovo.de/sites/default/files/2025-10/berlinovo-immobilien-projekte-ankauf.jpg"
-   ],
-   "rooms": 2,
-   "price": 773.16,
-   "cold": 565.73,
-   "size": 37.72,
-   "floor": 4,
-   "year": 2026,
-   "stars": 3,
-   "why": "37.72 m², zur Arbeit (Luftlinie) Kreuzberg ~6.5 km, Hohenschönhausen ~8.9 km, Kiez mittel (94 Lokale/Läden), 1,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 4. Etage, Baujahr 2026",
-   "points": 67,
-   "parts": {
-    "Kosten": [
-     18.1,
-     20
-    ],
-    "Kiez": [
-     9.4,
-     16
-    ],
-    "Lage": [
-     1.3,
-     8
-    ],
-    "Zentrum": [
-     7.2,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     2.1,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     2.5,
-     5
-    ],
-    "Größe": [
-     0.8,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-08T07:12:06Z",
-   "request_url": "https://www.berlinovo.de/de/wohnen/anfrage?u=https%3A%2F%2Fapp.wohnungshelden.de%2Fpublic%2Flistings%2F1230%252F2388%252F3411%2Fapplication%3Fc%3D6cd678f5-036a-44fa-970f-65224c4d4506",
-   "coord": [
-    52.55564156,
-    13.36848642
-   ],
-   "photo_tries": 0
-  },
   "ibw-25373": {
    "source": "ibw",
    "company": "stadtundland",
@@ -8373,7 +8284,7 @@
    ]
   }
  },
- "updated": "2026-12-15T07:11:49Z",
+ "updated": "2026-12-15T07:13:42Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8438,7 +8349,7 @@
    "chars": 3467
   }
  ],
- "last_auto": "2026-12-15T07:11:49Z",
+ "last_auto": "2026-12-15T07:13:42Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
