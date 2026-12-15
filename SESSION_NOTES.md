@@ -318,3 +318,4 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
 - 8.12.2026: Berlinovo-Seite umgebaut (20 Menübilder vor den Fotos): nur Bilder aus /images/wohnungen/ (PHOTO_FOLDER). PHOTOS_VERSION 9.
 - 10.12.2026: degewo zeigte das Formular erst kurz nach inberlinwohnen (2 Angebote verpasst). degewo_anfrage lädt bis zu 3x neu, retry_requests auch für degewo (NOT_YET).
 - 11.12.2026: Einladung Große-Leege-Str. 75, Besichtigung Di 15.12. 10 Uhr (eingetragen). Bug: confirm="offen" (HOWOGE-Link) wurde bei allen Gesellschaften gesetzt und lief ab -> Anfrage stand unter "Nicht bekommen". Jetzt nur HOWOGE, alte Einträge bereinigt. Anfragen-Tab: Besichtigungen/Einladungen oben.
+- 15.12.2026: Gewobag-Terminerinnerung ("Termin ändern/absagen") als Absage gewertet. DECLINE "\bAbsage\b", Terminerinnerung zählt als Eingang, Gewobag-Terminzeit wird gelesen. Große-Leege zurückgesetzt.
