@@ -8081,7 +8081,19 @@
    "address": "Alfred-Randt-Straße 13, 12559 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797430684-XpPxoBSedu.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7439-degewo_9decd33d-a524-4f48-a77e-277db81c4e8a.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7439-degewo_e53b314f-f114-4131-913b-e44615165826.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/3/7/csm_7439-degewo_9da9887a-ebb8-4365-bbd8-1126fa681386_5a875226bf.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/4/csm_7439-degewo_e8feef5d-e48c-490e-8d30-53fda243a31c_6164f97d6e.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/9/csm_7439-degewo_c42bf10b-94aa-4d92-821b-0756e52cbf93_e1b7cbb464.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7439-degewo_6439c30c-7890-4f89-86d0-28f605a9504b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7439-degewo_7989f7b6-af5f-49df-b9d4-75e019099ee3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7439-degewo_788f2197-dbd8-4770-b2d5-3ffb94f09ee5.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7439-degewo_421d8cf3-9bb3-43e1-88ee-124e0972481b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7439-degewo_d1f49eb3-12f0-409f-9cd2-b812ba2fae95.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7439-degewo_a5372e56-0565-40bd-8608-1f3d65abc324.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7439-degewo_c1592845-a332-42fc-b3d7-7a58a9695046.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7439-degewo_8be6a94e-f79f-48cb-b3e2-30b004d60414.jpg"
    ],
    "rooms": 3,
    "price": 722.24,
@@ -8148,10 +8160,14 @@
     52.43939166,
     13.59905414
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/4/csm_7439-degewo_e93d73c6-b965-45b9-ad8e-34e9d39ca03d_562f908153.jpg"
+   ]
   }
  },
- "updated": "2026-12-16T14:20:58Z",
+ "updated": "2026-12-16T14:23:13Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8216,7 +8232,7 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-16T14:20:58Z",
+ "last_auto": "2026-12-16T14:23:13Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
