@@ -7912,9 +7912,86 @@
     52.45855819,
     13.53780502
    ]
+  },
+  "ibw-25618": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-02411-0032-0507.html",
+   "title": "Zu Fuß oder mit dem Rad durch den Wald zum Müggelsee",
+   "address": "Alfred-Randt-Straße 11, 12559 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797429727-5aSRRWolTR.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 600.88,
+   "cold": 410.45,
+   "size": 51.61,
+   "floor": 5,
+   "levels": 21,
+   "year": 1982,
+   "stars": 2,
+   "why": "51.61 m², zur Arbeit (Luftlinie) Kreuzberg ~14.4 km, Hohenschönhausen ~14.0 km, Kiez wenig los (9 Lokale/Läden), Park nah, 10,4 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 5. Etage, Baujahr 1982, Hochhaus (21 Etagen)",
+   "points": 44,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     4.7,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-16T14:02:08Z",
+   "coord": [
+    52.43902725,
+    13.59916649
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-16T14:03:14Z",
+ "updated": "2026-12-16T14:05:36Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7979,7 +8056,7 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-16T14:03:14Z",
+ "last_auto": "2026-12-16T14:05:36Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
