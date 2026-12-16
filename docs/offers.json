@@ -7996,9 +7996,86 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/2/csm_7428-degewo_e0583de4-e0c7-44ce-a420-24d51825cfda_6299d30f79.jpg"
    ]
+  },
+  "ibw-25613": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-66221-0092-0302.html",
+   "title": "2-Zimmer-Wohnung in Altstadt-Nähe",
+   "address": "Wendenschloßstraße 130C, 12557 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797423724-H83H6CCafb.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 947.19,
+   "cold": 776.97,
+   "size": 48.5,
+   "floor": 3,
+   "levels": 4,
+   "year": 2019,
+   "stars": 1,
+   "why": "48.5 m², zur Arbeit (Luftlinie) Kreuzberg ~13.2 km, Hohenschönhausen ~13.4 km, Kiez wenig los (15 Lokale/Läden), 9,2 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 2019",
+   "points": 37,
+   "parts": {
+    "Kosten": [
+     0.3,
+     20
+    ],
+    "Kiez": [
+     1.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     3.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-16T12:22:04Z",
+   "coord": [
+    52.43993121,
+    13.57990166
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-16T12:21:48Z",
+ "updated": "2026-12-16T12:24:30Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8063,7 +8140,7 @@
    "chars": 2807
   }
  ],
- "last_auto": "2026-12-16T12:21:48Z",
+ "last_auto": "2026-12-16T12:24:30Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
