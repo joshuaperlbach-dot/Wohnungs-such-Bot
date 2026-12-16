@@ -1,97 +1,5 @@
 {
  "offers": {
-  "ibw-24451": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1924-33243-15.html?t=ibw",
-   "title": "Ab sofort!",
-   "address": "Damerowstraße 59, 13187 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "img/4f18b57313b1/02.jpg",
-    "img/4f18b57313b1/03.webp",
-    "img/4f18b57313b1/04.webp"
-   ],
-   "photos_checked": 9,
-   "rooms": 2,
-   "price": 609.0,
-   "cold": 386.0,
-   "size": 47.77,
-   "floor": 3,
-   "levels": 4,
-   "year": 1904,
-   "stars": 3,
-   "why": "47.77 m², ~7.7 km zur Arbeit (Luftlinie), Kiez wenig los (22 Lokale/Läden), Park nah, Ringbahn weit, 3. Etage, Baujahr 1904",
-   "points": 57,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     4.8,
-     16
-    ],
-    "Lage": [
-     0.5,
-     10
-    ],
-    "Ringbahn": [
-     0.0,
-     6
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     2.1,
-     3
-    ],
-    "Baujahr": [
-     9.0,
-     9
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     3.6,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     6
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-11-16T13:13:11Z",
-   "requested": "gesendet",
-   "confirm": "bestaetigt",
-   "requested_at": "2026-11-16T13:14:40Z",
-   "reply": "absage",
-   "reply_at": "2026-12-06T00:33:37Z",
-   "photos_kept": true,
-   "termin": "2026-11-20T12:00:00Z",
-   "photo_tries": 12,
-   "mails": [
-    {
-     "id": "ea01f481a5a1a08e",
-     "at": "2026-12-06T00:31:28Z",
-     "from": "easysquare.com",
-     "kind": "absage",
-     "box": "z9jJArYCOJ7qEabYxaiPve3Uh2aIeA4j/BM89CDbOzjkcsHCb0d8NNo3c3Xli/XMqn1RtRIUQGPG/rzUW+MiWcXMs45F8qeNNavuP5L2JxtLNub8WygZVcsCzYE1eJcCpvJjNbn0LlIpKaLpguQq1fo7bcxGs/XwuCtimBjCGvPkz2rQyDK78MmnDdAlQwdtB9kTHJWwubsvVHxulZmTIlMOsf72kH/UMnr2M5xhG5DcH9dpPcDhf4AW2MPnR573ICByFvyd/MJE6gtnGZnRvMZeFEvxpaZ7Rb7eQOeKH9n2tqj9F+EfIDm5sLo7ng09vduKEKf4twBJY56Qp3/SuQfaYMbVF0iCeLuQyWDmaS8TjEYvGSJ/feEijcgx7bP2JCb0yhUvXlxZzJAI8F2eo9vcVByGVbM5IBb7+xP41UreLymDE2HcS7vwaP7s1hiMO6Z5R3bQDfKAl0NGhAmkhRcm1R9f28XZkLeITMe7q4fvhuN2UWNyuYais5HVvQRJARn9Lmc11AzYMPrt/eIzXl3IiKZBVWiZpfzr7fidWqi6qn+H1frIkBz1UKruqFBj+2XxWKh7FU9+TxchJrdz45BvkOzaou4+5r0rfKQWSXxWSl0="
-    }
-   ]
-  },
   "https://www.wbm.de/wohnungen-berlin/angebote/details/mit-wbs100-1402-zimmer-wohnung-in-friedrichshain/": {
    "source": "wbm",
    "company": "wbm",
@@ -4534,92 +4442,6 @@
     }
    ]
   },
-  "ibw-25455": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0103-0130",
-   "title": "Lichtenberger Singleappartement mit geräumigen Balkon im Zweitbezug neu zu vermieten",
-   "address": "Rhinstraße 143B, 10315 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_ceb54599-89c1-4af8-964c-d2e274abf3b1.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_a2c90d1a-b7d0-4160-8377-88834a361481.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_83de524b-6831-4528-8c3c-fcb3e289c524.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_fa972ca5-ef4e-4329-acc5-f6c5b8d791a9.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_6fd48c0b-7feb-49d4-ba28-f89ca8859de8.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_6e9fab1f-632a-4835-93dc-59a24691f55f.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_d2187fce-a98d-4b96-8de4-41ff912a23b5.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_54eb0142-9ce1-4820-9cfd-ef2ecbffa7c3.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6020-32563-0103-0130/gewobag_764f6173-be5d-4050-bb3c-136057d53cff.jpg"
-   ],
-   "rooms": 1,
-   "price": 810.28,
-   "cold": 658.0,
-   "size": 47.0,
-   "floor": 7,
-   "levels": 8,
-   "year": 2022,
-   "stars": 2,
-   "why": "47 m², zur Arbeit (Luftlinie) Kreuzberg ~7.4 km, Hohenschönhausen ~2.3 km, Kiez wenig los (8 Lokale/Läden), Park nah, 3,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 7. Etage, Baujahr 2022",
-   "points": 51,
-   "parts": {
-    "Kosten": [
-     15.2,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     3.1,
-     8
-    ],
-    "Zentrum": [
-     2.4,
-     10
-    ],
-    "ÖPNV": [
-     1.2,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     3.0,
-     5
-    ],
-    "Größe": [
-     3.4,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-09T13:13:05Z",
-   "coord": [
-    52.53186971,
-    13.51653664
-   ],
-   "photo_tries": 0,
-   "photos_checked": 9
-  },
   "ibw-25461": {
    "source": "ibw",
    "company": "degewo",
@@ -8007,7 +7829,7 @@
    ]
   }
  },
- "updated": "2026-12-16T13:12:10Z",
+ "updated": "2026-12-16T13:14:48Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8072,7 +7894,7 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-16T13:12:10Z",
+ "last_auto": "2026-12-16T13:14:48Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
