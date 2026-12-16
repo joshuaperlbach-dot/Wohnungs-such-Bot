@@ -8151,9 +8151,106 @@
     52.49242697,
     13.51463388
    ]
+  },
+  "ibw-25596": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1150-00247-0020-0020.html",
+   "title": "Klein, fein, renoviert – Ihr neues Zuhause",
+   "address": "Schlangenbader Straße 35, 14197 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "img/ed0504d8df65/01.jpg",
+    "img/ed0504d8df65/02.jpg",
+    "img/ed0504d8df65/03.jpg",
+    "img/ed0504d8df65/04.jpg",
+    "img/ed0504d8df65/05.jpg",
+    "img/ed0504d8df65/06.jpg",
+    "img/ed0504d8df65/07.jpg",
+    "img/ed0504d8df65/08.jpg",
+    "img/ed0504d8df65/09.jpg",
+    "img/ed0504d8df65/10.jpg",
+    "img/ed0504d8df65/11.jpg",
+    "img/ed0504d8df65/12.jpg",
+    "img/ed0504d8df65/13.jpg",
+    "img/ed0504d8df65/14.jpg",
+    "img/ed0504d8df65/15.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/ed0504d8df65/grundriss-01.jpg"
+   ],
+   "rooms": 2,
+   "price": 604.47,
+   "cold": 411.76,
+   "size": 41.18,
+   "floor": 3,
+   "levels": 6,
+   "year": 1974,
+   "stars": 3,
+   "why": "41.18 m², zur Arbeit (Luftlinie) Kreuzberg ~8.3 km, Hohenschönhausen ~15.7 km, Kiez wenig los (37 Lokale/Läden), Park nah, 1,0 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 1974",
+   "points": 63,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     7.0,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     7.7,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     1.8,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-16T07:11:04Z",
+   "coord": [
+    52.47097773,
+    13.30773574
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-16T07:12:06Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-16T07:10:56Z",
+ "updated": "2026-12-16T07:14:37Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8218,7 +8315,7 @@
    "chars": 3247
   }
  ],
- "last_auto": "2026-12-16T07:10:56Z",
+ "last_auto": "2026-12-16T07:14:37Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
