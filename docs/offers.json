@@ -8265,7 +8265,15 @@
    "address": "Alfred-Randt-Straße 44, 12559 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797433145-CN7ZHwLObX.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_02605d6d-ed47-41fc-a956-71ec081836e9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_81a96134-b8a1-41d9-a157-23eb04747346.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_a899874e-f701-4bcc-bd65-d74dd4d626af.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_c7d126f7-ffa8-45cc-8652-dd7c1667ddd4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_876a7766-d297-4e35-be11-edddc521726d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_6603b62a-5581-4112-bc10-b45f638a4f87.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_de46cda7-a15d-46ee-9853-319002ab1dc7.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_3e8d896c-3331-421c-abe8-2726850ebd55.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_438c8514-cbe7-445f-a192-693bb6cd5c7c.jpg"
    ],
    "rooms": 3,
    "price": 774.26,
@@ -8332,10 +8340,14 @@
     52.43929484,
     13.60320755
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/2/csm_7441-degewo_b74df226-6154-4812-af5c-6e5b20a0422d_66ec3589b2.jpg"
+   ]
   }
  },
- "updated": "2026-12-16T15:00:43Z",
+ "updated": "2026-12-16T15:02:57Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8400,7 +8412,7 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-16T15:00:43Z",
+ "last_auto": "2026-12-16T15:02:57Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
