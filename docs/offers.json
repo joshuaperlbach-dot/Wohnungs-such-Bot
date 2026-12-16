@@ -8072,9 +8072,86 @@
     52.53076004,
     13.45990153
    ]
+  },
+  "ibw-25621": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-02412-0131-1803.html",
+   "title": "Wohnung sucht Familie",
+   "address": "Alfred-Randt-Straße 13, 12559 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797430684-XpPxoBSedu.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 3,
+   "price": 722.24,
+   "cold": 466.38,
+   "size": 66.98,
+   "floor": 18,
+   "levels": 18,
+   "year": 1982,
+   "stars": 2,
+   "why": "66.98 m², zur Arbeit (Luftlinie) Kreuzberg ~14.4 km, Hohenschönhausen ~14.0 km, Kiez wenig los (9 Lokale/Läden), Park nah, 10,4 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 18. Etage, Baujahr 1982, Hochhaus (18 Etagen)",
+   "points": 49,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     9.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-16T14:18:04Z",
+   "coord": [
+    52.43939166,
+    13.59905414
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-16T14:18:44Z",
+ "updated": "2026-12-16T14:20:58Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8139,7 +8216,7 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-16T14:18:44Z",
+ "last_auto": "2026-12-16T14:20:58Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
