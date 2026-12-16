@@ -8263,9 +8263,86 @@
     52.44366356,
     13.58998127
    ]
+  },
+  "ibw-25611": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-65005-0072-0403.html",
+   "title": "Ein Nest für Zwei",
+   "address": "Salvador-Allende-Straße 55, 12559 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797415985-2vf5p8YsRs.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 662.49,
+   "cold": 499.32,
+   "size": 57.46,
+   "floor": 4,
+   "levels": 10,
+   "year": 1972,
+   "stars": 2,
+   "why": "57.46 m², zur Arbeit (Luftlinie) Kreuzberg ~13.6 km, Hohenschönhausen ~13.3 km, Kiez wenig los (24 Lokale/Läden), Park nah, 9,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 4. Etage, Baujahr 1972, Hochhaus (10 Etagen)",
+   "points": 55,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.1,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     6.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-16T10:13:05Z",
+   "coord": [
+    52.44329027,
+    13.59003177
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-16T10:13:39Z",
+ "updated": "2026-12-16T10:15:58Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8330,7 +8407,7 @@
    "chars": 2807
   }
  ],
- "last_auto": "2026-12-16T10:13:39Z",
+ "last_auto": "2026-12-16T10:15:58Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
