@@ -8256,9 +8256,86 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/0/csm_7440-degewo_1d7418c4-5d2a-45de-a254-8a9dbf1b8e3d_1e03fc3000.jpg"
    ]
+  },
+  "ibw-25624": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-60218-0109-0704.html",
+   "title": "Mit Malergeschick ein kuscheliges Nest für die Familie schaffen",
+   "address": "Alfred-Randt-Straße 44, 12559 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797433145-CN7ZHwLObX.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 3,
+   "price": 774.26,
+   "cold": 521.25,
+   "size": 74.86,
+   "floor": 7,
+   "levels": 10,
+   "year": 1982,
+   "stars": 2,
+   "why": "74.86 m², zur Arbeit (Luftlinie) Kreuzberg ~14.6 km, Hohenschönhausen ~14.2 km, Kiez wenig los (6 Lokale/Läden), Park nah, 10,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 7. Etage, Baujahr 1982, Hochhaus (10 Etagen)",
+   "points": 53,
+   "parts": {
+    "Kosten": [
+     18.1,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-16T14:59:05Z",
+   "coord": [
+    52.43929484,
+    13.60320755
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-16T14:58:37Z",
+ "updated": "2026-12-16T15:00:43Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8323,7 +8400,7 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-16T14:58:37Z",
+ "last_auto": "2026-12-16T15:00:43Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
