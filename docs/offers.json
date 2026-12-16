@@ -8267,7 +8267,12 @@
    "address": "Alfred-Randt-Straße 48, 12559 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797405726-nBb5Dx8vNz.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_408284ef-63e6-4bad-bc2e-0ed671c32e15.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_30eefb03-97ef-4930-8dac-9cefa4a31de0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_95ae6c45-932f-47f6-9c11-70b3d9b21d35.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_4548dbeb-e4c4-4ee0-81bd-da42dea1a713.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_55f35160-2a05-4992-af29-f572a549b97b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_efc30a19-3b3d-4fe7-9ba6-b413338c428d.jpg"
    ],
    "rooms": 1,
    "price": 375.79,
@@ -8334,10 +8339,14 @@
     52.43928322,
     13.60383263
    ],
-   "photo_tries": 2
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/4/6/csm_7419-degewo_15079718-2f58-44ba-986f-b0eae42fb1cf_67e66abf48.jpg"
+   ]
   }
  },
- "updated": "2026-12-16T07:26:26Z",
+ "updated": "2026-12-16T07:28:34Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8402,7 +8411,7 @@
    "chars": 2807
   }
  ],
- "last_auto": "2026-12-16T07:26:26Z",
+ "last_auto": "2026-12-16T07:28:34Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
