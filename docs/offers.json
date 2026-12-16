@@ -8007,16 +8007,10 @@
    ]
   }
  },
- "updated": "2026-12-16T12:33:49Z",
+ "updated": "2026-12-16T12:36:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-14T09:11:33Z",
-   "kind": "absage",
-   "matched": true,
-   "chars": 2979
-  },
   {
    "at": "2026-12-14T13:25:15Z",
    "kind": "formular",
@@ -8070,9 +8064,15 @@
    "kind": "formular",
    "matched": true,
    "chars": 2807
+  },
+  {
+   "at": "2026-12-16T12:34:50Z",
+   "kind": "antwort",
+   "matched": false,
+   "chars": 2372
   }
  ],
- "last_auto": "2026-12-16T12:33:49Z",
+ "last_auto": "2026-12-16T12:36:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
