@@ -8272,7 +8272,15 @@
    "address": "Salvador-Allende-Straße 55, 12559 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797415985-2vf5p8YsRs.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7428-degewo_3b52ad28-5c34-4c67-9f99-9529478b9574.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7428-degewo_f63ea9bc-e62c-465c-b211-079f5df364bc.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/3/a/csm_7428-degewo_85b557fd-e1c3-408d-b130-4c2507652c43_830fd07ed6.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7428-degewo_d4b90c0e-db5c-4e21-8a45-bc5968e08c1b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7428-degewo_87f7f7c5-b878-49e8-9df2-e87806550179.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7428-degewo_661d050a-57da-4594-9627-8de75e4d4675.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7428-degewo_1ad6906d-0015-4660-a3f2-6f9cce4b2a00.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7428-degewo_1e873651-91dd-4536-b667-6104d43a85af.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7428-degewo_228ee3fb-5f56-4345-ae76-f01654b8c3b3.jpg"
    ],
    "rooms": 2,
    "price": 662.49,
@@ -8339,10 +8347,14 @@
     52.44329027,
     13.59003177
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/2/csm_7428-degewo_e0583de4-e0c7-44ce-a420-24d51825cfda_6299d30f79.jpg"
+   ]
   }
  },
- "updated": "2026-12-16T10:15:58Z",
+ "updated": "2026-12-16T10:18:11Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8407,7 +8419,7 @@
    "chars": 2807
   }
  ],
- "last_auto": "2026-12-16T10:15:58Z",
+ "last_auto": "2026-12-16T10:18:11Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
