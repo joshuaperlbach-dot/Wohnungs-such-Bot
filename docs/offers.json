@@ -1,88 +1,5 @@
 {
  "offers": {
-  "ibw-24429": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1140-00654-0034-0203.html",
-   "title": "Wohnung sucht Mieter",
-   "address": "Sandsteinweg 31, 12349 Berlin",
-   "bezirk": "Neukölln",
-   "images": [
-    "img/efa4b7bea4a7/01.jpg"
-   ],
-   "photos_checked": 9,
-   "rooms": 2,
-   "price": 743.72,
-   "cold": 544.72,
-   "size": 58.19,
-   "floor": 2,
-   "levels": 4,
-   "year": 1960,
-   "stars": 3,
-   "why": "58.19 m², ~9.7 km zur Arbeit (Luftlinie), Kiez wenig los (35 Lokale/Läden), Park nah, Ringbahn weit, Balkon/Terrasse, 2. Etage, Baujahr 1960",
-   "points": 60,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     6.7,
-     16
-    ],
-    "Lage": [
-     0.0,
-     10
-    ],
-    "Ringbahn": [
-     0.0,
-     6
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.9,
-     9
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.6,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     6.0,
-     6
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-16T08:32:06Z",
-   "requested": "gesendet",
-   "requested_at": "2026-11-16T11:44:48Z",
-   "confirm": "formular",
-   "photos_kept": true,
-   "reply": "absage",
-   "reply_at": "2026-11-17T11:51:26Z",
-   "photo_tries": 0,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/9/f/csm_6339-degewo_67a97015-d4de-4f7b-94bf-17527d1c9a57_ebeda9f777.jpg"
-   ]
-  },
   "ibw-24451": {
    "source": "ibw",
    "company": "howoge",
@@ -8346,7 +8263,7 @@
    ]
   }
  },
- "updated": "2026-12-16T08:31:04Z",
+ "updated": "2026-12-16T08:33:13Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8411,7 +8328,7 @@
    "chars": 2807
   }
  ],
- "last_auto": "2026-12-16T08:31:04Z",
+ "last_auto": "2026-12-16T08:33:13Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
