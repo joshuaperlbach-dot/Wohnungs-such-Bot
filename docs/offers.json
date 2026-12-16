@@ -7921,7 +7921,8 @@
    "address": "Alfred-Randt-Straße 11, 12559 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797429727-5aSRRWolTR.webp?q=80&w=900&fm=jpg"
+    "https://www.inberlinwohnen.de/img/images/apartments/1797429727-5aSRRWolTR.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7437-degewo_5fc37aa1-8bbf-47e0-98ef-8d720eab7de5.jpg"
    ],
    "rooms": 2,
    "price": 600.88,
@@ -7988,10 +7989,98 @@
     52.43902725,
     13.59916649
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9
+  },
+  "ibw-25619": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-66226-0140-0503.html",
+   "title": "Tolle Wohnung mit Nähe zur Dahme",
+   "address": "Luisenstraße 31, 12557 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7438-degewo_ab8505ba-0ced-4bd9-b22e-9c8bb8c0ebb4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7438-degewo_18565d55-f061-4f63-9fe3-c459629bc8e5.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7438-degewo_5d4df4b7-ee79-49a9-a3a2-f43387bbd38e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7438-degewo_7dadb67a-c016-46d3-babb-1963ad9e0d29.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7438-degewo_63a62b12-b6f1-4c8b-a40a-876e9b64df5c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7438-degewo_e117950a-2adc-40f6-a899-9e834516f45e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7438-degewo_432f1ddc-e005-4e56-8aca-2505059a26eb.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7438-degewo_d3d65b07-7e37-4915-94c0-05e59a92f778.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/a/csm_7438-degewo_d5169b25-e227-459d-a875-ee791a215b7c_1a2560a737.jpg"
+   ],
+   "rooms": 3,
+   "price": 626.41,
+   "cold": 397.94,
+   "size": 61.42,
+   "floor": 5,
+   "levels": 5,
+   "year": 1988,
+   "stars": 2,
+   "why": "61.42 m², zur Arbeit (Luftlinie) Kreuzberg ~13.2 km, Hohenschönhausen ~13.3 km, Kiez wenig los (34 Lokale/Läden), Park nah, 9,2 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 5. Etage, Baujahr 1988",
+   "points": 56,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     6.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     7.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     0.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-16T14:05:05Z",
+   "coord": [
+    52.44089723,
+    13.58084177
+   ]
   }
  },
- "updated": "2026-12-16T14:05:36Z",
+ "updated": "2026-12-16T14:07:52Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8056,7 +8145,7 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-16T14:05:36Z",
+ "last_auto": "2026-12-16T14:07:52Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
