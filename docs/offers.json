@@ -8248,9 +8248,86 @@
    "requested": "gesendet",
    "requested_at": "2026-12-16T07:12:06Z",
    "photos_kept": true
+  },
+  "ibw-25598": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-60218-0179-0502.html",
+   "title": "Single-Wohnung  in Waldnähe",
+   "address": "Alfred-Randt-Straße 48, 12559 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797405726-nBb5Dx8vNz.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 1,
+   "price": 375.79,
+   "cold": 276.19,
+   "size": 29.47,
+   "floor": 5,
+   "levels": 10,
+   "year": 1982,
+   "stars": 1,
+   "why": "29.47 m², zur Arbeit (Luftlinie) Kreuzberg ~14.6 km, Hohenschönhausen ~14.2 km, Kiez wenig los (6 Lokale/Läden), Park nah, 10,7 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 5. Etage, Baujahr 1982, Hochhaus (10 Etagen)",
+   "points": 36,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-16T07:22:06Z",
+   "coord": [
+    52.43928322,
+    13.60383263
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-16T07:21:33Z",
+ "updated": "2026-12-16T07:23:41Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8315,7 +8392,7 @@
    "chars": 3247
   }
  ],
- "last_auto": "2026-12-16T07:21:33Z",
+ "last_auto": "2026-12-16T07:23:41Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
