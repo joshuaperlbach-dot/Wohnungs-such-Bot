@@ -8005,7 +8005,22 @@
    "address": "Wendenschloßstraße 130C, 12557 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797423724-H83H6CCafb.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_73f6ccfb-b90c-4933-ae5a-00fb4e818b0c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/b/1/csm_7433-degewo_2a7dfbe8-7340-40a6-86d6-d7c5dab8e9fc_4d39b04439.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/d/7/csm_7433-degewo_8bbac940-93b8-475b-aba6-fc35874ac286_e5a6326f38.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/a/b/csm_7433-degewo_34637574-9665-4994-a676-aaac2fe81445_cd982b208b.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_7e3bb6ee-e3ef-483f-94f7-b51686bc7362.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_aa1cc0bd-06cf-4845-b5de-a6903da84e5c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_f01f5a1e-765e-4ab5-9253-076cf5ab3917.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_8a80d399-4ba1-4acd-b617-17baabf5638a.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_19c3a0d3-7dac-428f-aae5-46b41ca844cc.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_8473b1ec-fdee-4d0a-9c6a-9d472f8d841c.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_823b92d8-b269-4401-9f55-cb0a14f91107.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_d8b3635d-987f-4411-ba6f-eafbbb08510d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_0b379397-f250-4df8-9721-f04012c19609.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_32388f15-cf46-44cd-b271-602e7e3a5933.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_77c57976-4b6a-45f8-9a4b-98053d510f3d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7433-degewo_fe7f9abe-f3c8-49e0-a4b0-ff949ff06913.jpg"
    ],
    "rooms": 2,
    "price": 947.19,
@@ -8072,10 +8087,14 @@
     52.43993121,
     13.57990166
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/0/csm_7433-degewo_b844734a-2d21-479b-950a-df3815c9590d_f3d4830399.jpg"
+   ]
   }
  },
- "updated": "2026-12-16T12:24:30Z",
+ "updated": "2026-12-16T12:27:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8140,7 +8159,7 @@
    "chars": 2807
   }
  ],
- "last_auto": "2026-12-16T12:24:30Z",
+ "last_auto": "2026-12-16T12:27:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
