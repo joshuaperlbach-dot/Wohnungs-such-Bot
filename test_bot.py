@@ -1590,6 +1590,14 @@ def test_gewobag_reminder_is_not_rejection():
     assert o["reply"] == "einladung" and o["termin"] == "2026-12-15T09:00:00Z" and notes == [], (o, notes)
 
 
+def test_house_number_with_letters():
+    import mail_check
+    store = {"offers": {"m": {"address": "Margaretenstraße 20HH, 10317 Berlin"}}}
+    assert mail_check.find_offer(store, "Anfrage zu Wohnungsangebot: Margaretenstr. 20 HH, 0203, 10317 Berlin",
+                                 any_offer=True) == "m"
+    assert mail_check.norm("Dunckerstr. 43 in Berlin") == "dunckerstr 43 in berlin"
+
+
 def test_dream_tab():
     import ibw_bot
     from datetime import datetime, timezone
