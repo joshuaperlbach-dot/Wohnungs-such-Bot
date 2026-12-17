@@ -7993,7 +7993,7 @@
    ]
   }
  },
- "updated": "2026-12-17T08:40:07Z",
+ "updated": "2026-12-17T08:42:25Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8058,7 +8058,7 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-17T08:40:07Z",
+ "last_auto": "2026-12-17T08:42:25Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8419,104 +8419,6 @@
    "dream": 73,
    "why_not": [
     "1465 € warm",
-    "Tempelhof-Schöneberg"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25473": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1150-00504-0099-0402.html",
-   "title": "2-Zimmer-Wohnung in Tempelhof sucht neue Mieter!",
-   "address": "Friedrich-Wilhelm-Straße 49, 12103 Berlin",
-   "bezirk": "Tempelhof-Schöneberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796892064-OQ9XNPJTf2.webp?q=80&w=900&fm=jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_d0961db2-4d9b-4e27-ba69-d13cd5245a41.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/2/7/csm_7327-degewo_98d0bcb0-6f57-4b62-8d4d-c6990bf9d380_03b119aa7d.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_d5170d0f-bee1-4a8b-ad4f-ec372a22d451.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_74db0e2e-f265-4901-a8e7-a33702bb0259.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_06498fad-c102-43ad-8a63-f2fa9fcdb308.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_1022f636-577d-4483-aff5-58a763f6306b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_03688d94-7c63-4888-9a45-ada0f27cf0d2.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_dcc269e8-373d-4526-831d-5ab3275c308e.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_fc677852-690e-4998-82f8-bd27288b161b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_a2df284f-91a8-4f33-8253-f1c0cfbc9346.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_9a0e7c85-8bcc-4435-8d16-567cecc83fcf.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7327-degewo_d5274c07-0984-46a5-93cb-7639d03c8927.jpg"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/9/csm_7327-degewo_3367ae31-6ec3-44f9-ab09-a19dc781d693_cc638f43fd.jpg"
-   ],
-   "rooms": 2,
-   "price": 827.51,
-   "cold": 588.17,
-   "size": 61.53,
-   "floor": 4,
-   "levels": 4,
-   "year": 1930,
-   "stars": 3,
-   "why": "61.53 m², zur Arbeit (Luftlinie) Kreuzberg ~5.9 km, Hohenschönhausen ~13.3 km, Kiez wenig los (27 Lokale/Läden), Park nah, 1,5 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1930",
-   "points": 66,
-   "parts": {
-    "Kosten": [
-     13.8,
-     20
-    ],
-    "Kiez": [
-     5.6,
-     16
-    ],
-    "Lage": [
-     1.8,
-     8
-    ],
-    "Zentrum": [
-     6.6,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     7.6,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-10T08:41:04.000000Z",
-   "request_url": null,
-   "coord": [
-    52.45913895,
-    13.37137307
-   ],
-   "dream": 65,
-   "why_not": [
     "Tempelhof-Schöneberg"
    ],
    "dream_checked": true
