@@ -4387,92 +4387,6 @@
    "reply": "absage",
    "reply_at": "2026-12-15T09:05:57Z"
   },
-  "ibw-25490": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-71802-0026-0302.html",
-   "title": "Singlewohnung",
-   "address": "Löbauer Weg 28, 12587 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_af08fd6f-ef71-4663-8b9e-d3e19341fa9d.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_a92d92dc-6548-4968-97b5-abde5787b7e4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_f1eedf25-4a5b-4a87-af54-e7107657d505.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_21ec8815-32d8-447a-9864-173494f35c4b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_1aa06196-3ac5-40b9-9332-2832a4625673.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7341-degewo_98c7104f-54d3-4407-9a55-f9e2cdba3012.jpg"
-   ],
-   "rooms": 1,
-   "price": 523.41,
-   "cold": 366.84,
-   "size": 37.64,
-   "floor": 3,
-   "levels": 3,
-   "year": 1957,
-   "stars": 2,
-   "why": "37.64 m², zur Arbeit (Luftlinie) Kreuzberg ~14.5 km, Hohenschönhausen ~13.1 km, Kiez wenig los (3 Lokale/Läden), Park nah, 10,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 3. Etage, Baujahr 1957",
-   "points": 46,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.2,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     3.2,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     0.8,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-12-10T12:42:04Z",
-   "coord": [
-    52.45511464,
-    13.61451096
-   ],
-   "photo_tries": 0,
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/a/csm_7341-degewo_7a23a619-5c32-4cd6-ad14-1e85f58a0d63_606d44dff9.jpg"
-   ]
-  },
   "ibw-25491": {
    "source": "ibw",
    "company": "degewo",
@@ -7903,7 +7817,7 @@
    "online_since": "2026-12-17T09:51:08Z"
   }
  },
- "updated": "2026-12-17T12:40:40Z",
+ "updated": "2026-12-17T12:42:57Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7968,7 +7882,7 @@
    "chars": 1914
   }
  ],
- "last_auto": "2026-12-17T12:40:40Z",
+ "last_auto": "2026-12-17T12:42:57Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
