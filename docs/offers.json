@@ -7984,16 +7984,10 @@
    "online_since": "2026-12-17T09:51:08Z"
   }
  },
- "updated": "2026-12-17T09:59:14Z",
+ "updated": "2026-12-17T10:01:36Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-14T13:25:15Z",
-   "kind": "formular",
-   "matched": true,
-   "chars": 2764
-  },
   {
    "at": "2026-12-14T13:35:48Z",
    "kind": "eingang",
@@ -8047,9 +8041,15 @@
    "kind": "antwort",
    "matched": false,
    "chars": 2372
+  },
+  {
+   "at": "2026-12-17T10:00:13Z",
+   "kind": "bestaetigung",
+   "matched": false,
+   "chars": 3650
   }
  ],
- "last_auto": "2026-12-17T09:59:14Z",
+ "last_auto": "2026-12-17T10:01:36Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
