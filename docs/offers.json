@@ -7734,7 +7734,7 @@
    "termin": "2026-12-15T09:00:00Z"
   }
  },
- "updated": "2026-12-17T14:35:22Z",
+ "updated": "2026-12-17T14:37:57Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7799,7 +7799,7 @@
    "chars": 1914
   }
  ],
- "last_auto": "2026-12-17T14:35:22Z",
+ "last_auto": "2026-12-17T14:37:57Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
