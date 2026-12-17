@@ -4387,95 +4387,6 @@
    "reply": "absage",
    "reply_at": "2026-12-15T09:05:57Z"
   },
-  "ibw-25478": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1150-00403-0243-0602.html",
-   "title": "1-Zimmerwohnung im Kiez",
-   "address": "Naunynstraße 9, 10997 Berlin",
-   "bezirk": "Friedrichshain-Kreuzberg",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_06667083-70ed-4841-8016-a81ee3f7dcb6.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/8/csm_7331-degewo_86dd64d3-098e-4c6e-bc5e-a27a469832c4_49c4385396.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_b4384bbf-15ac-41bf-8c10-6840cf4141ac.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_1d67dd00-b2ae-441e-acb3-6f71a72154c4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_15510929-1ce1-4759-81ed-94ecdb19f0e4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_0e77c6fa-47e4-4dd3-be0f-66c950566e3b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_11252d9d-6598-4797-9d7f-d0aa0fdf83f9.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7331-degewo_57d7203c-e049-4487-8225-6c1c0185c16e.jpg"
-   ],
-   "rooms": 1,
-   "price": 600.13,
-   "cold": 410.71,
-   "size": 39.22,
-   "floor": 6,
-   "levels": 7,
-   "year": 1978,
-   "stars": 4,
-   "why": "39.22 m², zur Arbeit (Luftlinie) Kreuzberg ~0.7 km, Hohenschönhausen ~7.4 km, Kiez lebendig (366 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 6. Etage, Baujahr 1978",
-   "points": 74,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     16.0,
-     16
-    ],
-    "Lage": [
-     5.6,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     2.1,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     3.0,
-     5
-    ],
-    "Größe": [
-     1.2,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-10T09:28:04Z",
-   "coord": [
-    52.5010029,
-    13.42496912
-   ],
-   "photo_tries": 0,
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/2/d/csm_7331-degewo_228bbcc3-4a23-4be2-80e4-7fce2f0d941b_bb7f27446b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/b/9/csm_7331-degewo_44a45e87-dcf3-4182-a81e-7a5037ce6bb1_a55b86a324.jpg"
-   ]
-  },
   "ibw-25485": {
    "source": "ibw",
    "company": "degewo",
@@ -7993,7 +7904,7 @@
    ]
   }
  },
- "updated": "2026-12-17T09:26:46Z",
+ "updated": "2026-12-17T09:28:52Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8058,95 +7969,11 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-17T09:26:46Z",
+ "last_auto": "2026-12-17T09:28:52Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
  "dream": {
-  "ibw-25477": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1150-00405-0012-0202.html",
-   "title": "2-Zimmerwohnung im Kiez",
-   "address": "Waldemarstraße 92, 10997 Berlin",
-   "bezirk": "Friedrichshain-Kreuzberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796894825-fWQMQPuZvW.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 2,
-   "price": 963.5,
-   "cold": 611.61,
-   "size": 66.27,
-   "floor": 2,
-   "levels": 5,
-   "year": 1977,
-   "stars": 3,
-   "why": "66.27 m², zur Arbeit (Luftlinie) Kreuzberg ~0.8 km, Hohenschönhausen ~7.3 km, Kiez lebendig (332 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 2. Etage, Baujahr 1977",
-   "points": 68,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     16.0,
-     16
-    ],
-    "Lage": [
-     5.6,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     2.1,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     8.9,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-10T09:27:05.000000Z",
-   "request_url": null,
-   "coord": [
-    52.5015963,
-    13.42612382
-   ],
-   "dream": 86,
-   "why_not": [
-    "964 € warm"
-   ],
-   "dream_checked": true
-  },
   "ibw-25535": {
    "source": "ibw",
    "company": "degewo",
