@@ -7644,9 +7644,97 @@
    "requested_at": "2026-12-17T09:52:00Z",
    "confirm": "bestaetigt",
    "photos_kept": true
+  },
+  "gewobag-0100-02520-0501-0265": {
+   "source": "mail",
+   "company": "gewobag",
+   "title": "Singleappartement mit Balkon (nach Besichtigung angeboten)",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02520-0501-0265",
+   "address": "Große-Leege-Straße 68, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/813a2ab72c69/01.jpg",
+    "img/813a2ab72c69/02.jpg",
+    "img/813a2ab72c69/03.jpg",
+    "img/813a2ab72c69/04.jpg",
+    "img/813a2ab72c69/05.jpg"
+   ],
+   "plans": [
+    "img/813a2ab72c69/grundriss-01.png"
+   ],
+   "photos_kept": true,
+   "rooms": 1,
+   "price": 539.53,
+   "cold": 388.53,
+   "size": 37.18,
+   "floor": 2,
+   "stars": 3,
+   "why": "37.18 m², zur Arbeit (Luftlinie) Kreuzberg ~6.2 km, Hohenschönhausen ~1.4 km, Kiez wenig los (32 Lokale/Läden), Park nah, 2,3 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage",
+   "points": 57,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     6.4,
+     16
+    ],
+    "Lage": [
+     4.2,
+     8
+    ],
+    "Zentrum": [
+     4.8,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     4.0,
+     8
+    ],
+    "Hochhaus": [
+     2.5,
+     5
+    ],
+    "Größe": [
+     0.6,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-15T17:30:46Z",
+   "coord": [
+    52.5386,
+    13.4899
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-15T17:30:46Z",
+   "via": "mail",
+   "reply": "einladung",
+   "reply_at": "2026-12-15T17:31:59Z",
+   "termin": "2026-12-15T09:00:00Z"
   }
  },
- "updated": "2026-12-17T14:28:18Z",
+ "updated": "2026-12-17T14:30:39Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7711,7 +7799,7 @@
    "chars": 1914
   }
  ],
- "last_auto": "2026-12-17T14:28:18Z",
+ "last_auto": "2026-12-17T14:30:39Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
