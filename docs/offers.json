@@ -4266,97 +4266,6 @@
    "requested_at": "2026-12-09T15:09:20Z",
    "photos_kept": true
   },
-  "ibw-25471": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W3110-00614-0005-0202.html",
-   "title": "2-Zimmer-Wohnung in Britz sucht neue Mieter!",
-   "address": "Am Straßenbahnhof 30, 12347 Berlin",
-   "bezirk": "Neukölln",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7325-degewo_8225289d-b96e-4b7d-8a8c-a2e7430bbd59.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7325-degewo_78304001-e148-48a1-a349-7c79ab8055c0.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/2/csm_7325-degewo_9719c845-2175-4e95-a515-395469daacfa_90f0e75e6a.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7325-degewo_7fe09c01-c620-401f-b403-81f95b2618ac.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7325-degewo_e00f1faf-1353-4be1-92f9-7c608b5da3f4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7325-degewo_5c4af96c-847a-4fe3-92f9-2f378de46f40.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7325-degewo_91939ab9-abfd-4c5b-a655-29728fca13c7.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7325-degewo_6d64c32d-c0e3-467d-bb94-77b4e6536f5d.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7325-degewo_7b5d3a46-9ae5-4f80-b456-3b142b53df15.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7325-degewo_eaa11488-08bc-4b29-a7c9-0a68f49aee5a.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7325-degewo_d69ec22d-71b1-4ec9-a713-63ca3e46e8a8.jpg"
-   ],
-   "rooms": 2,
-   "price": 697.31,
-   "cold": 511.45,
-   "size": 57.19,
-   "floor": 2,
-   "levels": 4,
-   "year": 1963,
-   "stars": 3,
-   "why": "57.19 m², zur Arbeit (Luftlinie) Kreuzberg ~5.7 km, Hohenschönhausen ~11.5 km, Kiez wenig los (54 Lokale/Läden), Park nah, 1,4 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1963",
-   "points": 70,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     8.6,
-     16
-    ],
-    "Lage": [
-     2.1,
-     8
-    ],
-    "Zentrum": [
-     6.9,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.3,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-10T08:37:05Z",
-   "coord": [
-    52.45488598,
-    13.43289806
-   ],
-   "photo_tries": 0,
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/f/5/csm_7325-degewo_e1c29259-97a8-406f-a06e-a3ebbca1f406_b31b3c4437.jpg"
-   ]
-  },
   "ibw-25472": {
    "source": "ibw",
    "company": "degewo",
@@ -8084,7 +7993,7 @@
    ]
   }
  },
- "updated": "2026-12-17T08:35:19Z",
+ "updated": "2026-12-17T08:37:58Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8149,7 +8058,7 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-17T08:35:19Z",
+ "last_auto": "2026-12-17T08:37:58Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
