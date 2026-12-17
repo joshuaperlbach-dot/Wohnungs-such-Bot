@@ -7993,16 +7993,10 @@
    "online_since": "2026-12-17T09:51:08Z"
   }
  },
- "updated": "2026-12-17T10:53:48Z",
+ "updated": "2026-12-17T10:56:05Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-15T17:23:28Z",
-   "kind": "einladung",
-   "matched": true,
-   "chars": 2871
-  },
   {
    "at": "2026-12-15T17:23:28Z",
    "kind": "antwort",
@@ -8056,9 +8050,15 @@
    "kind": "eingang",
    "matched": false,
    "chars": 1930
+  },
+  {
+   "at": "2026-12-17T10:54:49Z",
+   "kind": "eingang",
+   "matched": false,
+   "chars": 1914
   }
  ],
- "last_auto": "2026-12-17T10:53:48Z",
+ "last_auto": "2026-12-17T10:56:05Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
