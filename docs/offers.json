@@ -7569,15 +7569,15 @@
    "address": "Margaretenstraße 20HH, 10317 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/6/3/csm_e2d257d7da0a1d3e65b59a357a73303d_8e8332931b.webp",
-    "https://www.howoge.de/fileadmin/_processed_/d/3/csm_bab93f7648bb0c588d3b4f7d24c4c10e_6dacb72f14.webp",
-    "https://www.howoge.de/fileadmin/_processed_/0/6/csm_86aa8ba8920be1781c29ac986b19d47d_53c388ab38.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+    "img/62004dd0a25a/01.jpg",
+    "img/62004dd0a25a/02.webp",
+    "img/62004dd0a25a/03.webp",
+    "img/62004dd0a25a/04.webp",
+    "img/62004dd0a25a/05.webp"
    ],
    "photos_checked": 9,
    "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/1/8/csm_0ece4767b26ca154b89d38e24405c1a9_f8a4eb1eb2.webp"
+    "img/62004dd0a25a/grundriss-01.webp"
    ],
    "rooms": 1,
    "price": 569.53,
@@ -7639,10 +7639,14 @@
      5
     ]
    },
-   "online_since": "2026-12-17T09:51:08Z"
+   "online_since": "2026-12-17T09:51:08Z",
+   "requested": "gesendet",
+   "requested_at": "2026-12-17T09:52:00Z",
+   "confirm": "bestaetigt",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-17T14:23:03Z",
+ "updated": "2026-12-17T14:25:45Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7707,7 +7711,7 @@
    "chars": 1914
   }
  ],
- "last_auto": "2026-12-17T14:23:03Z",
+ "last_auto": "2026-12-17T14:25:45Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8248,5 +8252,6 @@
  "fix_cauerstr": 1,
  "fix_leege": 1,
  "mail_texts": 1,
- "fix_leege2": 1
+ "fix_leege2": 1,
+ "fix_margareten": 1
 }
