@@ -1,105 +1,5 @@
 {
  "offers": {
-  "ibw-24541": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00273-0103-0030",
-   "title": "Singlewohnung ohne WBS im Hinterhaus",
-   "address": "Lychener Straße 56, 10437 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "img/1a63a7c3439b/01.jpg",
-    "img/1a63a7c3439b/02.jpg",
-    "img/1a63a7c3439b/03.jpg",
-    "img/1a63a7c3439b/04.jpg",
-    "img/1a63a7c3439b/05.jpg"
-   ],
-   "photos_checked": 9,
-   "rooms": 1,
-   "price": 688.66,
-   "cold": 443.66,
-   "size": 36.5,
-   "floor": 4,
-   "levels": 5,
-   "year": 1906,
-   "stars": 4,
-   "why": "36.5 m², ~4.6 km zur Arbeit (Luftlinie), Kiez lebendig (408 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, 4. Etage, Baujahr 1906",
-   "points": 73,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     16.0,
-     16
-    ],
-    "Lage": [
-     4.5,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     1.8,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     0.4,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-17T21:01:07Z",
-   "coord": [
-    52.54470943,
-    13.41896002
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-11-17T22:49:18Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 11,
-   "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00273-0103-0030/gewobag_bb974cc7-4913-46d2-95d2-81bf5ba36211.gif"
-   ],
-   "reply": "absage",
-   "reply_at": "2026-12-07T10:40:41Z",
-   "mails": [
-    {
-     "id": "99f450c62f63f7c6",
-     "at": "2026-12-07T10:31:14Z",
-     "from": "gewobag.de",
-     "kind": "absage",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-24593": {
    "source": "ibw",
    "company": "howoge",
@@ -7814,7 +7714,7 @@
    ]
   }
  },
- "updated": "2026-12-17T21:00:44Z",
+ "updated": "2026-12-17T21:02:54Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7879,7 +7779,7 @@
    "chars": 1914
   }
  ],
- "last_auto": "2026-12-17T21:00:44Z",
+ "last_auto": "2026-12-17T21:02:54Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
