@@ -7902,9 +7902,89 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/2/csm_7441-degewo_b74df226-6154-4812-af5c-6e5b20a0422d_66ec3589b2.jpg"
    ]
+  },
+  "ibw-25627": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-24040-17.html?t=ibw",
+   "title": "Nahe Bahnhof Lichtenberg",
+   "address": "Margaretenstraße 20HH, 10317 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/6/3/csm_e2d257d7da0a1d3e65b59a357a73303d_8e8332931b.webp",
+    "https://www.howoge.de/fileadmin/_processed_/d/3/csm_bab93f7648bb0c588d3b4f7d24c4c10e_6dacb72f14.webp",
+    "https://www.howoge.de/fileadmin/_processed_/0/6/csm_86aa8ba8920be1781c29ac986b19d47d_53c388ab38.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/1/8/csm_0ece4767b26ca154b89d38e24405c1a9_f8a4eb1eb2.webp"
+   ],
+   "rooms": 1,
+   "price": 569.53,
+   "cold": 396.94,
+   "size": 44.66,
+   "floor": 2,
+   "levels": 4,
+   "year": 1900,
+   "stars": 3,
+   "why": "44.66 m², 2. Etage, Baujahr 1900",
+   "points": 62,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     8.0,
+     16
+    ],
+    "Lage": [
+     4.0,
+     8
+    ],
+    "Zentrum": [
+     5.0,
+     10
+    ],
+    "ÖPNV": [
+     1.5,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     2.8,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-17T09:51:08Z"
   }
  },
- "updated": "2026-12-17T09:52:23Z",
+ "updated": "2026-12-17T09:54:38Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7969,7 +8049,7 @@
    "chars": 2372
   }
  ],
- "last_auto": "2026-12-17T09:52:23Z",
+ "last_auto": "2026-12-17T09:54:38Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
