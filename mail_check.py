@@ -97,6 +97,7 @@ def norm(text):
     kodierten Sonderzeichen ("straÃŸe") noch passen."""
     t = "".join(c if ord(c) < 128 else " " if c.isspace() else "" for c in text.lower())
     t = re.sub(r"[^a-z0-9]+", " ", t)
+    t = re.sub(r"\b(\d+) (hh|vh|gh|sf|qg|[a-h])\b", r"\1\2", t)  # "20 HH" == "20HH" (17.12.2026 Margaretenstr.)
     return re.sub(r"stra(?:ss)?e\b|str\b", "str", t).strip()
 
 
@@ -485,6 +486,13 @@ def main():
                 o.update(requested="gesendet", reply="einladung", termin=o.get("termin") or "2026-12-15T09:00:00Z")
                 o.setdefault("reply_at", "2026-12-11T12:00:00Z")
         store["fix_leege"] = 1
+        offers.save(store, now)
+    if store.get("fix_margareten") != 1:
+        # 17.12.2026: HOWOGE-Anfrage kam an (Bestätigungslink und Eingang per Mail), der Bot meldete "fehler"
+        for o in store["offers"].values():
+            if str(o.get("address", "")).startswith("Margaretenstraße 20HH") and not o.get("requested"):
+                o.update(requested="gesendet", requested_at="2026-12-17T09:52:00Z", confirm="bestaetigt")
+        store["fix_margareten"] = 1
         offers.save(store, now)
     if store.get("fix_leege2") != 1:
         # 15.12.2026: Gewobag-Terminerinnerung ("Termin ändern/absagen") wurde als Absage gewertet

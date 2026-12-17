@@ -53,10 +53,13 @@ def send_request(listing, person, send):
         return "fehler", f"HTTP {resp.status_code}"
     resp_soup = BeautifulSoup(resp.text, "html.parser")
     resp_text = resp_soup.get_text(" ", strip=True)
-    if (re.search(r"bereits.*(beworben|angefragt)|schon.*angefragt|nicht mehr verfügbar|ungültig|fehler aufgetreten|captcha",
-                  resp_text, re.I)
-            or (resp_soup.find(attrs={"name": f"{P}[email]"}) and resp_soup.select(".has-error, .alert-danger, .error"))):
+    if re.search(r"bereits.*(beworben|angefragt)|schon.*angefragt|nicht mehr verfügbar|ungültig|fehler aufgetreten|captcha",
+                 resp_text, re.I):
         return "fehler", "Formular nicht angenommen (Fehler auf der Seite)"
+    # Nur ein Fehler-Kasten im Seitenaufbau ist kein sicheres Zeichen: am 17.12.2026 (Margaretenstr. 20) kam die
+    # Anfrage trotzdem an. Dann als "unklar" werten, die Bestätigungsmail der HOWOGE klärt es.
+    if resp_soup.find(attrs={"name": f"{P}[email]"}) and resp_soup.select(".has-error, .alert-danger, .error"):
+        return "unklar", "Seite zeigte evtl. einen Fehler, wartet auf den Bestätigungslink per Mail"
     return "unklar", "abgeschickt, wartet auf den Bestätigungslink per Mail"
 
 
