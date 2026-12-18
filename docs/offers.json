@@ -7928,7 +7928,10 @@
    "address": "Grainauer Straße 15, 10777 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797594423-wDBfIvQIKw.webp?q=80&w=900&fm=jpg"
+    "img/5c10813c8d02/01.jpg",
+    "img/5c10813c8d02/02.jpg",
+    "img/5c10813c8d02/03.webp",
+    "img/5c10813c8d02/04.jpg"
    ],
    "rooms": 1,
    "price": 567.18,
@@ -7995,10 +7998,17 @@
     52.49635238,
     13.33489878
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "requested": "gesendet",
+   "requested_at": "2026-12-18T11:51:35Z",
+   "photos_checked": 9,
+   "plans": [
+    "img/5c10813c8d02/grundriss-01.jpg"
+   ],
+   "photos_kept": true
   }
  },
- "updated": "2026-12-18T11:50:40Z",
+ "updated": "2026-12-18T11:54:33Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8063,7 +8073,7 @@
    "chars": 2870
   }
  ],
- "last_auto": "2026-12-18T11:50:40Z",
+ "last_auto": "2026-12-18T11:54:33Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8593,8 +8603,5 @@
  "fix_leege": 1,
  "mail_texts": 1,
  "fix_leege2": 1,
- "fix_margareten": 1,
- "request_retry": {
-  "ibw-25658": 0
- }
+ "fix_margareten": 1
 }
