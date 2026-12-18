@@ -7919,9 +7919,86 @@
     52.4580276,
     13.53769154
    ]
+  },
+  "ibw-25658": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1150-00213-0028-0402.html",
+   "title": "Nachmieter gesucht!",
+   "address": "Grainauer Straße 15, 10777 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797594423-wDBfIvQIKw.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 1,
+   "price": 567.18,
+   "cold": 422.74,
+   "size": 33.13,
+   "floor": 4,
+   "levels": 6,
+   "year": 1959,
+   "stars": 3,
+   "why": "33.13 m², zur Arbeit (Luftlinie) Kreuzberg ~5.6 km, Hohenschönhausen ~12.7 km, Kiez mittel (129 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 4. Etage, Baujahr 1959",
+   "points": 69,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     12.3,
+     16
+    ],
+    "Lage": [
+     2.1,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-18T11:47:03Z",
+   "coord": [
+    52.49635238,
+    13.33489878
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-18T11:47:45Z",
+ "updated": "2026-12-18T11:50:40Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7986,7 +8063,7 @@
    "chars": 2870
   }
  ],
- "last_auto": "2026-12-18T11:47:45Z",
+ "last_auto": "2026-12-18T11:50:40Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8516,5 +8593,8 @@
  "fix_leege": 1,
  "mail_texts": 1,
  "fix_leege2": 1,
- "fix_margareten": 1
+ "fix_margareten": 1,
+ "request_retry": {
+  "ibw-25658": 0
+ }
 }
