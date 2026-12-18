@@ -7645,7 +7645,16 @@
    "address": "Müggelschlößchenweg 38, 12559 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797588845-TXYFKvQSV2.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_51a393db-a308-4f5e-a392-6e5f60c09131.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_0faddc77-8aee-46f2-a42b-09aa88eb20e6.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_36462fa9-7e3d-4eab-8cb9-fd8ed95b7975.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_ef4e3abe-917b-4145-967c-611675a845c4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_88cd1698-3a56-4f47-bb2b-6de784a2bb2f.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_8a439e4b-3c6e-4aa7-a03a-b9b24d44ec2d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_e1abdd8a-8ba8-4711-b8c9-3c49d00a6145.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_aa0c1b0f-dfe4-40b7-b287-6b6aab21aad5.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_0b4db7b8-4a65-4929-95b3-05cee52273bb.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_b9608be1-bf17-4585-afbd-77454fdb3325.jpg"
    ],
    "rooms": 2,
    "price": 576.14,
@@ -7712,10 +7721,14 @@
     52.44105222,
     13.60050419
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/3/5/csm_7664-degewo_06ac6a30-8749-4dfe-8728-ab1847602a97_8711224ae9.jpg"
+   ]
   }
  },
- "updated": "2026-12-18T10:15:40Z",
+ "updated": "2026-12-18T10:18:30Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7780,7 +7793,7 @@
    "chars": 391
   }
  ],
- "last_auto": "2026-12-18T10:15:40Z",
+ "last_auto": "2026-12-18T10:18:30Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
