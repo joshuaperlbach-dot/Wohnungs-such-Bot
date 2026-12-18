@@ -7714,16 +7714,10 @@
    ]
   }
  },
- "updated": "2026-12-18T00:39:46Z",
+ "updated": "2026-12-18T00:41:56Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-15T17:23:28Z",
-   "kind": "antwort",
-   "matched": true,
-   "chars": 3175
-  },
   {
    "at": "2026-12-15T17:34:42Z",
    "kind": "einladung",
@@ -7777,9 +7771,15 @@
    "kind": "eingang",
    "matched": false,
    "chars": 1914
+  },
+  {
+   "at": "2026-12-18T00:40:40Z",
+   "kind": "absage",
+   "matched": false,
+   "chars": 391
   }
  ],
- "last_auto": "2026-12-18T00:39:46Z",
+ "last_auto": "2026-12-18T00:41:56Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
