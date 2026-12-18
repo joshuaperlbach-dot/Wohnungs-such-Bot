@@ -7726,9 +7726,106 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/3/5/csm_7664-degewo_06ac6a30-8749-4dfe-8728-ab1847602a97_8711224ae9.jpg"
    ]
+  },
+  "ibw-25656": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W3110-02304-0201-0401.html",
+   "title": "Handwerkliches Geschick gefragt - Wir kommen Ihnen entgegen!!!!",
+   "address": "Köpenicker Landstraße 53, 12435 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "img/93643e93d504/01.jpg",
+    "img/93643e93d504/02.webp",
+    "img/93643e93d504/03.webp",
+    "img/93643e93d504/04.webp",
+    "img/93643e93d504/05.webp",
+    "img/93643e93d504/06.webp",
+    "img/93643e93d504/07.jpg",
+    "img/93643e93d504/08.jpg",
+    "img/93643e93d504/09.jpg",
+    "img/93643e93d504/10.webp",
+    "img/93643e93d504/11.jpg",
+    "img/93643e93d504/12.jpg",
+    "img/93643e93d504/13.jpg",
+    "img/93643e93d504/14.jpg",
+    "img/93643e93d504/15.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/93643e93d504/grundriss-01.jpg"
+   ],
+   "rooms": 3,
+   "price": 776.38,
+   "cold": 525.55,
+   "size": 68.35,
+   "floor": 4,
+   "levels": 4,
+   "year": 1932,
+   "stars": 3,
+   "why": "68.35 m², zur Arbeit (Luftlinie) Kreuzberg ~5.0 km, Hohenschönhausen ~8.0 km, Kiez wenig los (9 Lokale/Läden), Park nah, 1,3 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1932",
+   "points": 70,
+   "parts": {
+    "Kosten": [
+     17.9,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     2.6,
+     8
+    ],
+    "Zentrum": [
+     7.0,
+     10
+    ],
+    "ÖPNV": [
+     2.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     9.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     1.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-18T11:37:05Z",
+   "coord": [
+    52.4789629,
+    13.47724962
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-18T11:37:31Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-18T11:36:40Z",
+ "updated": "2026-12-18T11:40:22Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7793,7 +7890,7 @@
    "chars": 391
   }
  ],
- "last_auto": "2026-12-18T11:36:40Z",
+ "last_auto": "2026-12-18T11:40:22Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
