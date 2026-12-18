@@ -7851,9 +7851,92 @@
      "box": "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"
     }
    ]
+  },
+  "ibw-25663": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F0313%2F00162",
+   "title": "Ab sofort verfügbar!",
+   "address": "Werbellinstraße 59, 12053 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "img/2eb2e97db1a7/01.jpg"
+   ],
+   "plans": [
+    "img/2eb2e97db1a7/grundriss-01.jpg"
+   ],
+   "rooms": 1,
+   "price": 484.13,
+   "cold": 309.13,
+   "size": 37.47,
+   "floor": 5,
+   "levels": 6,
+   "year": 1977,
+   "stars": 3,
+   "why": "37.47 m², zur Arbeit (Luftlinie) Kreuzberg ~3.1 km, Hohenschönhausen ~9.3 km, Kiez lebendig (301 Lokale/Läden), innerhalb S-Bahn-Ring, Aufzug, 5. Etage, Baujahr 1977",
+   "points": 66,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     14.4,
+     16
+    ],
+    "Lage": [
+     4.3,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     2.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.7,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-18T14:22:06Z",
+   "coord": [
+    52.47780871,
+    13.42937887
+   ],
+   "requested": "unklar",
+   "requested_at": "2026-12-18T14:23:40Z",
+   "photo_tries": 1,
+   "photos_kept": true
   }
  },
- "updated": "2026-12-18T14:22:51Z",
+ "updated": "2026-12-18T14:25:35Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7918,7 +8001,7 @@
    "chars": 3431
   }
  ],
- "last_auto": "2026-12-18T14:22:51Z",
+ "last_auto": "2026-12-18T14:25:35Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
