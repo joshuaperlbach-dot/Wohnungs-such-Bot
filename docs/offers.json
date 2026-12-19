@@ -1,94 +1,5 @@
 {
  "offers": {
-  "ibw-24593": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27676-159.html?t=ibw",
-   "title": "Handwerker:in-Objekt mit viel Potenzial",
-   "address": "Weitlingstraße 109, 10317 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/9ae11b0ad7ab/01.jpg",
-    "img/9ae11b0ad7ab/02.jpg",
-    "img/9ae11b0ad7ab/03.webp",
-    "img/9ae11b0ad7ab/04.webp",
-    "img/9ae11b0ad7ab/05.webp",
-    "img/9ae11b0ad7ab/06.webp",
-    "img/9ae11b0ad7ab/07.webp",
-    "img/9ae11b0ad7ab/08.webp"
-   ],
-   "photos_checked": 9,
-   "rooms": 2,
-   "price": 800.51,
-   "cold": 534.64,
-   "size": 58.0,
-   "floor": 3,
-   "levels": 4,
-   "year": 1955,
-   "stars": 3,
-   "why": "58 m², ~5.6 km zur Arbeit (Luftlinie), Kiez wenig los (56 Lokale/Läden), Park nah, 1,6 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 3. Etage, Baujahr 1955",
-   "points": 66,
-   "parts": {
-    "Kosten": [
-     16.0,
-     20
-    ],
-    "Kiez": [
-     8.7,
-     16
-    ],
-    "Lage": [
-     3.2,
-     8
-    ],
-    "Zentrum": [
-     6.4,
-     10
-    ],
-    "ÖPNV": [
-     1.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     3.2,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.6,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-11-19T07:22:08Z",
-   "coord": [
-    52.50180219,
-    13.49369662
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-11-19T07:52:51Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 12
-  },
   "ibw-24604": {
    "source": "ibw",
    "company": "howoge",
@@ -8015,7 +7926,7 @@
    ]
   }
  },
- "updated": "2026-12-19T07:21:25Z",
+ "updated": "2026-12-19T07:23:40Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8080,7 +7991,7 @@
    "chars": 3431
   }
  ],
- "last_auto": "2026-12-19T07:21:25Z",
+ "last_auto": "2026-12-19T07:23:40Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
