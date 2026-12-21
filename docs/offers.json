@@ -7927,18 +7927,106 @@
     "img/5212678831f3/grundriss-01.jpg"
    ],
    "photos_kept": true
+  },
+  "ibw-25678": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-26767-41.html?t=ibw",
+   "title": "2 Zimmer Wohnung zur eignen Gestaltung",
+   "address": "Heinrichstraße 19, 10317 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/f79afeacffd2/01.jpg",
+    "img/f79afeacffd2/02.webp",
+    "img/f79afeacffd2/03.webp",
+    "img/f79afeacffd2/04.webp",
+    "img/f79afeacffd2/05.webp",
+    "img/f79afeacffd2/06.webp",
+    "img/f79afeacffd2/07.webp",
+    "img/f79afeacffd2/08.webp",
+    "img/f79afeacffd2/09.webp",
+    "img/f79afeacffd2/10.webp",
+    "img/f79afeacffd2/11.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/f79afeacffd2/grundriss-01.webp"
+   ],
+   "rooms": 2,
+   "price": 651.02,
+   "cold": 472.03,
+   "size": 47.84,
+   "floor": 1,
+   "levels": 4,
+   "year": 1930,
+   "stars": 4,
+   "why": "47.84 m², zur Arbeit (Luftlinie) Kreuzberg ~5.5 km, Hohenschönhausen ~5.2 km, Kiez mittel (94 Lokale/Läden), Park nah, 1,8 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1930",
+   "points": 76,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     11.0,
+     16
+    ],
+    "Lage": [
+     3.5,
+     8
+    ],
+    "Zentrum": [
+     6.0,
+     10
+    ],
+    "ÖPNV": [
+     2.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     3.7,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T08:42:06Z",
+   "coord": [
+    52.50365655,
+    13.49786856
+   ],
+   "requested": "gesendet",
+   "confirm": "bestaetigt",
+   "requested_at": "2026-12-21T08:42:59Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-21T08:42:05Z",
+ "updated": "2026-12-21T08:44:40Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-16T07:24:34Z",
-   "kind": "formular",
-   "matched": true,
-   "chars": 2807
-  },
   {
    "at": "2026-12-16T12:34:50Z",
    "kind": "antwort",
@@ -7992,9 +8080,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 3431
+  },
+  {
+   "at": "2026-12-21T08:43:13Z",
+   "kind": "bestaetigung",
+   "matched": true,
+   "chars": 3650
   }
  ],
- "last_auto": "2026-12-21T08:42:05Z",
+ "last_auto": "2026-12-21T08:44:40Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
