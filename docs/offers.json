@@ -7751,7 +7751,13 @@
    "address": "Stillerzeile 31, 12587 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797841744-1LTENUpJCm.webp?q=80&w=900&fm=jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_b717f469-8881-426d-8423-7ab2870b5886.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_a6150f37-1483-4838-98ba-459d7a4de6c1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_1a957f80-7e18-4d8e-840a-612fc8cd1390.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_f4b76ec4-73b0-45c0-8286-a51c56232632.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_b10a0da5-27ea-4216-b935-4d8009d710d8.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_8f614d74-b0b6-4ada-b88c-e0ae9a9b2dfc.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_0625e0e1-1afd-4794-ae61-ae91db9443af.jpg"
    ],
    "rooms": 2,
    "price": 698.21,
@@ -7818,10 +7824,14 @@
     52.45623837,
     13.61346168
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/9/csm_7680-degewo_142ff189-f137-4ec2-978b-6273f4f0a966_48ca1716d7.jpg"
+   ]
   }
  },
- "updated": "2026-12-21T08:30:59Z",
+ "updated": "2026-12-21T08:33:10Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7886,7 +7896,7 @@
    "chars": 3431
   }
  ],
- "last_auto": "2026-12-21T08:30:59Z",
+ "last_auto": "2026-12-21T08:33:10Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
