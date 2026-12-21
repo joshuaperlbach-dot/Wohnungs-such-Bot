@@ -7838,7 +7838,21 @@
    "address": "Akazienallee 41, 14050 Berlin",
    "bezirk": "Charlottenburg-Wilmersdorf",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797841986-aGWKyqYMhr.webp?q=80&w=900&fm=jpg"
+    "img/5212678831f3/01.jpg",
+    "img/5212678831f3/02.webp",
+    "img/5212678831f3/03.webp",
+    "img/5212678831f3/04.webp",
+    "img/5212678831f3/05.jpg",
+    "img/5212678831f3/06.webp",
+    "img/5212678831f3/07.jpg",
+    "img/5212678831f3/08.jpg",
+    "img/5212678831f3/09.jpg",
+    "img/5212678831f3/10.jpg",
+    "img/5212678831f3/11.jpg",
+    "img/5212678831f3/12.jpg",
+    "img/5212678831f3/13.jpg",
+    "img/5212678831f3/14.jpg",
+    "img/5212678831f3/15.jpg"
    ],
    "rooms": 2,
    "price": 603.83,
@@ -7905,10 +7919,17 @@
     52.51969209,
     13.26737497
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "requested": "gesendet",
+   "requested_at": "2026-12-21T08:37:19Z",
+   "photos_checked": 9,
+   "plans": [
+    "img/5212678831f3/grundriss-01.jpg"
+   ],
+   "photos_kept": true
   }
  },
- "updated": "2026-12-21T08:36:07Z",
+ "updated": "2026-12-21T08:39:52Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7973,7 +7994,7 @@
    "chars": 3431
   }
  ],
- "last_auto": "2026-12-21T08:36:07Z",
+ "last_auto": "2026-12-21T08:39:52Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8516,8 +8537,5 @@
  "fix_leege": 1,
  "mail_texts": 1,
  "fix_leege2": 1,
- "fix_margareten": 1,
- "request_retry": {
-  "ibw-25675": 0
- }
+ "fix_margareten": 1
 }
