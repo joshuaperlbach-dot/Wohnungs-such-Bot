@@ -7742,9 +7742,86 @@
     52.4528211,
     13.53652328
    ]
+  },
+  "ibw-25674": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-72301-0010-0101.html",
+   "title": "Nur 1/2 Treppe trennt Sie von Ihrem neuen Zuhause",
+   "address": "Stillerzeile 31, 12587 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797841744-1LTENUpJCm.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 698.21,
+   "cold": 469.87,
+   "size": 53.73,
+   "floor": 1,
+   "levels": 3,
+   "year": 1957,
+   "stars": 2,
+   "why": "53.73 m², zur Arbeit (Luftlinie) Kreuzberg ~14.4 km, Hohenschönhausen ~12.9 km, Kiez wenig los (4 Lokale/Läden), Park nah, 10,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1957",
+   "points": 56,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T08:29:04Z",
+   "coord": [
+    52.45623837,
+    13.61346168
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-21T08:28:41Z",
+ "updated": "2026-12-21T08:30:59Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7809,7 +7886,7 @@
    "chars": 3431
   }
  ],
- "last_auto": "2026-12-21T08:28:41Z",
+ "last_auto": "2026-12-21T08:30:59Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
