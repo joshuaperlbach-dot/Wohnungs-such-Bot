@@ -4582,99 +4582,6 @@
     }
    ]
   },
-  "ibw-25556": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1100-12104-0019-0503.html",
-   "title": "2 Zimmer in der Gropiusstadt",
-   "address": "Lipschitzallee 43, 12353 Berlin",
-   "bezirk": "Neukölln",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_cadf0847-a765-4f49-af34-b0e33a5bd4a2.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_01226b81-ecda-4256-a1da-03e154111804.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/8/csm_7372-degewo_acb08a19-3de3-4b5f-9e8f-001f16761d44_01c1f151e0.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_1efe72a8-112e-4439-baea-9d1cc609d682.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_b67d0f93-690c-4969-a3a1-6e38a4eabc92.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_d4c1f7e4-ea52-4a43-801f-b99bf01859bf.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_5574165b-598e-4220-8e58-cfb0a303df0a.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_61a7afad-7c25-446e-bb79-62fcc7441794.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_64ea1654-1559-4b2e-847d-a5d824d935ca.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_35eed639-4ce4-4951-98c8-41c67a7a6e8b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_2f84b206-3424-43fa-a161-dc919b1679c4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_4c593e9d-3b78-40ca-b6c7-619b5986b468.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_1662dd9e-62d4-42b6-aeea-2e00bb883508.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_f27a0390-ee4d-48cd-9313-9065d53259bc.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/7/8/csm_7372-degewo_f057f9c1-1823-45ac-851a-ea6ce2dd8f64_1fd18b331c.jpg"
-   ],
-   "rooms": 2,
-   "price": 831.46,
-   "cold": 563.87,
-   "size": 66.4,
-   "floor": 5,
-   "levels": 16,
-   "year": 1973,
-   "stars": 2,
-   "why": "66.4 m², zur Arbeit (Luftlinie) Kreuzberg ~9.4 km, Hohenschönhausen ~13.9 km, Kiez wenig los (18 Lokale/Läden), Park nah, 5,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 5. Etage, Baujahr 1973, Hochhaus (16 Etagen)",
-   "points": 43,
-   "parts": {
-    "Kosten": [
-     13.5,
-     20
-    ],
-    "Kiez": [
-     3.9,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     0.0,
-     5
-    ],
-    "Größe": [
-     9.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     0.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-14T13:51:03Z",
-   "coord": [
-    52.4267949,
-    13.46788946
-   ]
-  },
   "ibw-25562": {
    "source": "ibw",
    "company": "gewobag",
@@ -8167,7 +8074,7 @@
    ]
   }
  },
- "updated": "2026-12-21T13:49:55Z",
+ "updated": "2026-12-21T13:52:02Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8232,7 +8139,7 @@
    "chars": 2933
   }
  ],
- "last_auto": "2026-12-21T13:49:55Z",
+ "last_auto": "2026-12-21T13:52:02Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
