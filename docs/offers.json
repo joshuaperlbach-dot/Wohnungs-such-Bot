@@ -7829,9 +7829,86 @@
    "plans": [
     "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/9/csm_7680-degewo_142ff189-f137-4ec2-978b-6273f4f0a966_48ca1716d7.jpg"
    ]
+  },
+  "ibw-25675": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W3110-00324-0043-0201.html",
+   "title": "2 Zimmer Wohnung in Charlottenburg",
+   "address": "Akazienallee 41, 14050 Berlin",
+   "bezirk": "Charlottenburg-Wilmersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797841986-aGWKyqYMhr.webp?q=80&w=900&fm=jpg"
+   ],
+   "rooms": 2,
+   "price": 603.83,
+   "cold": 404.83,
+   "size": 47.61,
+   "floor": 2,
+   "levels": 3,
+   "year": 1926,
+   "stars": 3,
+   "why": "47.61 m², zur Arbeit (Luftlinie) Kreuzberg ~10.2 km, Hohenschönhausen ~16.1 km, Kiez wenig los (6 Lokale/Läden), 1,2 km außerhalb S-Bahn-Ring, 2. Etage, Baujahr 1926",
+   "points": 59,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     1.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     7.4,
+     10
+    ],
+    "ÖPNV": [
+     1.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     3.6,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T08:33:06Z",
+   "coord": [
+    52.51969209,
+    13.26737497
+   ],
+   "photo_tries": 1
   }
  },
- "updated": "2026-12-21T08:33:10Z",
+ "updated": "2026-12-21T08:36:07Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7896,7 +7973,7 @@
    "chars": 3431
   }
  ],
- "last_auto": "2026-12-21T08:33:10Z",
+ "last_auto": "2026-12-21T08:36:07Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8439,5 +8516,8 @@
  "fix_leege": 1,
  "mail_texts": 1,
  "fix_leege2": 1,
- "fix_margareten": 1
+ "fix_margareten": 1,
+ "request_retry": {
+  "ibw-25675": 0
+ }
 }
