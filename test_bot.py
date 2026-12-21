@@ -1598,6 +1598,15 @@ def test_house_number_with_letters():
     assert mail_check.norm("Dunckerstr. 43 in Berlin") == "dunckerstr 43 in berlin"
 
 
+def test_unclear_wohnungshelden_request_asks_to_do_it_by_hand():
+    import ibw_bot
+    l = {"price": 700.0, "company": "stadtundland", "rooms": 2, "url": "https://x/1", "address": "Richardplatz 7",
+         "plz": "12055", "bezirk": "Neukölln"}
+    text = ibw_bot.describe(l, "★★★★", "", ("unklar", "abgeschickt, keine Bestätigung erkannt"))
+    assert text.startswith("BITTE SELBST ANFRAGEN")
+    assert not ibw_bot.describe(dict(l, company="howoge"), "★★★★", "", ("unklar", "x")).startswith("BITTE")
+
+
 def test_dream_tab():
     import ibw_bot
     from datetime import datetime, timezone

@@ -321,3 +321,4 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
 - 15.12.2026: Gewobag-Terminerinnerung ("Termin ändern/absagen") als Absage gewertet. DECLINE "\bAbsage\b", Terminerinnerung zählt als Eingang, Gewobag-Terminzeit wird gelesen. Große-Leege zurückgesetzt.
 - 17.12.2026: HOWOGE Margaretenstr. 20HH: Bot meldete "Fehler auf der Seite" (auch bei Josh von Hand), Anfrage kam aber an. Fehler-Kasten allein -> "unklar" statt "fehler". norm(): "20 HH" == "20HH". Eingetragen.
 - 17.12.2026: Kachel Große-Leege-Str. 68 (Gewobag, nach Besichtigung angeboten) von Hand über docs/restore_offers.json, Fotos/Grundriss in docs/img/813a2ab72c69.
+- 21.12.2026: Gewobag/Stadt und Land automatisch (Wohnungshelden, reCAPTCHA): 8.-18.12. kamen 12 von 14 "unklar"-Anfragen nicht an (keine Bestätigungsmail). Push bei "unklar" jetzt dringend: "BITTE SELBST ANFRAGEN".

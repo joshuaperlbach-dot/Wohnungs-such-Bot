@@ -211,6 +211,10 @@ def describe(l, stars, why, request=None):
     line += f"\n{l['address']}, {l['plz']} {l['bezirk']}\n{link}"
     if request:
         line += f"\nAnfrage: {request[0]} ({request[1]})"
+        # Gewobag/Stadt und Land (Wohnungshelden-Formular mit reCAPTCHA): ohne Bestätigung auf der Seite kam
+        # die Anfrage 8.-18.12.2026 in 12 von 14 Fällen nicht an. Dann lieber gleich selbst anfragen.
+        if request[0] == "unklar" and l["company"] in ("gewobag", "stadtundland", "berlinovo"):
+            line = "BITTE SELBST ANFRAGEN – automatisch wohl nicht angekommen\n" + line
     return line
 
 
@@ -621,7 +625,11 @@ def main():
                        f"die besten {len(top)}:\n\n" + "\n\n".join(describe(l, s, w) for _, l, s, w, _ in top))
     else:
         for _, l, stars, why, request in hits:
-            wbm_bot.notify(describe(l, stars, why, request))
+            text = describe(l, stars, why, request)
+            if text.startswith("BITTE SELBST"):
+                wbm_bot.notify(text, urgent=True)
+            else:
+                wbm_bot.notify(text)
 
     seen |= {l["id"] for l in new}
     SEEN_FILE.write_text(json.dumps(sorted(seen)))
