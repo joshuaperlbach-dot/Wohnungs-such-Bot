@@ -323,3 +323,4 @@ eingedunkelt (kein API-Schlüssel nötig). history.json enthält jetzt auch addr
 - 17.12.2026: Kachel Große-Leege-Str. 68 (Gewobag, nach Besichtigung angeboten) von Hand über docs/restore_offers.json, Fotos/Grundriss in docs/img/813a2ab72c69.
 - 21.12.2026: Gewobag/Stadt und Land automatisch (Wohnungshelden, reCAPTCHA): 8.-18.12. kamen 12 von 14 "unklar"-Anfragen nicht an (keine Bestätigungsmail). Push bei "unklar" jetzt dringend: "BITTE SELBST ANFRAGEN".
 - 21.12.2026: App markiert Gewobag/Stadt-und-Land/Berlinovo-Anfragen des Bots ohne Eingangsbestätigung als "Nicht angekommen – selbst anfragen" (botFailed).
+- 21.12.2026: wohnungshelden.send_request schreibt bei "unklar" die Server-Antworten beim Absenden mit (Log + Push), um zu klären, ob Captcha-Sperre oder Formularfehler. Testkandidaten (Richardplatz, Werbellin, Erich-Weinert) waren schon offline.

@@ -281,6 +281,22 @@ def send_request(listing, person, send):
             has_text=re.compile(r"Anfrage versenden", re.I)).first
         if button.count() == 0:
             return "fehler", "kein Absende-Knopf gefunden"
+        # Mitschreiben, was der Server beim Absenden antwortet (21.12.2026: viele "unklar" ohne Eingangsmail;
+        # Captcha-Sperre oder Formularfehler?). Nur Adresse ohne Kennungen, Status, Fehlermeldung, keine Werte.
+        replies = []
+
+        def note(r):
+            if r.request.method in ("POST", "PUT") and ("wohnungshelden" in r.url or "recaptcha" in r.url):
+                path = re.sub(r"/\d{5,}", "", r.url.split("?")[0].split("//", 1)[-1])[-60:]
+                body = ""
+                if r.status >= 400 or "wohnungshelden" in r.url:
+                    try:
+                        body = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+|\d{4,}", "…", r.text())[:120]
+                    except Exception:
+                        pass
+                replies.append(f"{r.request.method} {r.status} {path} {body}".strip())
+
+        page.on("response", note)
         clicked = True  # ab hier kann die Anfrage angekommen sein
         button.click(timeout=10_000)
         for _ in range(30):  # bis zu 15 s auf eine Antwort warten
@@ -290,7 +306,9 @@ def send_request(listing, person, send):
                 return "gesendet", "Bestätigung auf der Seite"
             if REJECTED.search(frame.inner_text("body")):
                 return "fehler", "Formular nicht angenommen (evtl. reCAPTCHA)"
-        return "unklar", "abgeschickt, keine Bestätigung erkannt; wartet auf die Mail"
+        print("Wohnungshelden-Antworten:", replies or "keine POST-Anfrage an den Server")
+        server = "; ".join(replies[-3:]) if replies else "kein Absenden beim Server angekommen"
+        return "unklar", f"abgeschickt, keine Bestätigung erkannt; Server: {server}"[:300]
     except Exception as e:
         return ("unklar" if clicked else "fehler"), type(e).__name__
     finally:
