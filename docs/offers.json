@@ -8069,9 +8069,96 @@
     52.43927717,
     13.60415818
    ]
+  },
+  "ibw-25688": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-20204-0022-0201.html",
+   "title": "Schöne Wohnung mit dem Volkspark Wuhlheide direkt vor der Tür",
+   "address": "An der Wuhlheide 134, 12459 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_137533fe-c214-4662-a6be-b9f21896b91d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_5e314405-fa58-403e-b304-02b113ef6970.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_fa339662-8feb-4f45-ae7d-9f520753ecf0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_770e4668-dc0e-4835-a328-46d406aa58ae.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_b043f4e2-7f37-4fbb-b22c-9efda16337a3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_8aa3189d-36c1-416a-a22b-80d5638d5b78.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_f8f6bdcd-2d76-4ce9-9e4c-dbd43e067589.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_87a61a83-6b68-4393-8709-1e2c302ae712.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/5/csm_7689-degewo_3b12d080-5f3c-4b78-bc1d-400139c32191_96bcc71a95.jpg"
+   ],
+   "rooms": 3,
+   "price": 793.65,
+   "cold": 537.23,
+   "size": 58.28,
+   "floor": 2,
+   "levels": 4,
+   "year": 1958,
+   "stars": 2,
+   "why": "58.28 m², zur Arbeit (Luftlinie) Kreuzberg ~9.4 km, Hohenschönhausen ~10.2 km, Kiez wenig los (17 Lokale/Läden), Park nah, 5,5 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 2. Etage, Baujahr 1958",
+   "points": 53,
+   "parts": {
+    "Kosten": [
+     16.5,
+     20
+    ],
+    "Kiez": [
+     3.7,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     0.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.7,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T13:20:05Z",
+   "coord": [
+    52.46060697,
+    13.5337261
+   ]
   }
  },
- "updated": "2026-12-21T13:19:15Z",
+ "updated": "2026-12-21T13:22:05Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8136,7 +8223,7 @@
    "chars": 1914
   }
  ],
- "last_auto": "2026-12-21T13:19:15Z",
+ "last_auto": "2026-12-21T13:22:05Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
