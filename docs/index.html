@@ -443,6 +443,13 @@ function ago(iso) {
 const COMPANY = { wbm: "WBM", degewo: "degewo", howoge: "HOWOGE", gewobag: "Gewobag", gesobau: "GESOBAU",
                   stadtundland: "Stadt und Land", berlinovo: "Berlinovo" };
 
+const CAPTCHA_FORMS = new Set(["gewobag", "stadtundland", "berlinovo"]);
+function botFailed(o) {
+  return o.requested === "unklar" && CAPTCHA_FORMS.has(o.company) && !o.reply && !o.termin
+    && !(o.mails || []).some(m => m.kind === "eingang")
+    && Date.now() - new Date(o.requested_at || o.online_since).getTime() > 20 * 60e3;  // Mail darf etwas dauern
+}
+
 function state(key, o) {
   if (dropped[key]) return { cls: "declined", label: "Nicht weiter verfolgt", note: "deine Entscheidung", locked: true };
   if (isQuiet(o)) return { cls: "declined", label: "Wohl nichts geworden", note: quietReason(o), locked: true };
@@ -466,6 +473,16 @@ function state(key, o) {
   if (o.confirm === "abgelaufen") return { cls: "declined", label: "Anfrage nicht bestätigt", note: "Link aus der Mail abgelaufen", locked: true };
   if (o.requested === "unklar" && o.confirm === "offen") {
     return { cls: "sent", label: "Anfrage raus", note: "Bestätigung per Mail offen", locked: true };
+  }
+  // Gewobag/Stadt und Land/Berlinovo: Bot-Anfrage ohne Eingangsbestätigung kam meist nicht an (reCAPTCHA)
+  if (botFailed(o)) {
+    if (marks[key]) return { cls: "sent", label: "✓ Von dir angefragt", note: "tippen zum Zurücknehmen", toggle: true };
+    if (opened[key] && !o.gone && Date.now() - new Date(opened[key]).getTime() < HOUR) {
+      return { cls: "ask", label: "Angefragt?", note: "tippen = ja", toggle: true };
+    }
+    if (o.gone) return { cls: "declined", label: "Wohl nicht angekommen", note: "Angebot schon offline", locked: true };
+    return { cls: "late", label: "Nicht angekommen – selbst anfragen ↗", note: "Bot-Anfrage ohne Bestätigung",
+             url: formUrl(o) };
   }
   if (o.requested === "gesendet" || o.requested === "unklar") {
     return { cls: "sent", label: "Angefragt", note: o.via === "mail" ? "Eingang per Mail bestätigt"
