@@ -7982,9 +7982,96 @@
      "box": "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"
     }
    ]
+  },
+  "ibw-25685": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-60218-0231-0803.html",
+   "title": "Platz für Zwei",
+   "address": "Alfred-Randt-Straße 50, 12559 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_fd47359a-b94d-4b06-85fa-aa64104237ba.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_39792b1e-915e-40f8-9445-f4717577f483.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_85ff0100-3974-4b0d-8e41-bf060644d1ae.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_fd1e6406-1ff8-40e8-ae09-eee5bbab4a1b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_3db7547e-d21b-4331-b468-03e6511c1b2f.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_537d24c3-880e-4489-ae4a-4af8496d6434.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_32ad59d0-7932-441e-b7b3-7a53e1729420.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_f3a31189-60db-497c-8032-132c1c671924.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/6/csm_7685-degewo_45b21a69-90b6-4715-8fca-b9cec3995991_f6af75e027.jpg"
+   ],
+   "rooms": 2,
+   "price": 570.95,
+   "cold": 401.39,
+   "size": 50.47,
+   "floor": 8,
+   "levels": 10,
+   "year": 1982,
+   "stars": 2,
+   "why": "50.47 m², zur Arbeit (Luftlinie) Kreuzberg ~14.7 km, Hohenschönhausen ~14.2 km, Kiez wenig los (6 Lokale/Läden), Park nah, 10,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 8. Etage, Baujahr 1982, Hochhaus (10 Etagen)",
+   "points": 49,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     4.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T12:35:04Z",
+   "coord": [
+    52.43927717,
+    13.60415818
+   ]
   }
  },
- "updated": "2026-12-21T12:35:48Z",
+ "updated": "2026-12-21T12:38:18Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8049,7 +8136,7 @@
    "chars": 1914
   }
  ],
- "last_auto": "2026-12-21T12:35:48Z",
+ "last_auto": "2026-12-21T12:38:18Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
