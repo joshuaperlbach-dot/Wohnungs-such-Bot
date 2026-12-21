@@ -6684,9 +6684,18 @@
    "requested": "gesendet",
    "requested_at": "2026-12-15T17:30:46Z",
    "via": "mail",
-   "reply": "einladung",
-   "reply_at": "2026-12-15T17:31:59Z",
-   "termin": "2026-12-15T09:00:00Z"
+   "reply": "absage",
+   "reply_at": "2026-12-21T13:39:17Z",
+   "termin": "2026-12-15T09:00:00Z",
+   "mails": [
+    {
+     "id": "4f3f5a45ecda1fe8",
+     "at": "2026-12-21T13:35:38Z",
+     "from": "gewobag.de",
+     "kind": "absage",
+     "box": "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"
+    }
+   ]
   },
   "ibw-25638": {
    "source": "ibw",
@@ -8158,16 +8167,10 @@
    ]
   }
  },
- "updated": "2026-12-21T13:38:22Z",
+ "updated": "2026-12-21T13:40:33Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-18T11:45:52Z",
-   "kind": "formular",
-   "matched": true,
-   "chars": 2870
-  },
   {
    "at": "2026-12-18T12:08:11Z",
    "kind": "formular",
@@ -8221,9 +8224,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 1914
+  },
+  {
+   "at": "2026-12-21T13:39:17Z",
+   "kind": "absage",
+   "matched": true,
+   "chars": 2933
   }
  ],
- "last_auto": "2026-12-21T13:38:22Z",
+ "last_auto": "2026-12-21T13:40:33Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
