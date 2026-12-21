@@ -8158,7 +8158,7 @@
    ]
   }
  },
- "updated": "2026-12-21T13:31:18Z",
+ "updated": "2026-12-21T13:33:44Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8223,7 +8223,7 @@
    "chars": 1914
   }
  ],
- "last_auto": "2026-12-21T13:31:18Z",
+ "last_auto": "2026-12-21T13:33:44Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8667,6 +8667,205 @@
    "dream": 63,
    "why_not": [
     "1677 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25691": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1400-51811-0069-0306.html",
+   "title": "Ruhige Wohnanlage im Grünen und dennoch zentral gelegen",
+   "address": "Pöhlbergstraße 9, 12685 Berlin",
+   "bezirk": "Marzahn-Hellersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797859923-sYGgxOFmDP.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_37333bac-9766-46e6-b8e8-3eab2cb06fdc.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_aa59727a-4278-4710-8d56-80e2dbb6afd3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_67aac89c-5e69-461d-abce-35e5e8e05eb0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_ed0c7446-81f7-467c-92f9-48d47b36b119.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_0997254f-9ea4-40ad-8893-392b1b8e85f5.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_49741840-51a4-4862-87ea-8151e58ef340.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_a6a5dcfb-69fb-4dd4-9598-1eab175eac81.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_4ff6dcc8-df65-4abf-852e-af38b336bc0b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_e2368031-7ce9-441b-b782-fd2059bc8033.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_91154314-3015-4f84-83a5-f28edce342c7.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_59eeab9d-d8d0-4315-b57f-5641c9c84986.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_2f25581f-2ed8-4aeb-ac9a-0a0cc80a07a9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_ffb32f90-bb4f-4720-9c3b-fdcd3a6a3617.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/1/csm_7030-degewo_4874fdaa-e2bf-4059-ad59-6800fa0e8f58_ef42035e1e.jpg"
+   ],
+   "rooms": 4,
+   "price": 1700.0,
+   "cold": 1445.49,
+   "size": 86.57,
+   "floor": 3,
+   "levels": 6,
+   "year": 2021,
+   "stars": 2,
+   "why": "86.57 m², zur Arbeit (Luftlinie) Kreuzberg ~11.0 km, Hohenschönhausen ~4.5 km, Kiez wenig los (43 Lokale/Läden), Park nah, 7,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 2021",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     7.6,
+     16
+    ],
+    "Lage": [
+     1.5,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T13:32:03.000000Z",
+   "request_url": null,
+   "coord": [
+    52.54321071,
+    13.56630586
+   ],
+   "dream": 63,
+   "why_not": [
+    "1700 € warm",
+    "4 Zimmer",
+    "Marzahn-Hellersdorf"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25690": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1400-51811-0057-0202.html",
+   "title": "Für die kleine Familie, in ruhiger Wohnanlage",
+   "address": "Pöhlbergstraße 9, 12685 Berlin",
+   "bezirk": "Marzahn-Hellersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797859864-otEruFcHwv.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_1c966ca8-d6e1-473b-b8f4-c85e1d602461.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_ecdd51f8-c963-41a8-a7ae-1884fe098127.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_30f758ed-89f7-4290-8d7c-60c8226f1c31.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_a49b2a61-9921-4884-b9ca-8d0985562088.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_de33777d-22ef-476c-b681-394c6c74acf4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_65bfbbbd-6ad3-40c2-8afc-1b9df6778fc3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_d812127f-6860-432a-85bc-edd8eb1d0fb9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_b979d733-3daf-4075-9cb2-61a84c92be46.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_4348944a-8eb5-4505-a82c-48db0ff22483.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_7788de5d-e1ce-4b75-8269-fa73108e0bd9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_522fe935-6431-4440-9ad3-b481df351e30.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/1/csm_7029-degewo_d8b00ca8-072c-4c9e-af52-7696e08aea26_2eacc68f4c.jpg"
+   ],
+   "rooms": 3,
+   "price": 1542.74,
+   "cold": 1304.05,
+   "size": 76.26,
+   "floor": 2,
+   "levels": 6,
+   "year": 2021,
+   "stars": 2,
+   "why": "76.26 m², zur Arbeit (Luftlinie) Kreuzberg ~11.0 km, Hohenschönhausen ~4.5 km, Kiez wenig los (43 Lokale/Läden), Park nah, 7,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 2. Etage, Baujahr 2021",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     7.6,
+     16
+    ],
+    "Lage": [
+     1.5,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T13:31:04.000000Z",
+   "request_url": null,
+   "coord": [
+    52.54321071,
+    13.56630586
+   ],
+   "dream": 63,
+   "why_not": [
+    "1543 € warm",
+    "Marzahn-Hellersdorf"
    ],
    "dream_checked": true
   }
