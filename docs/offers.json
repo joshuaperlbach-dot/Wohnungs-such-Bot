@@ -7962,18 +7962,102 @@
      "box": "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"
     }
    ]
+  },
+  "ibw-25681": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14555-480.html?t=ibw",
+   "title": "1-Zimmer-Wohnung ohne WBS, zum 01.03.2027 frei ",
+   "address": "Klara-Weyl-Straße 21, 10365 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/7418f07f2d1f/01.jpg",
+    "img/7418f07f2d1f/02.webp",
+    "img/7418f07f2d1f/03.webp",
+    "img/7418f07f2d1f/04.webp",
+    "img/7418f07f2d1f/05.webp",
+    "img/7418f07f2d1f/06.webp",
+    "img/7418f07f2d1f/07.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/7418f07f2d1f/grundriss-01.webp"
+   ],
+   "rooms": 1,
+   "price": 768.4,
+   "cold": 608.4,
+   "size": 40.56,
+   "floor": 3,
+   "levels": 6,
+   "year": 2019,
+   "stars": 3,
+   "why": "40.56 m², zur Arbeit (Luftlinie) Kreuzberg ~6.3 km, Hohenschönhausen ~3.4 km, Kiez wenig los (1 Lokale/Läden), Park nah, 2,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 2019",
+   "points": 57,
+   "parts": {
+    "Kosten": [
+     18.5,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     3.5,
+     8
+    ],
+    "Zentrum": [
+     5.0,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     1.6,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T09:41:05Z",
+   "coord": [
+    52.51990379,
+    13.50665018
+   ],
+   "requested": "gesendet",
+   "confirm": "bestaetigt",
+   "requested_at": "2026-12-21T09:42:43Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-21T09:41:43Z",
+ "updated": "2026-12-21T09:44:20Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-17T10:43:47Z",
-   "kind": "eingang",
-   "matched": false,
-   "chars": 1930
-  },
   {
    "at": "2026-12-17T10:54:49Z",
    "kind": "eingang",
@@ -8027,9 +8111,15 @@
    "kind": "formular",
    "matched": true,
    "chars": 2765
+  },
+  {
+   "at": "2026-12-21T09:42:56Z",
+   "kind": "bestaetigung",
+   "matched": true,
+   "chars": 3650
   }
  ],
- "last_auto": "2026-12-21T09:41:43Z",
+ "last_auto": "2026-12-21T09:44:20Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
