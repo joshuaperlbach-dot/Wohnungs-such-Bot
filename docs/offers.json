@@ -4474,177 +4474,6 @@
    ],
    "photos_kept": true
   },
-  "ibw-25538": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F6562%2F00083",
-   "title": "Großzügig und gut angebunden- Otto-Franke-Str. 57, EG MI",
-   "address": "Otto-Franke-Straße 57, 12489 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_966d33bd-a158-4aff-ac88-6f0b05097c89.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_7450a4c0-b712-46ae-aa0c-e34b60f22dea.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_2d5a080a-4f8a-4c04-86ca-7fceeea96f2e.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_bad7f1a7-f9d6-480d-92e7-dc01b2e02ccf.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_a289318f-47ec-4582-ad38-1dce4f5179ee.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6562_AA01_1001_6562.jpg.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6562_GE_011_MO_00083_GR01_1001_6562_00083.jpg.jpg"
-   ],
-   "rooms": 2,
-   "price": 799.45,
-   "cold": 588.45,
-   "size": 59.62,
-   "floor": 0,
-   "levels": 4,
-   "year": 1931,
-   "stars": 2,
-   "why": "59.62 m², zur Arbeit (Luftlinie) Kreuzberg ~12.2 km, Hohenschönhausen ~13.4 km, Kiez wenig los (24 Lokale/Läden), 7,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, EG, Baujahr 1931",
-   "points": 57,
-   "parts": {
-    "Kosten": [
-     16.0,
-     20
-    ],
-    "Kiez": [
-     1.9,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     7.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-14T09:20:06Z",
-   "coord": [
-    52.43373278,
-    13.55301779
-   ]
-  },
-  "ibw-25548": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1140-00667-0294-1404.html",
-   "title": "1 Zimmer in der Gropiusstadt",
-   "address": "Joachim-Gottschalk-Weg 14, 12353 Berlin",
-   "bezirk": "Neukölln",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_a6dc060d-7eb1-4c9b-a65c-ca3b45cbaf31.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/e/d/csm_7368-degewo_5d0ef65e-88d2-45fe-ac84-00a6fedd9ca4_fbda63894e.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_663349bd-bd65-49a5-93be-a934785693fa.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_4700ccb9-b079-4c25-ab16-15a9f99fed09.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_b6a91ca2-ba45-491b-917d-80bcc7400348.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_112cd78b-a60e-4f39-9093-b7aebf1a19e0.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7368-degewo_ffa59eab-b615-40a3-9fc3-92eac54f5a75.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/2/csm_7368-degewo_007b2228-5f80-4ebd-8279-382cb868fe7b_a0416d3506.jpg"
-   ],
-   "rooms": 1,
-   "price": 554.29,
-   "cold": 384.8,
-   "size": 45.08,
-   "floor": 14,
-   "levels": 18,
-   "year": 1969,
-   "stars": 2,
-   "why": "45.08 m², zur Arbeit (Luftlinie) Kreuzberg ~10.1 km, Hohenschönhausen ~14.3 km, Kiez wenig los (27 Lokale/Läden), Park nah, 5,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 14. Etage, Baujahr 1969, Hochhaus (18 Etagen)",
-   "points": 46,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     5.6,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     0.0,
-     5
-    ],
-    "Größe": [
-     2.9,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-14T11:47:05Z",
-   "coord": [
-    52.42232081,
-    13.47672488
-   ]
-  },
   "ibw-25552": {
    "source": "ibw",
    "company": "degewo",
@@ -4751,348 +4580,6 @@
      "kind": "eingang",
      "box": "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"
     }
-   ]
-  },
-  "ibw-25556": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1100-12104-0019-0503.html",
-   "title": "2 Zimmer in der Gropiusstadt",
-   "address": "Lipschitzallee 43, 12353 Berlin",
-   "bezirk": "Neukölln",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_cadf0847-a765-4f49-af34-b0e33a5bd4a2.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_01226b81-ecda-4256-a1da-03e154111804.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/8/csm_7372-degewo_acb08a19-3de3-4b5f-9e8f-001f16761d44_01c1f151e0.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_1efe72a8-112e-4439-baea-9d1cc609d682.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_b67d0f93-690c-4969-a3a1-6e38a4eabc92.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_d4c1f7e4-ea52-4a43-801f-b99bf01859bf.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_5574165b-598e-4220-8e58-cfb0a303df0a.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_61a7afad-7c25-446e-bb79-62fcc7441794.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_64ea1654-1559-4b2e-847d-a5d824d935ca.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_35eed639-4ce4-4951-98c8-41c67a7a6e8b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_2f84b206-3424-43fa-a161-dc919b1679c4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_4c593e9d-3b78-40ca-b6c7-619b5986b468.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_1662dd9e-62d4-42b6-aeea-2e00bb883508.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7372-degewo_f27a0390-ee4d-48cd-9313-9065d53259bc.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/7/8/csm_7372-degewo_f057f9c1-1823-45ac-851a-ea6ce2dd8f64_1fd18b331c.jpg"
-   ],
-   "rooms": 2,
-   "price": 831.46,
-   "cold": 563.87,
-   "size": 66.4,
-   "floor": 5,
-   "levels": 16,
-   "year": 1973,
-   "stars": 2,
-   "why": "66.4 m², zur Arbeit (Luftlinie) Kreuzberg ~9.4 km, Hohenschönhausen ~13.9 km, Kiez wenig los (18 Lokale/Läden), Park nah, 5,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 5. Etage, Baujahr 1973, Hochhaus (16 Etagen)",
-   "points": 43,
-   "parts": {
-    "Kosten": [
-     13.5,
-     20
-    ],
-    "Kiez": [
-     3.9,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     0.0,
-     5
-    ],
-    "Größe": [
-     9.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     0.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-14T13:51:03Z",
-   "coord": [
-    52.4267949,
-    13.46788946
-   ]
-  },
-  "ibw-25562": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6027-32596-0101-0004",
-   "title": "Klein und erschwinglich, Neubauwohnung mit Fußbodenheizung und Balkon im Erstbezug",
-   "address": "Hofheimer Straße 24, 13055 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_76f3dad4-9247-4763-a90a-8927c74af104.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_f8db42ea-2127-499a-abc0-d8b81122a3e6.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_e4872606-cd40-46c5-a5f6-9330004d0c3f.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_83aa61a9-f370-4ef9-a188-4bc5d1817c21.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_ba8fa08b-4b93-4ca4-93d0-09dc83b6a6e7.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/6027-32596-0101-0004/gewobag_742fb5d6-7061-4b30-ae1e-d0dd6061a144.gif"
-   ],
-   "rooms": 1,
-   "price": 465.53,
-   "cold": 371.83,
-   "size": 18.74,
-   "floor": 1,
-   "levels": 7,
-   "year": 2026,
-   "stars": 2,
-   "why": "18.74 m², zur Arbeit (Luftlinie) Kreuzberg ~7.3 km, Hohenschönhausen ~1.6 km, Kiez wenig los (9 Lokale/Läden), Park nah, 3,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 1. Etage, Baujahr 2026",
-   "points": 53,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     3.3,
-     8
-    ],
-    "Zentrum": [
-     2.4,
-     10
-    ],
-    "ÖPNV": [
-     1.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     3.0,
-     5
-    ],
-    "Größe": [
-     0.0,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-14T15:27:04Z",
-   "coord": [
-    52.53722502,
-    13.51072422
-   ]
-  },
-  "ibw-25563": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-21103-0046-0401.html",
-   "title": "Vormieter sucht Nachmieter - Küche kann übernommen werden!",
-   "address": "Kottmeierstraße 33, 12459 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797264905-M740vtwdWF.webp?q=80&w=900&fm=jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7379-degewo_0211f022-329d-4071-b20a-3cbeaf17c83e.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/7/csm_7379-degewo_1f64eee7-f142-4e03-8e4c-2dad8db3df76_bebb3f8c69.jpg"
-   ],
-   "rooms": 2,
-   "price": 691.33,
-   "cold": 464.22,
-   "size": 50.36,
-   "floor": 4,
-   "levels": 4,
-   "year": 1960,
-   "stars": 2,
-   "why": "50.36 m², zur Arbeit (Luftlinie) Kreuzberg ~8.9 km, Hohenschönhausen ~9.9 km, Kiez wenig los (37 Lokale/Läden), Park nah, 5,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 4. Etage, Baujahr 1960",
-   "points": 53,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     7.0,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.2,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     4.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-14T16:15:05Z",
-   "coord": [
-    52.46257773,
-    13.52810986
-   ]
-  },
-  "ibw-25564": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1950-33551-276.html?t=ibw",
-   "title": "3-Zimmerwohnung zum Selbstrenovieren",
-   "address": "Mellenseestraße 55, 10319 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/b/8/csm_ba46a4327779f7eaed0c3ff8345b57c8_62d5b388fc.webp",
-    "https://www.howoge.de/fileadmin/_processed_/c/d/csm_f1a84b1053212d0bb914e8b7e71b160e_6e4d092743.webp",
-    "https://www.howoge.de/fileadmin/_processed_/5/f/csm_47f76298402416d4402e688750f14784_abe7e39f43.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/1/4/csm_2b4357afbc565b0fb0dc3c75ae3d7003_3da488d576.webp",
-    "https://www.howoge.de/fileadmin/_processed_/3/f/csm_b2aee193ddf6d31aaa4121a3f524ce63_e74fea75c0.webp",
-    "https://www.howoge.de/fileadmin/_processed_/c/3/csm_c4418ba9d156d9ddfa25e801f4665403_86cdacab7a.webp"
-   ],
-   "photos_checked": 9,
-   "rooms": 3,
-   "price": 872.31,
-   "cold": 648.54,
-   "size": 74.63,
-   "floor": 2,
-   "levels": 10,
-   "year": 1971,
-   "stars": 2,
-   "why": "74.63 m², zur Arbeit (Luftlinie) Kreuzberg ~6.8 km, Hohenschönhausen ~6.3 km, Kiez wenig los (14 Lokale/Läden), Park nah, 3,3 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 2. Etage, Baujahr 1971, Hochhaus (10 Etagen)",
-   "points": 44,
-   "parts": {
-    "Kosten": [
-     9.3,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     1.8,
-     8
-    ],
-    "Zentrum": [
-     2.8,
-     10
-    ],
-    "ÖPNV": [
-     2.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-14T17:37:06Z",
-   "coord": [
-    52.49360772,
-    13.51476903
    ]
   },
   "ibw-25568": {
@@ -6855,9 +6342,18 @@
    "requested": "gesendet",
    "requested_at": "2026-12-15T17:30:46Z",
    "via": "mail",
-   "reply": "einladung",
-   "reply_at": "2026-12-15T17:31:59Z",
-   "termin": "2026-12-15T09:00:00Z"
+   "reply": "absage",
+   "reply_at": "2026-12-21T13:39:17Z",
+   "termin": "2026-12-15T09:00:00Z",
+   "mails": [
+    {
+     "id": "4f3f5a45ecda1fe8",
+     "at": "2026-12-21T13:35:38Z",
+     "from": "gewobag.de",
+     "kind": "absage",
+     "box": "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"
+    }
+   ]
   },
   "ibw-25638": {
    "source": "ibw",
@@ -8047,36 +7543,292 @@
      "box": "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"
     }
    ]
+  },
+  "ibw-25681": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14555-480.html?t=ibw",
+   "title": "1-Zimmer-Wohnung ohne WBS, zum 01.03.2027 frei ",
+   "address": "Klara-Weyl-Straße 21, 10365 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/7418f07f2d1f/01.jpg",
+    "img/7418f07f2d1f/02.webp",
+    "img/7418f07f2d1f/03.webp",
+    "img/7418f07f2d1f/04.webp",
+    "img/7418f07f2d1f/05.webp",
+    "img/7418f07f2d1f/06.webp",
+    "img/7418f07f2d1f/07.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/7418f07f2d1f/grundriss-01.webp"
+   ],
+   "rooms": 1,
+   "price": 768.4,
+   "cold": 608.4,
+   "size": 40.56,
+   "floor": 3,
+   "levels": 6,
+   "year": 2019,
+   "stars": 3,
+   "why": "40.56 m², zur Arbeit (Luftlinie) Kreuzberg ~6.3 km, Hohenschönhausen ~3.4 km, Kiez wenig los (1 Lokale/Läden), Park nah, 2,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 2019",
+   "points": 57,
+   "parts": {
+    "Kosten": [
+     18.5,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     3.5,
+     8
+    ],
+    "Zentrum": [
+     5.0,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     1.6,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T09:41:05Z",
+   "coord": [
+    52.51990379,
+    13.50665018
+   ],
+   "requested": "gesendet",
+   "confirm": "bestaetigt",
+   "requested_at": "2026-12-21T09:42:43Z",
+   "photos_kept": true,
+   "mails": [
+    {
+     "id": "87cce4d8c28c1ba2",
+     "at": "2026-12-21T09:43:04Z",
+     "from": "easysquare.com",
+     "kind": "eingang",
+     "box": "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"
+    },
+    {
+     "id": "d59526fca33e58c9",
+     "at": "2026-12-21T10:15:16Z",
+     "from": "easysquare.com",
+     "kind": "eingang",
+     "box": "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"
+    }
+   ]
+  },
+  "ibw-25685": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-60218-0231-0803.html",
+   "title": "Platz für Zwei",
+   "address": "Alfred-Randt-Straße 50, 12559 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_fd47359a-b94d-4b06-85fa-aa64104237ba.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_39792b1e-915e-40f8-9445-f4717577f483.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_85ff0100-3974-4b0d-8e41-bf060644d1ae.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_fd1e6406-1ff8-40e8-ae09-eee5bbab4a1b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_3db7547e-d21b-4331-b468-03e6511c1b2f.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_537d24c3-880e-4489-ae4a-4af8496d6434.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_32ad59d0-7932-441e-b7b3-7a53e1729420.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_f3a31189-60db-497c-8032-132c1c671924.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/6/csm_7685-degewo_45b21a69-90b6-4715-8fca-b9cec3995991_f6af75e027.jpg"
+   ],
+   "rooms": 2,
+   "price": 570.95,
+   "cold": 401.39,
+   "size": 50.47,
+   "floor": 8,
+   "levels": 10,
+   "year": 1982,
+   "stars": 2,
+   "why": "50.47 m², zur Arbeit (Luftlinie) Kreuzberg ~14.7 km, Hohenschönhausen ~14.2 km, Kiez wenig los (6 Lokale/Läden), Park nah, 10,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 8. Etage, Baujahr 1982, Hochhaus (10 Etagen)",
+   "points": 49,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     4.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T12:35:04Z",
+   "coord": [
+    52.43927717,
+    13.60415818
+   ]
+  },
+  "ibw-25688": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1300-20204-0022-0201.html",
+   "title": "Schöne Wohnung mit dem Volkspark Wuhlheide direkt vor der Tür",
+   "address": "An der Wuhlheide 134, 12459 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_137533fe-c214-4662-a6be-b9f21896b91d.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_5e314405-fa58-403e-b304-02b113ef6970.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_fa339662-8feb-4f45-ae7d-9f520753ecf0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_770e4668-dc0e-4835-a328-46d406aa58ae.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_b043f4e2-7f37-4fbb-b22c-9efda16337a3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_8aa3189d-36c1-416a-a22b-80d5638d5b78.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_f8f6bdcd-2d76-4ce9-9e4c-dbd43e067589.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7689-degewo_87a61a83-6b68-4393-8709-1e2c302ae712.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/5/csm_7689-degewo_3b12d080-5f3c-4b78-bc1d-400139c32191_96bcc71a95.jpg"
+   ],
+   "rooms": 3,
+   "price": 793.65,
+   "cold": 537.23,
+   "size": 58.28,
+   "floor": 2,
+   "levels": 4,
+   "year": 1958,
+   "stars": 2,
+   "why": "58.28 m², zur Arbeit (Luftlinie) Kreuzberg ~9.4 km, Hohenschönhausen ~10.2 km, Kiez wenig los (17 Lokale/Läden), Park nah, 5,5 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 2. Etage, Baujahr 1958",
+   "points": 53,
+   "parts": {
+    "Kosten": [
+     16.5,
+     20
+    ],
+    "Kiez": [
+     3.7,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     0.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.7,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T13:20:05Z",
+   "coord": [
+    52.46060697,
+    13.5337261
+   ]
   }
  },
- "updated": "2026-12-21T09:16:37Z",
+ "updated": "2026-12-21T21:00:42Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-17T10:43:47Z",
-   "kind": "eingang",
-   "matched": false,
-   "chars": 1930
-  },
-  {
-   "at": "2026-12-17T10:54:49Z",
-   "kind": "eingang",
-   "matched": false,
-   "chars": 1914
-  },
-  {
-   "at": "2026-12-18T00:40:40Z",
-   "kind": "absage",
-   "matched": false,
-   "chars": 391
-  },
-  {
-   "at": "2026-12-18T11:45:52Z",
-   "kind": "formular",
-   "matched": true,
-   "chars": 2870
-  },
   {
    "at": "2026-12-18T12:08:11Z",
    "kind": "formular",
@@ -8112,9 +7864,33 @@
    "kind": "formular",
    "matched": true,
    "chars": 2765
+  },
+  {
+   "at": "2026-12-21T09:42:56Z",
+   "kind": "bestaetigung",
+   "matched": true,
+   "chars": 3650
+  },
+  {
+   "at": "2026-12-21T09:54:32Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1930
+  },
+  {
+   "at": "2026-12-21T10:27:05Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1914
+  },
+  {
+   "at": "2026-12-21T13:39:17Z",
+   "kind": "absage",
+   "matched": true,
+   "chars": 2933
   }
  ],
- "last_auto": "2026-12-21T09:16:37Z",
+ "last_auto": "2026-12-21T21:00:42Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8200,95 +7976,6 @@
    "dream": 87,
    "why_not": [
     "2029 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25549": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14566-135.html?t=ibw",
-   "title": "3-Raum-Wohnung mit Balkon",
-   "address": "Frankfurter Allee 137, 10365 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797251707-gtYSDb1s1H.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/1/1/csm_a8d78710a7324356bd466f49bb71aebe_38f22c1ae3.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/9/8/csm_e28808334006640efbbb45a2e7de656b_68a27fbfc3.webp"
-   ],
-   "rooms": 3,
-   "price": 1188.0,
-   "cold": 918.0,
-   "size": 51.0,
-   "floor": 6,
-   "levels": 7,
-   "year": 2021,
-   "stars": 3,
-   "why": "51 m², zur Arbeit (Luftlinie) Kreuzberg ~4.4 km, Hohenschönhausen ~4.2 km, Kiez mittel (173 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 6. Etage, Baujahr 2021",
-   "points": 63,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     13.6,
-     16
-    ],
-    "Lage": [
-     4.9,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     3.0,
-     5
-    ],
-    "Größe": [
-     4.6,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-14T12:35:07.000000Z",
-   "request_url": null,
-   "coord": [
-    52.5141795,
-    13.47891684
-   ],
-   "dream": 78,
-   "why_not": [
-    "1188 € warm"
    ],
    "dream_checked": true
   },
@@ -8647,6 +8334,205 @@
    "dream": 63,
    "why_not": [
     "1677 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25691": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1400-51811-0069-0306.html",
+   "title": "Ruhige Wohnanlage im Grünen und dennoch zentral gelegen",
+   "address": "Pöhlbergstraße 9, 12685 Berlin",
+   "bezirk": "Marzahn-Hellersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797859923-sYGgxOFmDP.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_37333bac-9766-46e6-b8e8-3eab2cb06fdc.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_aa59727a-4278-4710-8d56-80e2dbb6afd3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_67aac89c-5e69-461d-abce-35e5e8e05eb0.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_ed0c7446-81f7-467c-92f9-48d47b36b119.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_0997254f-9ea4-40ad-8893-392b1b8e85f5.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_49741840-51a4-4862-87ea-8151e58ef340.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_a6a5dcfb-69fb-4dd4-9598-1eab175eac81.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_4ff6dcc8-df65-4abf-852e-af38b336bc0b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_e2368031-7ce9-441b-b782-fd2059bc8033.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_91154314-3015-4f84-83a5-f28edce342c7.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_59eeab9d-d8d0-4315-b57f-5641c9c84986.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_2f25581f-2ed8-4aeb-ac9a-0a0cc80a07a9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7030-degewo_ffb32f90-bb4f-4720-9c3b-fdcd3a6a3617.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/1/csm_7030-degewo_4874fdaa-e2bf-4059-ad59-6800fa0e8f58_ef42035e1e.jpg"
+   ],
+   "rooms": 4,
+   "price": 1700.0,
+   "cold": 1445.49,
+   "size": 86.57,
+   "floor": 3,
+   "levels": 6,
+   "year": 2021,
+   "stars": 2,
+   "why": "86.57 m², zur Arbeit (Luftlinie) Kreuzberg ~11.0 km, Hohenschönhausen ~4.5 km, Kiez wenig los (43 Lokale/Läden), Park nah, 7,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 2021",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     7.6,
+     16
+    ],
+    "Lage": [
+     1.5,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T13:32:03.000000Z",
+   "request_url": null,
+   "coord": [
+    52.54321071,
+    13.56630586
+   ],
+   "dream": 63,
+   "why_not": [
+    "1700 € warm",
+    "4 Zimmer",
+    "Marzahn-Hellersdorf"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25690": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1400-51811-0057-0202.html",
+   "title": "Für die kleine Familie, in ruhiger Wohnanlage",
+   "address": "Pöhlbergstraße 9, 12685 Berlin",
+   "bezirk": "Marzahn-Hellersdorf",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1797859864-otEruFcHwv.webp?q=80&w=900&fm=jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_1c966ca8-d6e1-473b-b8f4-c85e1d602461.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_ecdd51f8-c963-41a8-a7ae-1884fe098127.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_30f758ed-89f7-4290-8d7c-60c8226f1c31.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_a49b2a61-9921-4884-b9ca-8d0985562088.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_de33777d-22ef-476c-b681-394c6c74acf4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_65bfbbbd-6ad3-40c2-8afc-1b9df6778fc3.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_d812127f-6860-432a-85bc-edd8eb1d0fb9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_b979d733-3daf-4075-9cb2-61a84c92be46.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_4348944a-8eb5-4505-a82c-48db0ff22483.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_7788de5d-e1ce-4b75-8269-fa73108e0bd9.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7029-degewo_522fe935-6431-4440-9ad3-b481df351e30.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/1/csm_7029-degewo_d8b00ca8-072c-4c9e-af52-7696e08aea26_2eacc68f4c.jpg"
+   ],
+   "rooms": 3,
+   "price": 1542.74,
+   "cold": 1304.05,
+   "size": 76.26,
+   "floor": 2,
+   "levels": 6,
+   "year": 2021,
+   "stars": 2,
+   "why": "76.26 m², zur Arbeit (Luftlinie) Kreuzberg ~11.0 km, Hohenschönhausen ~4.5 km, Kiez wenig los (43 Lokale/Läden), Park nah, 7,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 2. Etage, Baujahr 2021",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     7.6,
+     16
+    ],
+    "Lage": [
+     1.5,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-21T13:31:04.000000Z",
+   "request_url": null,
+   "coord": [
+    52.54321071,
+    13.56630586
+   ],
+   "dream": 63,
+   "why_not": [
+    "1543 € warm",
+    "Marzahn-Hellersdorf"
    ],
    "dream_checked": true
   }
