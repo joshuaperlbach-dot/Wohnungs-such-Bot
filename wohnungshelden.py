@@ -293,6 +293,14 @@ def send_request(listing, person, send):
         invalid = frame.evaluate(INVALID)
         if invalid:
             return "fehler", "Formular unvollständig: " + " | ".join(invalid)[:200]
+        # Das ganze Formular ungültig, ohne dass ein bekanntes Feld rot ist (so blieben bis 22.12.2026 die
+        # Stadt-und-Land-Anfragen hängen): nicht klicken, sondern sagen, welches Feld fehlt
+        if frame.evaluate("() => !!document.querySelector('form.ng-invalid')"):
+            rest = frame.evaluate("""() => [...document.querySelectorAll('form .ng-invalid')].filter(e => e.tagName !== 'FORM'
+                && !e.querySelector('.ng-invalid')).map(e => ((e.closest('mat-form-field, nz-form-item, formly-field')
+                || e.parentElement || e).innerText || e.getAttribute('formcontrolname') || e.tagName)
+                .replace(/\\s+/g, ' ').trim().slice(0, 60))""")
+            return "fehler", "Formular unvollständig (unbekanntes Pflichtfeld): " + " | ".join(rest)[:200]
         if not send:
             return "trockenlauf", f"{filled} Felder ausgefüllt, nichts gesendet"
         button = frame.locator("el-recaptcha-button button, app-recaptcha-button button, button[type=submit]").filter(
