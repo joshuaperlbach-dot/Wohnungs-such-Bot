@@ -7918,9 +7918,98 @@
     52.47269276,
     13.47823454
    ]
+  },
+  "ibw-25702": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F6135%2F00174",
+   "title": "Bergaustr. 55, 1.G RE",
+   "address": "Bergaustraße 55, 12437 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "img/c510ef740dd5/01.jpg",
+    "img/c510ef740dd5/02.jpg",
+    "img/c510ef740dd5/03.jpg",
+    "img/c510ef740dd5/04.jpg",
+    "img/c510ef740dd5/05.jpg",
+    "img/c510ef740dd5/06.jpg",
+    "img/c510ef740dd5/07.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/c510ef740dd5/grundriss-01.jpg"
+   ],
+   "rooms": 2,
+   "price": 607.73,
+   "cold": 422.73,
+   "size": 49.5,
+   "floor": 1,
+   "levels": 4,
+   "year": 1966,
+   "stars": 3,
+   "why": "49.5 m², zur Arbeit (Luftlinie) Kreuzberg ~5.5 km, Hohenschönhausen ~8.6 km, Kiez wenig los (11 Lokale/Läden), Park nah, 1,5 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1966",
+   "points": 61,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     2.2,
+     8
+    ],
+    "Zentrum": [
+     6.6,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     4.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-22T08:56:04Z",
+   "coord": [
+    52.473372,
+    13.47868415
+   ],
+   "requested": "unklar",
+   "requested_at": "2026-12-22T08:58:22Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-22T08:57:22Z",
+ "updated": "2026-12-22T09:00:14Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7985,7 +8074,7 @@
    "chars": 2223
   }
  ],
- "last_auto": "2026-12-22T08:57:22Z",
+ "last_auto": "2026-12-22T09:00:14Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
