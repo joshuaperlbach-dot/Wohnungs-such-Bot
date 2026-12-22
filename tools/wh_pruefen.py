@@ -50,6 +50,13 @@ if isinstance(frame, str):
     sys.exit()
 filled, unknown = wh.fill(frame, person, listing)
 print("ausgefüllt:", filled, "| unbekannt:", unknown, "| ungültig:", frame.evaluate(wh.INVALID))
+ALL_INVALID = """() => [...document.querySelectorAll('form .ng-invalid')].filter(e => e.tagName !== 'FORM').map(e => {
+  const box = e.closest('formly-field, mat-form-field, nz-form-item') || e.parentElement;
+  return e.tagName + ' name=' + (e.getAttribute('formcontrolname') || e.name || e.id || '') + ' type=' + (e.type || '')
+    + ' sichtbar=' + !!(e.offsetWidth || e.offsetHeight) + ' | ' + (box ? box.innerText.replace(/\\s+/g, ' ').trim().slice(0, 120) : '');
+}).slice(0, 20)"""
+for line in frame.evaluate(ALL_INVALID):
+    print("  ungültig:", clean(line))
 if mode.strip() == "senden":
     log.clear()
     button = frame.locator("el-recaptcha-button button, app-recaptcha-button button, button[type=submit]").filter(
@@ -68,9 +75,9 @@ if mode.strip() == "senden":
     page.wait_for_timeout(15000)
     text = " ".join(f.inner_text("body") for f in (frame, page.main_frame) if not f.is_detached())
     print("Erfolg erkannt:", bool(wh.SUCCESS.search(text)), "| Ablehnung erkannt:", bool(wh.REJECTED.search(text)))
-    msgs = frame.evaluate("""() => [...document.querySelectorAll('mat-error, .ant-form-item-explain, .error, [role=alert],
-        .mat-mdc-snack-bar-label, .toast, .notification, .alert')].filter(e => e.offsetWidth || e.offsetHeight)
-        .map(e => e.innerText.trim()).filter(Boolean).slice(0, 10)""")
+    msgs = frame.evaluate("() => [...document.querySelectorAll('mat-error, .ant-form-item-explain, .error, [role=alert], "
+                          ".mat-mdc-snack-bar-label, .toast, .notification, .alert')].filter(e => e.offsetWidth || e.offsetHeight)"
+                          ".map(e => e.innerText.trim()).filter(Boolean).slice(0, 10)")
     print("Meldungen im Formular:", [clean(m) for m in msgs])
     print("Captcha-Rätsel sichtbar:", any("bframe" in f.url for f in page.frames))
     print("Text im Formular danach (Anfang):", clean(re.sub(r"\s+", " ", frame.inner_text("body"))[:500]))
