@@ -31,7 +31,7 @@ log = []
 
 def on_response(r):
     u = r.url
-    if "wohnungshelden" in u or "recaptcha" in u or "google.com" in u:
+    if "wohnungshelden" in u or "recaptcha" in u or "google" in u or "gstatic" in u:
         path = re.sub(r"/\d{6,}", "/<id>", u.split("?")[0])
         body = ""
         if r.request.method in ("POST", "PUT") and "wohnungshelden" in u:
@@ -55,6 +55,15 @@ if mode.strip() == "senden":
     button = frame.locator("el-recaptcha-button button, app-recaptcha-button button, button[type=submit]").filter(
         has_text=re.compile(r"Anfrage versenden", re.I)).first
     print("Absende-Knopf:", button.count(), "aktiv:", button.is_enabled() if button.count() else None)
+    alle = frame.evaluate("""() => [...document.querySelectorAll('button, input[type=submit]')].map(b =>
+        (b.innerText || b.value || '').trim().slice(0, 40) + ' | ' + b.tagName + ' type=' + b.type + ' disabled=' + b.disabled
+        + ' sichtbar=' + !!(b.offsetWidth || b.offsetHeight) + ' in=' + (b.parentElement ? b.parentElement.tagName : ''))""")
+    print("Knöpfe im Formular:", alle)
+    if button.count():
+        print("Knopf-HTML:", clean(button.evaluate("b => b.outerHTML.slice(0, 400)")))
+        print("Knopf-Eltern:", button.evaluate("b => { const a=[]; let e=b.parentElement; for (let i=0;e&&i<4;i++,e=e.parentElement) a.push(e.tagName+'.'+(e.className||'').toString().slice(0,40)); return a; }"))
+    page.on("console", lambda m: print("Konsole:", m.type, clean(m.text[:200])))
+    page.on("pageerror", lambda e: print("Seitenfehler:", clean(str(e)[:200])))
     button.click(timeout=10000)
     page.wait_for_timeout(15000)
     text = " ".join(f.inner_text("body") for f in (frame, page.main_frame) if not f.is_detached())
