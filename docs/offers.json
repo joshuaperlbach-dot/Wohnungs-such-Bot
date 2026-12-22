@@ -8194,9 +8194,92 @@
    "requested": "unklar",
    "requested_at": "2026-12-22T09:06:02Z",
    "photos_kept": true
+  },
+  "ibw-25707": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12732-12.html?t=ibw",
+   "title": "Klein, aber fein!",
+   "address": "Warnemünder Straße 17, 13059 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/5/2/csm_8c7294322d31d6f9195a2f7ec503269d_26258f0ffd.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/a/c/csm_6cd14684f2aeeb59262a2b3083a6a141_e54dc7c9c6.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/8/0/csm_59330e9724b4956ac84e30a7e37d31af_6584a78245.webp"
+   ],
+   "rooms": 1,
+   "price": 484.54,
+   "cold": 349.69,
+   "size": 36.29,
+   "floor": 1,
+   "levels": 5,
+   "year": 1987,
+   "stars": 2,
+   "why": "36.29 m², zur Arbeit (Luftlinie) Kreuzberg ~9.8 km, Hohenschönhausen ~2.7 km, Kiez wenig los (21 Lokale/Läden), Park nah, 5,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1987",
+   "points": 47,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     4.6,
+     16
+    ],
+    "Lage": [
+     2.3,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.4,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-22T09:53:06Z",
+   "coord": [
+    52.57426702,
+    13.50672528
+   ]
   }
  },
- "updated": "2026-12-22T09:53:56Z",
+ "updated": "2026-12-22T09:56:13Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8261,7 +8344,7 @@
    "chars": 2723
   }
  ],
- "last_auto": "2026-12-22T09:53:56Z",
+ "last_auto": "2026-12-22T09:56:13Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
