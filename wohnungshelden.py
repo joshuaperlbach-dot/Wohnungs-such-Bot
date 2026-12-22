@@ -217,6 +217,7 @@ def tick(frame, el):
 def fill(frame, person, listing=None):
     """Alle sichtbaren Felder beantworten. Gibt (Anzahl, Liste unbekannter Fragen) zurück."""
     done = 0
+    chosen = set()  # Auswahlfelder, die schon gesetzt sind (Anzeige-Text ist nicht immer der Eintrag)
     for _ in range(4):  # Antworten blenden Fragen ein und aus: einsammeln, bis sich nichts mehr ändert
         fresh, unknown = 0, []
         for item in frame.evaluate(COLLECT):
@@ -235,9 +236,12 @@ def fill(frame, person, listing=None):
                     fresh += 1
             elif item["kind"] == "select":
                 wanted = value if isinstance(value, list) else [value]
+                if item["i"][0] in chosen:
+                    continue
                 if not any(w in el.inner_text() for w in wanted):
-                    el.click()
-                    frame.wait_for_timeout(300)
+                    # Klick per Skript: bei Stadt und Land liegt ein Cookie-Banner (#cmpwrapper) über allem
+                    el.evaluate("e => (e.querySelector('.mat-mdc-select-trigger, .ng-select-container') || e).click()")
+                    frame.wait_for_timeout(400)
                     # ng-select (Gewobag) oder mat-select (Stadt und Land): Liste aufklappen, Eintrag wählen
                     opts = frame.locator(".ng-dropdown-panel .ng-option, mat-option, [role=option]")
                     pick = next((opts.filter(has_text=w).first for w in wanted if opts.filter(has_text=w).count()), None)
@@ -245,7 +249,9 @@ def fill(frame, person, listing=None):
                         frame.keyboard.press("Escape")
                         unknown.append(f"keine passende Auswahl: {short}")
                         continue
-                    pick.click()
+                    pick.evaluate("o => o.click()")
+                    frame.wait_for_timeout(300)
+                    chosen.add(item["i"][0])
                     fresh += 1
             elif item["kind"] == "radio":
                 if value not in item["options"]:
