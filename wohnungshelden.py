@@ -45,11 +45,12 @@ COLLECT = """() => {
   const withContext = q => /oben stehend/.test(q) ? ranges.join(' # ') + ' # ' + q : q;
   const out = [], radios = {};
   let i = 0;
-  for (const e of document.querySelectorAll('input, textarea, ng-select')) {
+  for (const e of document.querySelectorAll('input, textarea, ng-select, mat-select')) {
     if (e.type === 'hidden' || e.type === 'submit' || !shown(e)) continue;
     if (e.tagName !== 'NG-SELECT' && e.closest('ng-select')) continue;  // Suchfeld im Auswahlfeld
+    if (e.tagName !== 'MAT-SELECT' && e.closest('mat-select')) continue;
     e.setAttribute('data-bot-i', i);
-    const kind = e.tagName === 'NG-SELECT' ? 'select' : e.tagName === 'TEXTAREA' ? 'text'
+    const kind = ['NG-SELECT', 'MAT-SELECT'].includes(e.tagName) ? 'select' : e.tagName === 'TEXTAREA' ? 'text'
                : ['radio', 'checkbox'].includes(e.type) ? e.type : 'text';
     const own = e.labels && e.labels[0] ? text(e.labels[0]) : '';
     if (kind === 'radio') {
@@ -66,7 +67,7 @@ COLLECT = """() => {
 }"""
 
 # Angular markiert ungültige Pflichtfelder mit ng-invalid
-INVALID = """() => [...document.querySelectorAll('input.ng-invalid, textarea.ng-invalid, ng-select.ng-invalid, mat-radio-group.ng-invalid, mat-checkbox.ng-invalid')]
+INVALID = """() => [...document.querySelectorAll('input.ng-invalid, textarea.ng-invalid, ng-select.ng-invalid, mat-select.ng-invalid, mat-radio-group.ng-invalid, mat-checkbox.ng-invalid')]
   .filter(e => e.offsetWidth || e.offsetHeight).map(e => (e.closest('formly-field, nz-form-item, mat-form-field') || e).innerText.replace(/\\s+/g, ' ').trim().slice(0, 60))"""
 
 
@@ -121,6 +122,8 @@ def answer(kind, label, options, person, listing=None):
             return next((o for o in ("Frau", "Herr") if o.lower() == want.lower()), "Keine")
         if re.search(r"für sich selbst|für wen", label, re.I):
             return "Für mich selbst"
+        if re.search(r"aufmerksam geworden", label, re.I):  # Stadt und Land (22.12.2026)
+            return ["inberlinwohnen", "Internet", "Homepage", "Webseite", "Website", "Sonstige"]
         return None
     if kind == "radio":
         if re.search(r"Wohnberechtigungsschein|WBS\)? vor", label, re.I):
@@ -231,9 +234,18 @@ def fill(frame, person, listing=None):
                     el.fill(value)
                     fresh += 1
             elif item["kind"] == "select":
-                if value not in el.inner_text():
+                wanted = value if isinstance(value, list) else [value]
+                if not any(w in el.inner_text() for w in wanted):
                     el.click()
-                    frame.locator(".ng-dropdown-panel .ng-option", has_text=value).first.click()
+                    frame.wait_for_timeout(300)
+                    # ng-select (Gewobag) oder mat-select (Stadt und Land): Liste aufklappen, Eintrag wählen
+                    opts = frame.locator(".ng-dropdown-panel .ng-option, mat-option, [role=option]")
+                    pick = next((opts.filter(has_text=w).first for w in wanted if opts.filter(has_text=w).count()), None)
+                    if pick is None:
+                        frame.keyboard.press("Escape")
+                        unknown.append(f"keine passende Auswahl: {short}")
+                        continue
+                    pick.click()
                     fresh += 1
             elif item["kind"] == "radio":
                 if value not in item["options"]:

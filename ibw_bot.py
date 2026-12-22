@@ -626,10 +626,7 @@ def main():
     else:
         for _, l, stars, why, request in hits:
             text = describe(l, stars, why, request)
-            if text.startswith("BITTE SELBST"):
-                wbm_bot.notify(text, urgent=True)
-            else:
-                wbm_bot.notify(text)
+            wbm_bot.notify(text)  # "BITTE SELBST ANFRAGEN" normal, nicht dringend (Wunsch 22.12.2026)
 
     seen |= {l["id"] for l in new}
     SEEN_FILE.write_text(json.dumps(sorted(seen)))
