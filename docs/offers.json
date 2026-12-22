@@ -8094,9 +8094,98 @@
     52.47257712,
     13.47880235
    ]
+  },
+  "ibw-25704": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F6775%2F00168",
+   "title": "Schöne Dielenwohnung in Baumschulenweg Kiefholzstr. 243, 3.G LI",
+   "address": "Kiefholzstraße 243, 12437 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "img/4312079f90e1/01.jpg",
+    "img/4312079f90e1/02.jpg",
+    "img/4312079f90e1/03.jpg",
+    "img/4312079f90e1/04.jpg",
+    "img/4312079f90e1/05.jpg",
+    "img/4312079f90e1/06.jpg",
+    "img/4312079f90e1/07.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/4312079f90e1/grundriss-01.jpg"
+   ],
+   "rooms": 2,
+   "price": 612.9,
+   "cold": 453.9,
+   "size": 53.4,
+   "floor": 3,
+   "levels": 4,
+   "year": 1929,
+   "stars": 4,
+   "why": "53.4 m², zur Arbeit (Luftlinie) Kreuzberg ~6.8 km, Hohenschönhausen ~9.7 km, Kiez mittel (84 Lokale/Läden), Park nah, 2,6 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 3. Etage, Baujahr 1929",
+   "points": 72,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     10.5,
+     16
+    ],
+    "Lage": [
+     1.0,
+     8
+    ],
+    "Zentrum": [
+     4.2,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.3,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-22T09:02:05Z",
+   "coord": [
+    52.46339343,
+    13.49061344
+   ],
+   "requested": "unklar",
+   "requested_at": "2026-12-22T09:03:26Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-22T09:02:35Z",
+ "updated": "2026-12-22T09:05:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8161,7 +8250,7 @@
    "chars": 2223
   }
  ],
- "last_auto": "2026-12-22T09:02:35Z",
+ "last_auto": "2026-12-22T09:05:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
