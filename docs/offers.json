@@ -4803,91 +4803,6 @@
    "reply": "absage",
    "reply_at": "2026-12-17T10:21:52Z"
   },
-  "ibw-25620": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00169-0209-0117",
-   "title": "Geräumige Wohnung in Prenzlauer Berg bereits vorzeitig neu zu vermieten",
-   "address": "Schneeglöckchenstraße 22, 10407 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00169-0209-0117/gewobag_c0640d7c-e3a3-42e7-83a1-dac0c7b6283e.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00169-0209-0117/gewobag_ace482ee-7904-416d-aa93-8cac46d1f8a8.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00169-0209-0117/gewobag_fe69788b-2877-477f-bd5c-33a95866d58e.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00169-0209-0117/gewobag_ab3dbc59-2243-414d-bcb4-dc31d23b5b9e.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00169-0209-0117/gewobag_2161cc72-4909-4738-a6d6-958f18709c78.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00169-0209-0117/gewobag_38af0ac9-1ce7-49ee-bf87-6bbd3ee13ce0.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00169-0209-0117/gewobag_56771ab2-f625-46d1-adf6-474b55b84ca6.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00169-0209-0117/gewobag_d9588d54-94af-4a06-a2ee-3045b4aa6afc.jpg",
-    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00169-0209-0117/gewobag_e91c8430-2283-4cb9-b777-ca61ec0eff74.jpg"
-   ],
-   "photos_checked": 9,
-   "rooms": 3,
-   "price": 928.95,
-   "cold": 619.95,
-   "size": 81.68,
-   "floor": 1,
-   "levels": 4,
-   "year": 1957,
-   "stars": 3,
-   "why": "81.68 m², zur Arbeit (Luftlinie) Kreuzberg ~4.1 km, Hohenschönhausen ~3.5 km, Kiez wenig los (36 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1957",
-   "points": 65,
-   "parts": {
-    "Kosten": [
-     2.5,
-     20
-    ],
-    "Kiez": [
-     6.9,
-     16
-    ],
-    "Lage": [
-     5.5,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     2.4,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     3.2,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-16T14:07:05Z",
-   "coord": [
-    52.53076004,
-    13.45990153
-   ]
-  },
   "ibw-25621": {
    "source": "ibw",
    "company": "degewo",
@@ -7624,7 +7539,7 @@
    ]
   }
  },
- "updated": "2026-12-23T14:05:09Z",
+ "updated": "2026-12-23T14:07:24Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7689,7 +7604,7 @@
    "chars": 2347
   }
  ],
- "last_auto": "2026-12-23T14:05:09Z",
+ "last_auto": "2026-12-23T14:07:24Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
