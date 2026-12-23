@@ -7971,7 +7971,7 @@
    ]
   }
  },
- "updated": "2026-12-23T11:37:51Z",
+ "updated": "2026-12-23T11:39:56Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8036,7 +8036,7 @@
    "chars": 2347
   }
  ],
- "last_auto": "2026-12-23T11:37:51Z",
+ "last_auto": "2026-12-23T11:39:56Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -8396,90 +8396,6 @@
    "dream": 66,
    "why_not": [
     "2720 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25612": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1100-00304-0036-0506.html",
-   "title": "Nachmieter in Charlottenburg gesucht",
-   "address": "Pulsstraße 13, 14059 Berlin",
-   "bezirk": "Charlottenburg-Wilmersdorf",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797421085-SfvQdXaQva.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 3,
-   "price": 1676.52,
-   "cold": 1413.26,
-   "size": 76.31,
-   "floor": 5,
-   "levels": 7,
-   "year": 2021,
-   "stars": 2,
-   "why": "76.31 m², zur Arbeit (Luftlinie) Kreuzberg ~9.0 km, Hohenschönhausen ~14.6 km, Kiez wenig los (4 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 5. Etage, Baujahr 2021",
-   "points": 50,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     0.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     3.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-16T11:38:05.000000Z",
-   "request_url": null,
-   "coord": [
-    52.52479049,
-    13.28813444
-   ],
-   "dream": 63,
-   "why_not": [
-    "1677 € warm"
    ],
    "dream_checked": true
   },
