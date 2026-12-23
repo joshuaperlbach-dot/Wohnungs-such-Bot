@@ -4803,96 +4803,6 @@
    "reply": "absage",
    "reply_at": "2026-12-17T10:21:52Z"
   },
-  "ibw-25610": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-65004-0008-0302.html",
-   "title": "Alles drum und dran- Einkaufen, Wald und Wasser",
-   "address": "Salvador-Allende-Straße 59, 12559 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_787f9a6a-d39e-4b21-87b8-65f05c7e553d.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_4f6ece02-0747-40ea-9058-b57b301e04f2.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_6b43c219-3ed5-4817-8166-07bc039e2b47.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_8b942acd-155f-443d-be87-377718ff7217.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_dd69a96f-2b92-44fc-92b2-a6e50f5d0f69.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_1a21fc4a-73b9-4760-81eb-3baaaf73c474.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_f3745f63-c60d-4307-b5ef-7da8f133219f.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_15d0c296-e02b-4632-9e79-0227faa7b40a.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_78c3cdf9-64c7-4c0f-b676-486212b4cd35.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_a3515ba5-c6b9-407b-a614-3781b4b6ff57.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7427-degewo_576fd6a7-5182-4c3d-8e90-48bdcd5f5cbc.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/7/3/csm_7427-degewo_6d36d654-dc2c-436a-9d26-d0032ecf26dd_c816d921a5.jpg"
-   ],
-   "rooms": 2,
-   "price": 737.51,
-   "cold": 556.34,
-   "size": 64.02,
-   "floor": 3,
-   "levels": 10,
-   "year": 1972,
-   "stars": 2,
-   "why": "64.02 m², zur Arbeit (Luftlinie) Kreuzberg ~13.6 km, Hohenschönhausen ~13.3 km, Kiez wenig los (25 Lokale/Läden), Park nah, 9,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 1972, Hochhaus (10 Etagen)",
-   "points": 57,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     5.3,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     8.3,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-16T09:51:07Z",
-   "coord": [
-    52.44366356,
-    13.58998127
-   ]
-  },
   "ibw-25611": {
    "source": "ibw",
    "company": "degewo",
@@ -8150,7 +8060,7 @@
    ]
   }
  },
- "updated": "2026-12-23T09:49:52Z",
+ "updated": "2026-12-23T09:51:57Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8215,7 +8125,7 @@
    "chars": 2347
   }
  ],
- "last_auto": "2026-12-23T09:49:52Z",
+ "last_auto": "2026-12-23T09:51:57Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
