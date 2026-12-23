@@ -4803,91 +4803,6 @@
    "reply": "absage",
    "reply_at": "2026-12-17T10:21:52Z"
   },
-  "ibw-25617": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-20208-0001-0101.html",
-   "title": "Ruhig wohnen, neu genießen: Wohnung mit Renovierungsupgrade",
-   "address": "An der Wuhlheide 164, 12459 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7436-degewo_673ec87f-fff7-4a42-a16f-0e2154a30e59.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7436-degewo_42d5232e-ffb9-4324-8c18-77c2ac646d32.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7436-degewo_f6fce7b5-44c0-4410-a2a2-0780140ceb4b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7436-degewo_699ea142-3c56-4c94-87a5-b46af76b3d2e.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7436-degewo_537cd79d-906a-4ac4-8f80-c85b8a3db6d6.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7436-degewo_532d58e0-929c-4ad7-a427-bb4faae2e24e.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/b/a/csm_7436-degewo_c7f13f5f-7bd4-4927-98f7-08116d48a10f_3678ea4f46.jpg"
-   ],
-   "rooms": 2,
-   "price": 607.36,
-   "cold": 416.09,
-   "size": 47.58,
-   "floor": 1,
-   "levels": 4,
-   "year": 1958,
-   "stars": 2,
-   "why": "47.58 m², zur Arbeit (Luftlinie) Kreuzberg ~9.7 km, Hohenschönhausen ~10.5 km, Kiez wenig los (3 Lokale/Läden), Park nah, 5,8 km außerhalb S-Bahn-Ring (weit draußen), 1. Etage, Baujahr 1958",
-   "points": 50,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     3.2,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     3.6,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-16T13:36:04Z",
-   "coord": [
-    52.45855819,
-    13.53780502
-   ]
-  },
   "ibw-25618": {
    "source": "ibw",
    "company": "degewo",
@@ -7875,7 +7790,7 @@
    ]
   }
  },
- "updated": "2026-12-23T13:33:54Z",
+ "updated": "2026-12-23T13:36:25Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7940,7 +7855,7 @@
    "chars": 2347
   }
  ],
- "last_auto": "2026-12-23T13:33:54Z",
+ "last_auto": "2026-12-23T13:36:25Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
