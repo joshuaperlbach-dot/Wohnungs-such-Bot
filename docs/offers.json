@@ -4803,97 +4803,6 @@
    "reply": "absage",
    "reply_at": "2026-12-17T10:21:52Z"
   },
-  "ibw-25622": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-02412-0101-1405.html",
-   "title": "Frühstück am Tresen - Blick ins Weite",
-   "address": "Alfred-Randt-Straße 13, 12559 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7440-degewo_a4ed7c7c-f7e9-4a48-ac6d-4b39822b6f88.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7440-degewo_074c7156-d75a-44d0-bf9f-56ef397a37c4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/6/csm_7440-degewo_367d7cfa-f609-46e4-8a15-20edab4be978_0b5087eba7.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/8/csm_7440-degewo_f1328252-fd24-42e5-9803-d3cef84fc6c1_e6870a4dfb.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/2/csm_7440-degewo_b44a206d-e5c3-4d59-9702-f9fa901a5da5_b436f8fd60.webp",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7440-degewo_73b85f41-9e26-433f-8895-30b355cdd8d8.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7440-degewo_d2a55f59-ca32-46df-9611-295a7f900562.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7440-degewo_b2176116-1068-4a70-af45-d298ecb79607.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7440-degewo_e703e195-d33e-4236-9b9c-3ee446aed1e4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7440-degewo_74c44e47-3fff-4d0c-b9c1-f67bd82bd8f9.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7440-degewo_3727e253-1b80-4c59-940b-2de8ca6e9aae.jpg"
-   ],
-   "rooms": 2,
-   "price": 552.02,
-   "cold": 373.23,
-   "size": 46.93,
-   "floor": 14,
-   "levels": 18,
-   "year": 1982,
-   "stars": 2,
-   "why": "46.93 m², zur Arbeit (Luftlinie) Kreuzberg ~14.4 km, Hohenschönhausen ~14.0 km, Kiez wenig los (9 Lokale/Läden), Park nah, 10,4 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 14. Etage, Baujahr 1982, Hochhaus (18 Etagen)",
-   "points": 43,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     0.0,
-     5
-    ],
-    "Größe": [
-     3.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-16T14:28:03Z",
-   "coord": [
-    52.43939166,
-    13.59905414
-   ],
-   "photo_tries": 0,
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/0/csm_7440-degewo_1d7418c4-5d2a-45de-a254-8a9dbf1b8e3d_1e03fc3000.jpg"
-   ]
-  },
   "ibw-25624": {
    "source": "ibw",
    "company": "degewo",
@@ -7446,7 +7355,7 @@
    ]
   }
  },
- "updated": "2026-12-23T14:26:15Z",
+ "updated": "2026-12-23T14:28:32Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7511,7 +7420,7 @@
    "chars": 2347
   }
  ],
- "last_auto": "2026-12-23T14:26:15Z",
+ "last_auto": "2026-12-23T14:28:32Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
