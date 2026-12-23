@@ -7952,9 +7952,93 @@
     52.57426702,
     13.50672528
    ]
+  },
+  "ibw-25720": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12441-7.html?t=ibw",
+   "title": "Wohnung in Berlin",
+   "address": "Wiecker Straße 11, 13051 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/9/f/csm_ff8f7e6c2c32104e05e5e298e0010d13_ae1ca0dcab.webp",
+    "https://www.howoge.de/fileadmin/_processed_/5/5/csm_37a15ba41f2cdc9e840c8c3a96302513_24b7e4faff.webp",
+    "https://www.howoge.de/fileadmin/_processed_/c/3/csm_f7254d5aff5e97cac488399669f41a46_d8567aeb15.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/2/1/csm_793d14e55c0ab2df69ebf4bdb799c3aa_7283b7d19e.webp"
+   ],
+   "rooms": 1,
+   "price": 421.99,
+   "cold": 305.53,
+   "size": 32.6,
+   "floor": 2,
+   "levels": 11,
+   "year": 1986,
+   "stars": 2,
+   "why": "32.6 m², zur Arbeit (Luftlinie) Kreuzberg ~8.8 km, Hohenschönhausen ~2.1 km, Kiez wenig los (28 Lokale/Läden), Park nah, 4,9 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 2. Etage, Baujahr 1986, Hochhaus (11 Etagen)",
+   "points": 41,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.8,
+     16
+    ],
+    "Lage": [
+     2.6,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-23T05:49:06Z",
+   "coord": [
+    52.56825392,
+    13.49546109
+   ]
   }
  },
- "updated": "2026-12-23T05:50:04Z",
+ "updated": "2026-12-23T05:52:23Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8019,7 +8103,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-23T05:50:04Z",
+ "last_auto": "2026-12-23T05:52:23Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
