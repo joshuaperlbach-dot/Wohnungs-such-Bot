@@ -7950,9 +7950,94 @@
     52.56825392,
     13.49546109
    ]
+  },
+  "ibw-25722": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F0112%2F00409",
+   "title": "Holzmindener Str. 26b, 3.G MIR",
+   "address": "Holzmindener Straße 26B, 12347 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "img/dfdd4f034570/01.jpg",
+    "img/dfdd4f034570/02.jpg",
+    "img/dfdd4f034570/03.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/dfdd4f034570/grundriss-01.jpg"
+   ],
+   "rooms": 2,
+   "price": 728.33,
+   "cold": 518.33,
+   "size": 60.98,
+   "floor": 3,
+   "levels": 8,
+   "year": 1964,
+   "stars": 3,
+   "why": "60.98 m², zur Arbeit (Luftlinie) Kreuzberg ~5.6 km, Hohenschönhausen ~11.4 km, Kiez wenig los (51 Lokale/Läden), Park nah, 1,3 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 1964",
+   "points": 70,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     8.3,
+     16
+    ],
+    "Lage": [
+     2.1,
+     8
+    ],
+    "Zentrum": [
+     7.1,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     3.0,
+     5
+    ],
+    "Größe": [
+     7.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-23T08:36:05Z",
+   "coord": [
+    52.45585849,
+    13.43428801
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-23T08:36:49Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-23T08:36:00Z",
+ "updated": "2026-12-23T08:38:26Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8017,7 +8102,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-23T08:36:00Z",
+ "last_auto": "2026-12-23T08:38:26Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
