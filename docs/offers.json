@@ -8034,25 +8034,117 @@
    ],
    "requested": "gesendet",
    "requested_at": "2026-12-23T08:36:49Z",
-   "photos_kept": true
+   "photos_kept": true,
+   "mails": [
+    {
+     "id": "7e38dc6a6fd0fe31",
+     "at": "2026-12-23T08:38:14Z",
+     "from": "wohnungshelden.de",
+     "kind": "eingang",
+     "box": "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"
+    }
+   ]
+  },
+  "ibw-25723": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F0112%2F00264",
+   "title": "Holzmindener Str. 28, 7.G MIL",
+   "address": "Holzmindener Straße 28, 12347 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "img/6f5df766660d/01.jpg",
+    "img/6f5df766660d/02.jpg",
+    "img/6f5df766660d/03.jpg",
+    "img/6f5df766660d/04.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/6f5df766660d/grundriss-01.jpg"
+   ],
+   "rooms": 2,
+   "price": 728.33,
+   "cold": 518.33,
+   "size": 60.98,
+   "floor": 7,
+   "levels": 8,
+   "year": 1964,
+   "stars": 3,
+   "why": "60.98 m², zur Arbeit (Luftlinie) Kreuzberg ~5.5 km, Hohenschönhausen ~11.3 km, Kiez wenig los (49 Lokale/Läden), Park nah, 1,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 7. Etage, Baujahr 1964",
+   "points": 70,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     8.2,
+     16
+    ],
+    "Lage": [
+     2.2,
+     8
+    ],
+    "Zentrum": [
+     7.2,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     3.0,
+     5
+    ],
+    "Größe": [
+     7.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-23T08:40:05Z",
+   "coord": [
+    52.45633882,
+    13.43495959
+   ],
+   "requested": "gesendet",
+   "requested_at": "2026-12-23T08:41:38Z",
+   "photos_kept": true,
+   "mails": [
+    {
+     "id": "8b6ed42860e58e3a",
+     "at": "2026-12-23T08:42:00Z",
+     "from": "wohnungshelden.de",
+     "kind": "eingang",
+     "box": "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"
+    }
+   ]
   }
  },
- "updated": "2026-12-23T08:40:42Z",
+ "updated": "2026-12-23T08:43:24Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-21T08:54:51Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1925
-  },
-  {
-   "at": "2026-12-21T08:54:51Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1909
-  },
   {
    "at": "2026-12-21T09:06:21Z",
    "kind": "formular",
@@ -8100,9 +8192,21 @@
    "kind": "absage",
    "matched": true,
    "chars": 2760
+  },
+  {
+   "at": "2026-12-23T08:42:02Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 2768
+  },
+  {
+   "at": "2026-12-23T08:42:02Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 2763
   }
  ],
- "last_auto": "2026-12-23T08:40:42Z",
+ "last_auto": "2026-12-23T08:43:24Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
