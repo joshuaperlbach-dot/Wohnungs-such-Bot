@@ -4794,92 +4794,6 @@
    "reply": "absage",
    "reply_at": "2026-12-17T10:21:52Z"
   },
-  "ibw-25598": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-60218-0179-0502.html",
-   "title": "Single-Wohnung  in Waldnähe",
-   "address": "Alfred-Randt-Straße 48, 12559 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_408284ef-63e6-4bad-bc2e-0ed671c32e15.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_30eefb03-97ef-4930-8dac-9cefa4a31de0.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_95ae6c45-932f-47f6-9c11-70b3d9b21d35.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_4548dbeb-e4c4-4ee0-81bd-da42dea1a713.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_55f35160-2a05-4992-af29-f572a549b97b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7419-degewo_efc30a19-3b3d-4fe7-9ba6-b413338c428d.jpg"
-   ],
-   "rooms": 1,
-   "price": 375.79,
-   "cold": 276.19,
-   "size": 29.47,
-   "floor": 5,
-   "levels": 10,
-   "year": 1982,
-   "stars": 1,
-   "why": "29.47 m², zur Arbeit (Luftlinie) Kreuzberg ~14.6 km, Hohenschönhausen ~14.2 km, Kiez wenig los (6 Lokale/Läden), Park nah, 10,7 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 5. Etage, Baujahr 1982, Hochhaus (10 Etagen)",
-   "points": 36,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     0.0,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-16T07:22:06Z",
-   "coord": [
-    52.43928322,
-    13.60383263
-   ],
-   "photo_tries": 0,
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/4/6/csm_7419-degewo_15079718-2f58-44ba-986f-b0eae42fb1cf_67e66abf48.jpg"
-   ]
-  },
   "ibw-25610": {
    "source": "ibw",
    "company": "degewo",
@@ -8038,7 +7952,7 @@
    ]
   }
  },
- "updated": "2026-12-23T07:21:42Z",
+ "updated": "2026-12-23T07:24:01Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -8103,7 +8017,7 @@
    "chars": 2760
   }
  ],
- "last_auto": "2026-12-23T07:21:42Z",
+ "last_auto": "2026-12-23T07:24:01Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
