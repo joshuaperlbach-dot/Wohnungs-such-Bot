@@ -7354,25 +7354,198 @@
    "requested": "gesendet",
    "confirm": "bestaetigt",
    "requested_at": "2026-12-23T17:36:05Z",
+   "photos_kept": true,
+   "mails": [
+    {
+     "id": "ec0b3eab4539d817",
+     "at": "2026-12-23T17:36:28Z",
+     "from": "easysquare.com",
+     "kind": "eingang",
+     "box": "hOuX8l7iABkE+uJdskCxZxHVfu2b8lyy8SmBoqJZj9rU8B4oNTwy5R2xUsUmFiG44YcMg9Bk5P3S64NPLG9VJIa3vppOhAdt5+F6Dpb2potZLXWQYWgOU4Pmq1TsPYQpYMWEY3A6vGsprt9Wr3nbblPwUoHu1GL5x9qIXN2S2vXIz/z4mZfu2bKG7zZZaszjNpv7nQ7BrbAw3Wpaw5MurY+SMIKWcqhQqy8ZoVqzdftZx4DADEokucYaC69AOOxGRXl9m4gxzyxIjrh2S70iXTDpGnxb5Nd+zkq0vaHdSASJIf1GQeVTBHlcpUGzPvO8W0fSDRKavEQ+wmFW6zsxaC3ZFhiR8Kd7hjyrtOaQ05QPEOLzkqDmB/QXX8SRVfafnOAUtnd/QNHB2C4kjBTvYKFOPbXJzXZx+uP2L4ZSovUuJp1DrAMJ8A5fMXzjF7/EPuTtzOCTbmde24JpRJjbJW7cnnC2wcx3Ze+x3YmwsSl5Se9OKNbqXYqRq/31hRcy6ykZ+MsO3cg/lMpXqPk3ntSC4yIVr3t+39iYzOnVpzIYqyhdTb2jVTTwcZDeIQzGJFdFzwTs1mfz5JAxH9q8rg8qyvXvWDtAg0W+sjDIRzl11VuYD2qZCNtT1iCwDJNf04g7WHFbX7bgtYqo6CrkDqB1xLUw7DV3HhzAhSzxVqF7GXG6WrWYMKLsNQyjACBDvJvqB/plNAztauw9TL9F/vKub2TbrBIBif+KVNGxJ26M3tUJR5JysxCUjieISisWt7FM4tVaB/MmBI00QQ0yY1BeEdo9EB9DNNM8gZ08ysJoOcNavbfx9P/jwDyK1KfYD33wD/DbaQKjqEdqid0hDK2kOvi+xtAzR4OObl0i0bEwt8GBuKbxp6JT8kqVGHekW8czmGiQOfcSnHsSNeLkGgrHFU1e4VFUixw/RAuRvIRAU42nBrqHl4Jxr4xDA5nIvso1abFFgSMNkiAuz44J9g6WeCX37e+cIIVmRLOm+g/2x61ecrbH4IesOEJ4QrVXCI43pIovVlb1hrBYfdaDhoWhWNGJPTf3BZV6fnCUVKW2SUAkZ0XZW08v6Q+HfTn2+zJNUMVqkJWqePpQtSrXrrcUfIaiaJpGhA/ahXujgI9I6dIZRKd849XzGUWXnGjLi9pvZWmKqhatBl5WgGppmo1Lerh9UiOENtf1kfaQ1S49ty68cecAe2i6pPj6YxUnooR7cqSKA0TLhpaIMdHF8hDjW5nDla3H0f3zGffAHVrafxAN8PsE7ZrvJJ7ZnC/u9AiWbIELC1/jbBNKHHhx7W0GqI+0SrfWvR0QKmf48C/D7m/Ybf+r92CgII9ysESeZrxyMecC+FFbDTB+EgXoZGkffSEqXY6oP5sA7M5zp0406NX/Eh48P/ogB6l30lhMs1g7uJbTvARgwaRuGFfSQR9Lna8Fp8cA/aMJaDmZNp24sqneS87Qlo/gE5NAvjOD0tnxp8z8mDUnW2kXqsD94PQjhGxu548873lycz5EsU9mU0PCXfLPHqOi6iATSRrJi0lJG9an8xsIh6sa023ZAC1nbLOWWEO4NzqMgyaY9YJQYZDqN2H3IrXZ4BbvilPvQTgf5mFRXYWmp8w+niln4I7gh1d9AEog2V0wE8n/oRKXBw83zccJuGky2g6s8lTy4gtPSi8ZYoxyG8FCMtVvyqUuL4ibbRnWOvAFSjF6D65ggIOwvXg0BDnWI1x4VmGXXQKEHhMiUKT3Gp+hrlk8MJRpLSLrF2VKCQqVr7XPXYQIrelwcvpGw/hxCFqHu47kNvq3/3DitNONtdnysUwB6aBKBypglpVwspkwnkA+B8Pdc3H656Z7Jl1oPLj+w0Kuxk8TfwU0q7UsUlJbN/ixCsO7NPCjq9pHSXO5HD8U8r26T+OgAj5RFu2pCiNYrSe7X6xX8LxexRu4BW1VH8s6jaS545z3iB7slV/tm7Df8MVCdPERuCje76eI7WeQBpgVFHTnW45+vB4upIDvJa3VE8DzfWQgj1AaZxt6sig3HYZ8aSSVqYWK/H7hTc0HC5P4LCHPmoBNZJheMJvv9XaXecr5J++5+6IcaY9OtR/8Xj248JHZDFfgT1hBmek2QE0vipwUsHcBqHjpP34sHTT3LBMVfwGO8eWvEPZRWUBPaALp4a9g4d8+zoLHs3p5YHVBgQztibNi5hSQlkn+1APTMKEmssCs3TFURWTQSyKNIf5uFA6xozCRIYuORWMTFEuifxZqFBetmDP87Rhayrm7wQaamlVSUu2p7s0s/it/tfAu+h+ylZUMFE36gf1BguTT5dtO/Ht9/z8/HBzymJd8ix8mcfaIdZ/m4i29UfkrCkbDWPqR92JdKQEOmeayNHmTnlYHgNyevHYxmigbRp8oP2NLgsh2d6JuZIojDZnYmOLd2cygu2G28ul61Wj0nLZO53ftLCsDbQPzsWOX2gxqHSwmPlvM22jV3N+CdxlXIWd/3goNvvNH21d/hh6soM26TsvIqJYHDuWSkI4MiaIio3FTs3cj2p9Hs1j+kYkXltQ1BsrGLiJGFYBct2DZC3VD2iBumju0XKID8Tq3MFJLvqT9wcTLKdHLwf24BI0rFhP6pH9AKYO2wdqDbLKxXrptEM7OMCDbZYBNxJ4jPghBsAOcLtR/2hPEvpw5+2eYB1NiuFUJgPBKX1xijPlPuk9dsDVsBg40"
+    }
+   ]
+  },
+  "ibw-25742": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10506-63.html?t=ibw",
+   "title": "Handwerkliches Geschick gesucht!",
+   "address": "Genslerstraße 44, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/9/b/csm_0a8427d943452e22e927eae00db64020_8c83760c5a.webp",
+    "https://www.howoge.de/fileadmin/_processed_/2/d/csm_d4d7fc54f6b47aa20396d0467b543c90_fcf87255e8.webp",
+    "https://www.howoge.de/fileadmin/_processed_/3/8/csm_ed67e17ee3c4c5df759e29dee802d9d6_3b1ad402b5.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/e/2/csm_66dca845e2aff59dbb2e924ce4f25b64_9ddae3c59c.webp",
+    "https://www.howoge.de/fileadmin/_processed_/5/d/csm_affb1e0574b093c539c6f9c212187b9a_9c593121f5.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/5/b/csm_37451b6d568875c3e3744757ab1419c2_7063012b27.webp"
+   ],
+   "rooms": 3,
+   "price": 910.05,
+   "cold": 651.78,
+   "size": 64.24,
+   "floor": 2,
+   "levels": 3,
+   "year": 1940,
+   "stars": 3,
+   "why": "64.24 m², zur Arbeit (Luftlinie) Kreuzberg ~6.5 km, Hohenschönhausen ~1.5 km, Kiez wenig los (43 Lokale/Läden), Park nah, 2,6 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1940",
+   "points": 60,
+   "parts": {
+    "Kosten": [
+     4.8,
+     20
+    ],
+    "Kiez": [
+     7.6,
+     16
+    ],
+    "Lage": [
+     4.0,
+     8
+    ],
+    "Zentrum": [
+     4.2,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     8.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-23T17:41:06Z",
+   "coord": [
+    52.53617307,
+    13.49813509
+   ]
+  },
+  "ibw-25741": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10506-6.html?t=ibw",
+   "title": "Handwerkliches Geschick gesucht!",
+   "address": "Genslerstraße 39, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/1679306259bf/01.jpg",
+    "img/1679306259bf/02.webp",
+    "img/1679306259bf/03.webp",
+    "img/1679306259bf/04.webp",
+    "img/1679306259bf/05.webp",
+    "img/1679306259bf/06.webp",
+    "img/1679306259bf/07.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/1679306259bf/grundriss-01.webp"
+   ],
+   "rooms": 2,
+   "price": 701.18,
+   "cold": 498.19,
+   "size": 50.49,
+   "floor": 3,
+   "levels": 3,
+   "year": 1940,
+   "stars": 4,
+   "why": "50.49 m², zur Arbeit (Luftlinie) Kreuzberg ~6.4 km, Hohenschönhausen ~1.7 km, Kiez wenig los (42 Lokale/Läden), Park nah, 2,5 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 3. Etage, Baujahr 1940",
+   "points": 70,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     7.5,
+     16
+    ],
+    "Lage": [
+     4.0,
+     8
+    ],
+    "Zentrum": [
+     4.4,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     4.4,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-23T17:40:05Z",
+   "coord": [
+    52.53503291,
+    13.49773734
+   ],
+   "requested": "gesendet",
+   "confirm": "bestaetigt",
+   "requested_at": "2026-12-23T17:41:23Z",
    "photos_kept": true
   }
  },
- "updated": "2026-12-23T17:40:04Z",
+ "updated": "2026-12-23T17:43:02Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-21T09:54:32Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1930
-  },
-  {
-   "at": "2026-12-21T10:27:05Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1914
-  },
   {
    "at": "2026-12-21T13:39:17Z",
    "kind": "absage",
@@ -7420,9 +7593,21 @@
    "kind": "bestaetigung",
    "matched": true,
    "chars": 3650
+  },
+  {
+   "at": "2026-12-23T17:41:37Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1930
+  },
+  {
+   "at": "2026-12-23T17:41:37Z",
+   "kind": "bestaetigung",
+   "matched": true,
+   "chars": 3650
   }
  ],
- "last_auto": "2026-12-23T17:40:04Z",
+ "last_auto": "2026-12-23T17:43:02Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
