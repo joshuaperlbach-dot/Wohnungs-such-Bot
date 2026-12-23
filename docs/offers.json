@@ -4803,95 +4803,6 @@
    "reply": "absage",
    "reply_at": "2026-12-17T10:21:52Z"
   },
-  "ibw-25624": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-60218-0109-0704.html",
-   "title": "Mit Malergeschick ein kuscheliges Nest für die Familie schaffen",
-   "address": "Alfred-Randt-Straße 44, 12559 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_02605d6d-ed47-41fc-a956-71ec081836e9.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_81a96134-b8a1-41d9-a157-23eb04747346.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_a899874e-f701-4bcc-bd65-d74dd4d626af.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_c7d126f7-ffa8-45cc-8652-dd7c1667ddd4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_876a7766-d297-4e35-be11-edddc521726d.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_6603b62a-5581-4112-bc10-b45f638a4f87.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_de46cda7-a15d-46ee-9853-319002ab1dc7.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_3e8d896c-3331-421c-abe8-2726850ebd55.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7441-degewo_438c8514-cbe7-445f-a192-693bb6cd5c7c.jpg"
-   ],
-   "rooms": 3,
-   "price": 774.26,
-   "cold": 521.25,
-   "size": 74.86,
-   "floor": 7,
-   "levels": 10,
-   "year": 1982,
-   "stars": 2,
-   "why": "74.86 m², zur Arbeit (Luftlinie) Kreuzberg ~14.6 km, Hohenschönhausen ~14.2 km, Kiez wenig los (6 Lokale/Läden), Park nah, 10,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 7. Etage, Baujahr 1982, Hochhaus (10 Etagen)",
-   "points": 53,
-   "parts": {
-    "Kosten": [
-     18.1,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-16T14:59:05Z",
-   "coord": [
-    52.43929484,
-    13.60320755
-   ],
-   "photo_tries": 0,
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/2/csm_7441-degewo_b74df226-6154-4812-af5c-6e5b20a0422d_66ec3589b2.jpg"
-   ]
-  },
   "ibw-25627": {
    "source": "ibw",
    "company": "howoge",
@@ -7355,7 +7266,7 @@
    ]
   }
  },
- "updated": "2026-12-23T14:59:01Z",
+ "updated": "2026-12-23T15:01:11Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7420,7 +7331,7 @@
    "chars": 2347
   }
  ],
- "last_auto": "2026-12-23T14:59:01Z",
+ "last_auto": "2026-12-23T15:01:11Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
