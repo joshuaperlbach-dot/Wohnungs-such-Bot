@@ -7311,7 +7311,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-24T18:16:57Z",
+ "updated": "2026-12-24T18:19:05Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7376,95 +7376,11 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-24T18:16:57Z",
+ "last_auto": "2026-12-24T18:19:05Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
  "dream": {
-  "ibw-25650": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02533-0101-0036",
-   "title": "Dachgeschoss mit offener Küche",
-   "address": "Schönhauser Allee 102, 10439 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797531545-XiLxgoUgPv.webp?q=80&w=900&fm=jpg"
-   ],
-   "photos_checked": null,
-   "plans": null,
-   "rooms": 3,
-   "price": 2028.8,
-   "cold": 1731.8,
-   "size": 89.13,
-   "floor": 5,
-   "levels": 5,
-   "year": 1900,
-   "stars": 3,
-   "why": "89.13 m², zur Arbeit (Luftlinie) Kreuzberg ~5.4 km, Hohenschönhausen ~5.8 km, Kiez lebendig (256 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 5. Etage, Baujahr 1900",
-   "points": 70,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     15.3,
-     16
-    ],
-    "Lage": [
-     3.3,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     0.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-17T18:19:05.000000Z",
-   "request_url": null,
-   "coord": [
-    52.55314218,
-    13.41399993
-   ],
-   "dream": 87,
-   "why_not": [
-    "2029 € warm"
-   ],
-   "dream_checked": true
-  },
   "ibw-25714": {
    "source": "ibw",
    "company": "degewo",
