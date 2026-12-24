@@ -4998,90 +4998,6 @@
     }
    ]
   },
-  "ibw-25638": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F6470%2F00110",
-   "title": "2 Zimmerwohnung in Adlershof, Otto-Franke-Str. 55, 3.G LI",
-   "address": "Otto-Franke-Straße 55, 12489 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_fa793df3-8e86-4467-bcb7-d84ec1854f53.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_46bf123b-c9fa-42e2-9a8e-9688dbf55ca1.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_3511de68-aef9-449f-be0c-6b7f6ddaeda4.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_ef282ab8-67b0-43fe-b2f6-f31700ff6c8f.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6470_AA02_1001_6470.jpg.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6470_GE_013_MO_00110_GR01_1001_6470_00110.jpg.jpg"
-   ],
-   "rooms": 2,
-   "price": 686.47,
-   "cold": 510.47,
-   "size": 54.19,
-   "floor": 3,
-   "levels": 4,
-   "year": 1930,
-   "stars": 2,
-   "why": "54.19 m², zur Arbeit (Luftlinie) Kreuzberg ~12.2 km, Hohenschönhausen ~13.4 km, Kiez wenig los (18 Lokale/Läden), 7,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 3. Etage, Baujahr 1930",
-   "points": 56,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     0.7,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     5.5,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-12-17T14:46:06Z",
-   "coord": [
-    52.43395559,
-    13.55360641
-   ]
-  },
   "ibw-25640": {
    "source": "ibw",
    "company": "howoge",
@@ -7563,7 +7479,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-24T14:43:56Z",
+ "updated": "2026-12-24T14:46:13Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7628,7 +7544,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-24T14:43:56Z",
+ "last_auto": "2026-12-24T14:46:13Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
