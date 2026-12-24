@@ -4998,90 +4998,6 @@
     }
    ]
   },
-  "ibw-25640": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12580-24.html?t=ibw",
-   "title": "Hell geschnittene Wohnung für eine Familie ",
-   "address": "Reriker Straße 24, 13051 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/5/7/csm_33c1bffb515d518b6119650428b460e1_ebf02b3559.webp",
-    "https://www.howoge.de/fileadmin/_processed_/0/d/csm_77338f155844de5e7206c6d7acff95c0_41ca0957fb.webp",
-    "https://www.howoge.de/fileadmin/_processed_/3/e/csm_5cc2e2e1d99e5f96b64db098dda85fea_d85d09444f.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/a/4/csm_3c157ce9fce114a239d723538966c4ca_a5058c8526.webp"
-   ],
-   "rooms": 3,
-   "price": 694.43,
-   "cold": 475.08,
-   "size": 70.57,
-   "floor": 6,
-   "levels": 6,
-   "year": 1986,
-   "stars": 2,
-   "why": "70.57 m², zur Arbeit (Luftlinie) Kreuzberg ~9.0 km, Hohenschönhausen ~2.4 km, Kiez wenig los (25 Lokale/Läden), Park nah, 5,1 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 6. Etage, Baujahr 1986",
-   "points": 58,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     5.3,
-     16
-    ],
-    "Lage": [
-     2.5,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     0.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-17T15:10:06Z",
-   "coord": [
-    52.57096147,
-    13.49431278
-   ]
-  },
   "ibw-25643": {
    "source": "ibw",
    "company": "howoge",
@@ -7479,7 +7395,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-24T15:07:49Z",
+ "updated": "2026-12-24T15:10:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7544,7 +7460,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-24T15:07:49Z",
+ "last_auto": "2026-12-24T15:10:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
