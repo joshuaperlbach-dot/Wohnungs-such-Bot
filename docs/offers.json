@@ -4998,90 +4998,6 @@
     }
    ]
   },
-  "ibw-25643": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-13471-1.html?t=ibw",
-   "title": "Wohnen ohne WBs am grünen Stadtrand von Berlin.",
-   "address": "Biesenbrower Straße 45, 13057 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/1/5/csm_14baecfd93d928407204f3a6b40c5882_61e3288f8d.webp",
-    "https://www.howoge.de/fileadmin/_processed_/b/a/csm_7403924b8bc7117384854282fe2a726f_39a14a2d06.webp",
-    "https://www.howoge.de/fileadmin/_processed_/5/1/csm_8d29705b8f9e531c3b0ee8f87d49d483_5532289b09.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/9/e/csm_8d24e0811a263c1bbbc6379452292102_e371a59615.webp"
-   ],
-   "rooms": 1,
-   "price": 434.41,
-   "cold": 339.67,
-   "size": 35.25,
-   "floor": 1,
-   "levels": 5,
-   "year": 1988,
-   "stars": 2,
-   "why": "35.25 m², zur Arbeit (Luftlinie) Kreuzberg ~10.3 km, Hohenschönhausen ~2.7 km, Kiez wenig los (10 Lokale/Läden), Park nah, 6,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1988",
-   "points": 46,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     2.3,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     0.1,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-17T15:29:06Z",
-   "coord": [
-    52.56616238,
-    13.53058296
-   ]
-  },
   "ibw-25655": {
    "source": "ibw",
    "company": "degewo",
@@ -7395,7 +7311,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-24T15:27:28Z",
+ "updated": "2026-12-24T15:29:35Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7460,7 +7376,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-24T15:27:28Z",
+ "last_auto": "2026-12-24T15:29:35Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
