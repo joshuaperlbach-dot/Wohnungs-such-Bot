@@ -4998,96 +4998,6 @@
     }
    ]
   },
-  "ibw-25655": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-63817-0112-1507.html",
-   "title": "Platz für Zwei",
-   "address": "Müggelschlößchenweg 38, 12559 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_51a393db-a308-4f5e-a392-6e5f60c09131.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_0faddc77-8aee-46f2-a42b-09aa88eb20e6.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_36462fa9-7e3d-4eab-8cb9-fd8ed95b7975.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_ef4e3abe-917b-4145-967c-611675a845c4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_88cd1698-3a56-4f47-bb2b-6de784a2bb2f.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_8a439e4b-3c6e-4aa7-a03a-b9b24d44ec2d.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_e1abdd8a-8ba8-4711-b8c9-3c49d00a6145.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_aa0c1b0f-dfe4-40b7-b287-6b6aab21aad5.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_0b4db7b8-4a65-4929-95b3-05cee52273bb.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7664-degewo_b9608be1-bf17-4585-afbd-77454fdb3325.jpg"
-   ],
-   "rooms": 2,
-   "price": 576.14,
-   "cold": 386.62,
-   "size": 52.07,
-   "floor": 15,
-   "levels": 18,
-   "year": 1982,
-   "stars": 2,
-   "why": "52.07 m², zur Arbeit (Luftlinie) Kreuzberg ~14.4 km, Hohenschönhausen ~13.9 km, Kiez wenig los (8 Lokale/Läden), Park nah, 10,4 km außerhalb S-Bahn-Ring (weit draußen), Aufzug, 15. Etage, Baujahr 1982, Hochhaus (18 Etagen)",
-   "points": 44,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     0.0,
-     5
-    ],
-    "Größe": [
-     4.9,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-18T10:14:05Z",
-   "coord": [
-    52.44105222,
-    13.60050419
-   ],
-   "photo_tries": 0,
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/3/5/csm_7664-degewo_06ac6a30-8749-4dfe-8728-ab1847602a97_8711224ae9.jpg"
-   ]
-  },
   "ibw-25656": {
    "source": "ibw",
    "company": "degewo",
@@ -7311,7 +7221,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-25T10:11:55Z",
+ "updated": "2026-12-25T10:14:38Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7376,7 +7286,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-25T10:11:55Z",
+ "last_auto": "2026-12-25T10:14:38Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
