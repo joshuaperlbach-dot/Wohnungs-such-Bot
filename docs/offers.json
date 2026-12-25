@@ -5373,87 +5373,6 @@
    "photos_kept": true,
    "photos_checked": 9
   },
-  "ibw-25670": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F5128%2F00145",
-   "title": "2 Zimmer Wohnung in Niederschöneweide",
-   "address": "Bruno-Bürgel-Weg 33, 12439 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5106_5106_b-b-weg_23-37_visualisierung.jpg.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_8b232190-8a96-4447-a5ec-3f515451470d.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_8ad27aea-2976-46a9-b447-ff9cbb405fb9.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_ef51356a-53b1-4302-a7c2-9e262c497eec.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5128_GE_06_MO_00145_GK01_1001_5128_00145.jpg.jpg"
-   ],
-   "photos_checked": 9,
-   "rooms": 2,
-   "price": 838.36,
-   "cold": 705.36,
-   "size": 45.1,
-   "floor": 0,
-   "levels": 5,
-   "year": 2016,
-   "stars": 2,
-   "why": "45.1 m², zur Arbeit (Luftlinie) Kreuzberg ~10.0 km, Hohenschönhausen ~11.1 km, Kiez wenig los (7 Lokale/Läden), 5,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, EG, Baujahr 2016",
-   "points": 47,
-   "parts": {
-    "Kosten": [
-     12.9,
-     20
-    ],
-    "Kiez": [
-     1.6,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     2.9,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-18T15:26:04Z",
-   "coord": [
-    52.4528211,
-    13.53652328
-   ]
-  },
   "ibw-25674": {
    "source": "ibw",
    "company": "degewo",
@@ -7135,7 +7054,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-25T15:24:45Z",
+ "updated": "2026-12-25T15:27:06Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7200,7 +7119,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-25T15:24:45Z",
+ "last_auto": "2026-12-25T15:27:06Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
