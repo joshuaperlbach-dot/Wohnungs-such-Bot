@@ -5105,92 +5105,6 @@
     }
    ]
   },
-  "ibw-25657": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-21904-0017-0101.html",
-   "title": "FEZ und Öffi's gleich nebenan - Renovierung erforderlich - Wir kommen Ihnen entgegen!",
-   "address": "Scharnweberstraße 8, 12459 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7667-degewo_55147684-67cb-4e5d-a836-c7e5ae608d4e.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7667-degewo_a1891ae6-b092-4e69-9f8f-f33cc0b5a5be.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7667-degewo_eabf9f94-d402-41e3-90f3-dc06f44f6cb2.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7667-degewo_3d38457a-f37a-46d0-853f-905dc8a75774.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7667-degewo_9c3d0d5a-73da-4ca1-8c16-dfe279ca1e50.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7667-degewo_b10990e8-a50d-487e-8db9-9149df20d568.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7667-degewo_a47e5c5e-8599-49d6-8827-45a7547cd990.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/f/csm_7667-degewo_d56953ed-aefc-46ac-84fc-1a9c14035c89_44a56ef9a8.jpg"
-   ],
-   "rooms": 3,
-   "price": 743.67,
-   "cold": 529.85,
-   "size": 57.48,
-   "floor": 1,
-   "levels": 4,
-   "year": 1962,
-   "stars": 2,
-   "why": "57.48 m², zur Arbeit (Luftlinie) Kreuzberg ~9.7 km, Hohenschönhausen ~10.5 km, Kiez wenig los (4 Lokale/Läden), Park nah, 5,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1962",
-   "points": 55,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-18T11:39:06Z",
-   "coord": [
-    52.4580276,
-    13.53769154
-   ]
-  },
   "ibw-25658": {
    "source": "ibw",
    "company": "degewo",
@@ -7221,7 +7135,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-25T11:37:07Z",
+ "updated": "2026-12-25T11:39:23Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7286,7 +7200,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-25T11:37:07Z",
+ "last_auto": "2026-12-25T11:39:23Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
