@@ -7135,7 +7135,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-25T13:55:17Z",
+ "updated": "2026-12-25T13:57:21Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7200,7 +7200,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-25T13:55:17Z",
+ "last_auto": "2026-12-25T13:57:21Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -7568,105 +7568,6 @@
    "why_not": [
     "1784 € warm",
     "4 Zimmer"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25661": {
-   "source": "ibw",
-   "company": "gesobau",
-   "url": "https://www.gesobau.de/?immo_ref=10-00207-00001-1016-c119578d-8e74-4f7a-b063-44b98161dfff",
-   "title": "Ein Zuhause mit Raum für Individualität",
-   "address": "Johann-Georg-Straße 9A, 10709 Berlin",
-   "bezirk": "Charlottenburg-Wilmersdorf",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797602164-3nNLwc1awh.webp?q=80&w=900&fm=jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/9/f/csm_Typ_C_Perspektive_03_Wohnen__1__07_cb595900f7.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/c/2/csm_Musterfoto_K%C3%BCchenbereich_07_914fb0ca7c.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/8/4/csm_FotoalsJPG_87063f2223.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/7/6/csm_Musterfoto_Eingangsbereich_07_a450b77a3f.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/1/5/csm_Typ_C_Perspektive_01_Eingang__1__07_5463979f2c.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/7/6/csm_Musterfoto_Wohn-_und_Schlafbereich_07_dd1356109d.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/0/6/csm_Musterfoto_Badezimmer_07_7c1f27454b.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/5/5/csm_G%C3%A4ste-WC_0fc78111ce.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/4/4/csm_GESOBAU-Wohnen-Leistungen_deb4016c1b.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/6/2/csm_Internetversorgung_57c9faceff.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/3/e/csm_Provisionsfreie_Vermietung_07_ebd506e95f.jpg",
-    "https://www.gesobau.de/fileadmin/_processed_/e/6/csm_Berlin_Wilmersdorf_Wilmersdorfer_Stra%C3%9Fe_2286146115_d78439d598.jpg",
-    "https://www.gesobau.de/fileadmin/user_upload/01_Mieten/Bilder/Stadtteilseiten/Charlottenburg-Wilmersdorf/WHG221_Reinerzstra%C3%9Fe_15-37__20__klein.jpg",
-    "https://www.gesobau.de/fileadmin/user_upload/01_Mieten/Bilder/Stadtteilseiten/Charlottenburg-Wilmersdorf/WHG293_Douglasstra%C3%9Fe_1___4__klein.jpg",
-    "https://www.gesobau.de/fileadmin/user_upload/01_Mieten/Bilder/Stadtteilseiten/Charlottenburg-Wilmersdorf/Shutterstock/Berlin_Charlottenburg_Schloss_Charlottenburg_2263847675_klein.jpg",
-    "https://www.gesobau.de/fileadmin/user_upload/01_Mieten/Bilder/Stadtteilseiten/Charlottenburg-Wilmersdorf/Shutterstock/Berlin_Wilmersdorf_Wilmersdorfer_Stra%C3%9Fe_2286146115.jpg"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.gesobau.de/fileadmin/Immomio/10-00207-00001-1016-3cf7dabd-7a25-4ca7-a222-454741fc6575/Grundriss.JPG"
-   ],
-   "rooms": 1,
-   "price": 2719.83,
-   "cold": 2227.32,
-   "size": 122.38,
-   "floor": 3,
-   "levels": 5,
-   "year": 2027,
-   "stars": 2,
-   "why": "122.38 m², Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 2027",
-   "points": 53,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     8.0,
-     16
-    ],
-    "Lage": [
-     4.0,
-     8
-    ],
-    "Zentrum": [
-     5.0,
-     10
-    ],
-    "ÖPNV": [
-     1.5,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-18T13:56:05.000000Z",
-   "request_url": "https://tenant.immomio.com/apply/13730cf7-f090-480d-9dcd-9e19dd165e0b",
-   "coord": null,
-   "dream": 66,
-   "why_not": [
-    "2720 € warm"
    ],
    "dream_checked": true
   },
