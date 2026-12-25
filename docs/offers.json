@@ -7054,7 +7054,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-25T17:12:10Z",
+ "updated": "2026-12-25T17:22:59Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7119,7 +7119,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-25T17:12:10Z",
+ "last_auto": "2026-12-25T17:22:59Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -7397,96 +7397,6 @@
    "dream": 70,
    "why_not": [
     "1427 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25672": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20805-67.html?t=ibw",
-   "title": "Schöne 4-Zimmerwohnung im Neubau.\nvorzeitiger Mieterwechsel möglich",
-   "address": "Elli-Voigt-Straße 24, 10367 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1797614343-NWjCoVFHk2.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/8/9/csm_4e1e41b0a100f4e73fb250de459764f9_7e07f6f51b.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/a/9/csm_c0d5c30242ccb42e8da53ac8e1e3a61d_eaa23f846b.webp"
-   ],
-   "rooms": 4,
-   "price": 1784.15,
-   "cold": 1428.0,
-   "size": 84.0,
-   "floor": 12,
-   "levels": 11,
-   "year": 2024,
-   "stars": 2,
-   "why": "84 m², zur Arbeit (Luftlinie) Kreuzberg ~5.4 km, Hohenschönhausen ~2.4 km, Kiez wenig los (31 Lokale/Läden), Park nah, 1,5 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 12. Etage, Baujahr 2024, Hochhaus (11 Etagen)",
-   "points": 54,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     6.2,
-     16
-    ],
-    "Lage": [
-     4.8,
-     8
-    ],
-    "Zentrum": [
-     6.7,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-18T17:19:03.000000Z",
-   "request_url": null,
-   "coord": [
-    52.53073603,
-    13.48418529
-   ],
-   "dream": 68,
-   "why_not": [
-    "1784 € warm",
-    "4 Zimmer"
    ],
    "dream_checked": true
   },
