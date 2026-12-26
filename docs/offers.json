@@ -1,112 +1,5 @@
 {
  "offers": {
-  "ibw-24876": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1500-02005-0040-0503.html",
-   "title": "Sonnige 2-Zimmer-Wohnung im Szenebezirk",
-   "address": "Kuglerstraße 94, 10439 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "img/085adb32c011/01.jpg",
-    "img/085adb32c011/02.jpg",
-    "img/085adb32c011/03.jpg",
-    "img/085adb32c011/04.jpg",
-    "img/085adb32c011/05.jpg",
-    "img/085adb32c011/06.jpg",
-    "img/085adb32c011/07.jpg",
-    "img/085adb32c011/08.jpg",
-    "img/085adb32c011/09.jpg",
-    "img/085adb32c011/10.jpg",
-    "img/085adb32c011/11.jpg",
-    "img/085adb32c011/12.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/085adb32c011/grundriss-01.jpg"
-   ],
-   "rooms": 2,
-   "price": 632.26,
-   "cold": 440.88,
-   "size": 48.7,
-   "floor": 5,
-   "levels": 5,
-   "year": 1953,
-   "stars": 4,
-   "why": "48.7 m², ~4.9 km zur Arbeit (Luftlinie), Kiez mittel (91 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, 5. Etage, Baujahr 1953",
-   "points": 70,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     10.8,
-     16
-    ],
-    "Lage": [
-     4.2,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     3.2,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     3.9,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     0.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-26T14:15:10Z",
-   "coord": [
-    52.5494512,
-    13.42794284
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-11-26T17:42:28Z",
-   "confirm": "formular",
-   "photos_kept": true,
-   "photo_tries": 0,
-   "reply": "absage",
-   "reply_at": "2026-12-04T11:39:56Z",
-   "mails": [
-    {
-     "id": "f27526ef4a758294",
-     "at": "2026-12-04T11:35:44Z",
-     "from": "degewo.de",
-     "kind": "absage",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-24900": {
    "source": "ibw",
    "company": "degewo",
@@ -6850,7 +6743,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-26T14:12:49Z",
+ "updated": "2026-12-26T14:15:24Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6915,7 +6808,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-26T14:12:49Z",
+ "last_auto": "2026-12-26T14:15:24Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
