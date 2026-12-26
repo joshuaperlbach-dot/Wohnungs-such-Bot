@@ -107,121 +107,6 @@
     }
    ]
   },
-  "ibw-24870": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1500-02004-0016-0101.html",
-   "title": "3-Zimmer-Wohnung im schönen Prenzlberg zu vermieten",
-   "address": "Dunckerstraße 43, 10439 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "img/d463bea8bf10/01.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_bdb7035f-a54b-4354-8d91-7bc20ac4c1f9.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_3f09b8ea-8ab8-454b-9b53-06066fccf1b0.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_183fef26-17bc-47ad-90b4-a36a1ac1e166.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_e8a02413-987d-4634-ae1c-09847b02c8c9.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_d4766fe0-d646-47dd-8d22-56abeee75d3c.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_dd56a796-9040-4971-9585-ab1cd7492d39.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_c1a5c703-e1f5-49ab-b68d-de9eb549d456.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_9c95d577-de52-4eff-b4ce-1d6d0dbf125a.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_cf78887d-70aa-4c27-ac7c-bc303b019eb7.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_4f27a232-aef4-4685-bd51-b2c7adf8a868.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_442daf31-0098-482c-a8d0-ce20d6e06e93.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_7039dad4-f311-471b-91e6-d7c134e3fdf1.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_fcc8346e-dfb5-41c2-b88e-52b1de17d00a.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/6766-degewo_8361c053-7b00-4455-a0cd-52050dc69880.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/4/0/csm_6789-degewo_85fdba0c-e8b2-4a6f-89d3-0cb95e5190e0_1ae6621727.jpg"
-   ],
-   "rooms": 3,
-   "price": 782.76,
-   "cold": 557.71,
-   "size": 61.83,
-   "floor": 1,
-   "levels": 5,
-   "year": 1928,
-   "stars": 4,
-   "why": "61.83 m², ~4.8 km zur Arbeit (Luftlinie), Kiez mittel (87 Lokale/Läden), Park nah, 0,6 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1928",
-   "points": 84,
-   "parts": {
-    "Kosten": [
-     17.4,
-     20
-    ],
-    "Kiez": [
-     10.6,
-     16
-    ],
-    "Lage": [
-     4.2,
-     8
-    ],
-    "Zentrum": [
-     8.6,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     7.7,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-26T13:39:10.000000Z",
-   "coord": [
-    52.55093334,
-    13.42871831
-   ],
-   "dream": 83,
-   "why_not": [
-    "3 Zimmer"
-   ],
-   "dream_checked": true,
-   "requested": "gesendet",
-   "requested_at": "2026-11-26T18:43:20Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 0,
-   "reply": "absage",
-   "reply_at": "2026-12-04T11:39:56Z",
-   "mails": [
-    {
-     "id": "7e89d63306cb4185",
-     "at": "2026-12-04T11:39:19Z",
-     "from": "degewo.de",
-     "kind": "absage",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-24900": {
    "source": "ibw",
    "company": "degewo",
@@ -6965,7 +6850,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-26T13:37:36Z",
+ "updated": "2026-12-26T13:39:56Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -7030,7 +6915,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-26T13:37:36Z",
+ "last_auto": "2026-12-26T13:39:56Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
