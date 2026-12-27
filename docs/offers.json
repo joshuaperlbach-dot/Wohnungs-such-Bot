@@ -1,112 +1,5 @@
 {
  "offers": {
-  "ibw-24905": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00398-0104-0072",
-   "title": "Wohnung mit Balkon im Hochparterre in Prenzlauer Berg ab sofort neu zu vermieten",
-   "address": "Storkower Straße 18, 10409 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "img/7f3cea9db3ed/01.jpg",
-    "img/7f3cea9db3ed/02.jpg",
-    "img/7f3cea9db3ed/03.jpg",
-    "img/7f3cea9db3ed/04.jpg",
-    "img/7f3cea9db3ed/05.jpg",
-    "img/7f3cea9db3ed/06.jpg",
-    "img/7f3cea9db3ed/07.jpg",
-    "img/7f3cea9db3ed/08.jpg",
-    "img/7f3cea9db3ed/09.jpg",
-    "img/7f3cea9db3ed/10.jpg",
-    "img/7f3cea9db3ed/11.jpg",
-    "img/7f3cea9db3ed/12.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/7f3cea9db3ed/grundriss-01.gif"
-   ],
-   "rooms": 2,
-   "price": 838.34,
-   "cold": 534.34,
-   "size": 57.76,
-   "floor": 0,
-   "levels": 5,
-   "year": 1928,
-   "stars": 4,
-   "why": "57.76 m², ~4.1 km zur Arbeit (Luftlinie), Kiez mittel (82 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, EG, Baujahr 1928",
-   "points": 79,
-   "parts": {
-    "Kosten": [
-     12.9,
-     20
-    ],
-    "Kiez": [
-     10.4,
-     16
-    ],
-    "Lage": [
-     5.2,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     1.8,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.5,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-27T09:01:10Z",
-   "coord": [
-    52.54019013,
-    13.44114096
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-11-27T09:27:42Z",
-   "via": "mail",
-   "photos_kept": true,
-   "reply": "absage",
-   "reply_at": "2026-12-02T17:05:32Z",
-   "photo_tries": 0,
-   "mails": [
-    {
-     "id": "bf859611b1a2bbda",
-     "at": "2026-12-02T17:00:18Z",
-     "from": "gewobag.de",
-     "kind": "absage",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-24906": {
    "source": "ibw",
    "company": "howoge",
@@ -6554,7 +6447,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-27T09:00:11Z",
+ "updated": "2026-12-27T09:02:39Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6619,7 +6512,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-27T09:00:11Z",
+ "last_auto": "2026-12-27T09:02:39Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
