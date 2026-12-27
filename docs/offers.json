@@ -1,94 +1,5 @@
 {
  "offers": {
-  "ibw-24940": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20778-183.html?t=ibw",
-   "title": "1-Zimmer-Wohnung (ohne WBS)",
-   "address": "Genslerstraße 17D, 13055 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/23e3efa98bfb/01.jpg",
-    "img/23e3efa98bfb/02.jpg",
-    "img/23e3efa98bfb/03.webp",
-    "img/23e3efa98bfb/04.webp",
-    "img/23e3efa98bfb/05.webp"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/23e3efa98bfb/grundriss-01.webp"
-   ],
-   "rooms": 1,
-   "price": 763.11,
-   "cold": 600.0,
-   "size": 40.0,
-   "floor": 5,
-   "levels": 6,
-   "year": 2019,
-   "stars": 3,
-   "why": "40 m², ~1.2 km zur Arbeit (Luftlinie), Kiez wenig los (31 Lokale/Läden), Park nah, 2,8 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 5. Etage, Baujahr 2019",
-   "points": 64,
-   "parts": {
-    "Kosten": [
-     19.0,
-     20
-    ],
-    "Kiez": [
-     6.2,
-     16
-    ],
-    "Lage": [
-     8.0,
-     8
-    ],
-    "Zentrum": [
-     3.7,
-     10
-    ],
-    "ÖPNV": [
-     1.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     1.4,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-27T14:34:06Z",
-   "coord": [
-    52.53968866,
-    13.49823341
-   ],
-   "requested": "gesendet",
-   "confirm": "bestaetigt",
-   "requested_at": "2026-11-27T14:35:40Z",
-   "photos_kept": true,
-   "photo_tries": 0
-  },
   "ibw-24953": {
    "source": "ibw",
    "company": "howoge",
@@ -6172,7 +6083,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-27T14:33:01Z",
+ "updated": "2026-12-27T14:35:11Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6237,7 +6148,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-27T14:33:01Z",
+ "last_auto": "2026-12-27T14:35:11Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
