@@ -1,95 +1,5 @@
 {
  "offers": {
-  "ibw-24934": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20262-2.html?t=ibw",
-   "title": "2-Zimmer-Wohnung sucht Nachmieter. Ein Wohnberechtigungsschein ist nicht zwingend erforderlich.",
-   "address": "Hubertusstraße 2, 10365 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/07cee0cc9a58/01.jpg",
-    "img/07cee0cc9a58/02.jpg",
-    "img/07cee0cc9a58/03.webp",
-    "img/07cee0cc9a58/04.webp",
-    "img/07cee0cc9a58/05.webp",
-    "img/07cee0cc9a58/06.webp"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/07cee0cc9a58/grundriss-01.webp"
-   ],
-   "rooms": 2,
-   "price": 588.54,
-   "cold": 393.98,
-   "size": 53.06,
-   "floor": 1,
-   "levels": 6,
-   "year": 1986,
-   "stars": 3,
-   "why": "53.06 m², ~4.2 km zur Arbeit (Luftlinie), Kiez mittel (118 Lokale/Läden), 1,3 km außerhalb S-Bahn-Ring, Aufzug, 1. Etage, Baujahr 1986",
-   "points": 69,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     10.4,
-     16
-    ],
-    "Lage": [
-     5.1,
-     8
-    ],
-    "Zentrum": [
-     7.1,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     5.2,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-11-27T13:57:07Z",
-   "coord": [
-    52.51247266,
-    13.4945088
-   ],
-   "requested": "gesendet",
-   "confirm": "bestaetigt",
-   "requested_at": "2026-11-27T13:57:55Z",
-   "photos_kept": true,
-   "photo_tries": 11
-  },
   "ibw-24940": {
    "source": "ibw",
    "company": "howoge",
@@ -6262,7 +6172,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-27T13:55:43Z",
+ "updated": "2026-12-27T13:57:50Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6327,7 +6237,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-27T13:55:43Z",
+ "last_auto": "2026-12-27T13:57:50Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
