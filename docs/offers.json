@@ -1,101 +1,5 @@
 {
  "offers": {
-  "ibw-24910": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02549-0102-0015",
-   "title": "Vorfristig zum 16.12.2026... Einkommensgrenzen beachten...",
-   "address": "Trelleborger Straße 7, 13189 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "img/d938debffb03/01.jpg",
-    "img/d938debffb03/02.jpg",
-    "img/d938debffb03/03.jpg",
-    "img/d938debffb03/04.jpg"
-   ],
-   "photos_checked": 9,
-   "rooms": 1,
-   "price": 599.0,
-   "cold": 438.14,
-   "size": 37.79,
-   "floor": 1,
-   "levels": 4,
-   "year": 1897,
-   "stars": 3,
-   "why": "37.79 m², ~5.6 km zur Arbeit (Luftlinie), Kiez mittel (146 Lokale/Läden), 0,6 km außerhalb S-Bahn-Ring, 1. Etage, Baujahr 1897",
-   "points": 68,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     11.3,
-     16
-    ],
-    "Lage": [
-     3.3,
-     8
-    ],
-    "Zentrum": [
-     8.7,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     2.1,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     0.8,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-27T10:00:11Z",
-   "coord": [
-    52.55443952,
-    13.41823038
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-11-27T13:41:31Z",
-   "via": "mail",
-   "photos_kept": true,
-   "reply": "absage",
-   "reply_at": "2026-11-30T09:03:08Z",
-   "photo_tries": 0,
-   "mails": [
-    {
-     "id": "d4bfd8fd459b4669",
-     "at": "2026-11-30T08:53:43Z",
-     "from": "gewobag.de",
-     "kind": "absage",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-24934": {
    "source": "ibw",
    "company": "howoge",
@@ -6358,7 +6262,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-27T09:58:52Z",
+ "updated": "2026-12-27T10:01:11Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6423,7 +6327,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-27T09:58:52Z",
+ "last_auto": "2026-12-27T10:01:11Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
