@@ -6246,7 +6246,7 @@
    ]
   }
  },
- "updated": "2026-12-28T12:36:30Z",
+ "updated": "2026-12-28T12:38:45Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6311,7 +6311,7 @@
    "chars": 1915
   }
  ],
- "last_auto": "2026-12-28T12:36:30Z",
+ "last_auto": "2026-12-28T12:38:45Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -6398,6 +6398,99 @@
    "why_not": [
     "2141 € warm",
     "5 Zimmer"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25765": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00324-0101-0017",
+   "title": "3 Zimmer in zentraler Lage",
+   "address": "Pappelallee 86, 10437 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1798461364-J7g0V9RlJo.webp?q=80&w=900&fm=jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00324-0101-0017/gewobag_bd0491bd-d87f-40ff-893f-e5cca95a4acd.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00324-0101-0017/gewobag_6922a75b-0e70-49cb-ae25-a74f139feac8.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00324-0101-0017/gewobag_37ea7e72-8d5e-4315-8e16-098c7461c3f3.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00324-0101-0017/gewobag_f8f9b0da-14b5-452b-aac8-daafad252afb.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00324-0101-0017/gewobag_76c1a5d8-8e8a-45d5-9601-6c63df857295.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00324-0101-0017/gewobag_1dec2519-d354-44cf-836f-7f6dd400b15a.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00324-0101-0017/gewobag_a4f192d1-0ebc-40fd-aca5-47f02c598e2f.jpg"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/1000-00324-0101-0017/gewobag_0693f166-f460-4011-8e2d-26c5a6998bb6.gif"
+   ],
+   "rooms": 3,
+   "price": 1469.58,
+   "cold": 1109.58,
+   "size": 75.9,
+   "floor": 6,
+   "levels": 8,
+   "year": 1999,
+   "stars": 3,
+   "why": "75.9 m², zur Arbeit (Luftlinie) Kreuzberg ~4.1 km, Hohenschönhausen ~5.9 km, Kiez lebendig (440 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Aufzug, 6. Etage, Baujahr 1999",
+   "points": 65,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     16.0,
+     16
+    ],
+    "Lage": [
+     4.3,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     4.0,
+     8
+    ],
+    "Hochhaus": [
+     3.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-28T12:36:05.000000Z",
+   "request_url": null,
+   "coord": [
+    52.54214485,
+    13.41324798
+   ],
+   "dream": 82,
+   "why_not": [
+    "1470 € warm"
    ],
    "dream_checked": true
   },
