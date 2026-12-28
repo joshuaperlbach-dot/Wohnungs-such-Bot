@@ -6165,9 +6165,92 @@
     52.43651093,
     13.45001214
    ]
+  },
+  "ibw-25751": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12888-29.html?t=ibw",
+   "title": "Nachmieter zum 01.02.2027 gesucht",
+   "address": "Hagenower Ring 50, 13059 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/9/b/csm_fd571ed4f84bb6cedffe58cf050e0347_e9e82f3438.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/6/c/csm_0781cacad7fc95ae60f3da1244fc9ce6_73b7a65650.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/a/7/csm_59a03b307c5d14496a5dcc88b75fbf51_1b9ca459c5.webp"
+   ],
+   "rooms": 3,
+   "price": 696.76,
+   "cold": 474.14,
+   "size": 58.17,
+   "floor": 5,
+   "levels": 5,
+   "year": 1986,
+   "stars": 2,
+   "why": "58.17 m², zur Arbeit (Luftlinie) Kreuzberg ~10.1 km, Hohenschönhausen ~3.0 km, Kiez wenig los (20 Lokale/Läden), Park nah, 6,1 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 5. Etage, Baujahr 1986",
+   "points": 53,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     4.4,
+     16
+    ],
+    "Lage": [
+     2.2,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.6,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     0.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-28T08:14:06Z",
+   "coord": [
+    52.57703934,
+    13.50591392
+   ]
   }
  },
- "updated": "2026-12-28T08:15:13Z",
+ "updated": "2026-12-28T08:17:40Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6232,7 +6315,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-28T08:15:13Z",
+ "last_auto": "2026-12-28T08:17:40Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
