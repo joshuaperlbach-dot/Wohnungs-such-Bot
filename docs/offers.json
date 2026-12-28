@@ -6174,18 +6174,99 @@
      "box": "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"
     }
    ]
+  },
+  "ibw-25774": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10236-51.html?t=ibw",
+   "title": "3-Zimmer-Wohnung (ohne WBS)",
+   "address": "Werneuchener Straße 16D, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/295138010378/01.jpg",
+    "img/295138010378/02.webp",
+    "img/295138010378/03.webp",
+    "img/295138010378/04.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/295138010378/grundriss-01.webp"
+   ],
+   "rooms": 3,
+   "price": 675.12,
+   "cold": 466.05,
+   "size": 58.6,
+   "floor": 2,
+   "levels": 6,
+   "year": 1980,
+   "stars": 3,
+   "why": "58.6 m², zur Arbeit (Luftlinie) Kreuzberg ~6.7 km, Hohenschönhausen ~1.3 km, Kiez wenig los (52 Lokale/Läden), Park nah, 2,7 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1980",
+   "points": 68,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     8.4,
+     16
+    ],
+    "Lage": [
+     3.9,
+     8
+    ],
+    "Zentrum": [
+     3.9,
+     10
+    ],
+    "ÖPNV": [
+     2.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.7,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-28T17:16:06Z",
+   "coord": [
+    52.53869991,
+    13.49758791
+   ],
+   "requested": "gesendet",
+   "confirm": "bestaetigt",
+   "requested_at": "2026-12-28T17:17:16Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-28T17:16:21Z",
+ "updated": "2026-12-28T17:18:50Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-23T17:52:02Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 1914
-  },
   {
    "at": "2026-12-23T17:52:02Z",
    "kind": "eingang",
@@ -6239,9 +6320,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 1701
+  },
+  {
+   "at": "2026-12-28T17:17:27Z",
+   "kind": "bestaetigung",
+   "matched": true,
+   "chars": 3650
   }
  ],
- "last_auto": "2026-12-28T17:16:21Z",
+ "last_auto": "2026-12-28T17:18:50Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
