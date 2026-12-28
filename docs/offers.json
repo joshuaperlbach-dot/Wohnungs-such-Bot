@@ -6223,18 +6223,104 @@
     52.53104658,
     13.49905059
    ]
+  },
+  "ibw-25761": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1940-33420-33.html?t=ibw",
+   "title": "2-Zimmer-Wohnung (ohne WBS)",
+   "address": "Landsberger Allee 273, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/daf8ba1c4069/01.jpg",
+    "img/daf8ba1c4069/02.webp",
+    "img/daf8ba1c4069/03.webp",
+    "img/daf8ba1c4069/04.webp",
+    "img/daf8ba1c4069/05.webp",
+    "img/daf8ba1c4069/06.webp",
+    "img/daf8ba1c4069/07.webp",
+    "img/daf8ba1c4069/08.webp",
+    "img/daf8ba1c4069/09.webp",
+    "img/daf8ba1c4069/10.webp",
+    "img/daf8ba1c4069/11.webp",
+    "img/daf8ba1c4069/12.webp"
+   ],
+   "photos_checked": 9,
+   "rooms": 2,
+   "price": 724.69,
+   "cold": 429.91,
+   "size": 52.57,
+   "floor": 5,
+   "levels": 18,
+   "year": 1974,
+   "stars": 3,
+   "why": "52.57 m², zur Arbeit (Luftlinie) Kreuzberg ~6.3 km, Hohenschönhausen ~1.7 km, Kiez wenig los (46 Lokale/Läden), Park nah, 2,4 km außerhalb S-Bahn-Ring, Aufzug, 5. Etage, Baujahr 1974, Hochhaus (18 Etagen)",
+   "points": 57,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     7.9,
+     16
+    ],
+    "Lage": [
+     4.2,
+     8
+    ],
+    "Zentrum": [
+     4.7,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     5.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-28T11:06:05Z",
+   "coord": [
+    52.53521277,
+    13.49508714
+   ],
+   "requested": "gesendet",
+   "confirm": "bestaetigt",
+   "requested_at": "2026-12-28T11:07:50Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-28T11:06:28Z",
+ "updated": "2026-12-28T11:09:29Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-23T09:27:57Z",
-   "kind": "absage",
-   "matched": true,
-   "chars": 2347
-  },
   {
    "at": "2026-12-23T17:36:18Z",
    "kind": "bestaetigung",
@@ -6288,9 +6374,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 1916
+  },
+  {
+   "at": "2026-12-28T11:08:04Z",
+   "kind": "bestaetigung",
+   "matched": true,
+   "chars": 3650
   }
  ],
- "last_auto": "2026-12-28T11:06:28Z",
+ "last_auto": "2026-12-28T11:09:29Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
