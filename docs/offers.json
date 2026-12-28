@@ -6123,22 +6123,16 @@
     52.53869991,
     13.49758791
    ],
-   "requested": "unklar",
-   "confirm": "offen",
+   "requested": "gesendet",
+   "confirm": "bestaetigt",
    "requested_at": "2026-12-28T09:56:00Z",
    "photos_kept": true
   }
  },
- "updated": "2026-12-28T09:57:25Z",
+ "updated": "2026-12-28T09:59:50Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-22T12:29:17Z",
-   "kind": "absage",
-   "matched": true,
-   "chars": 2760
-  },
   {
    "at": "2026-12-23T08:42:02Z",
    "kind": "eingang",
@@ -6192,9 +6186,15 @@
    "kind": "eingang",
    "matched": true,
    "chars": 1908
+  },
+  {
+   "at": "2026-12-28T09:58:25Z",
+   "kind": "bestaetigung",
+   "matched": true,
+   "chars": 3650
   }
  ],
- "last_auto": "2026-12-28T09:57:25Z",
+ "last_auto": "2026-12-28T09:59:50Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
