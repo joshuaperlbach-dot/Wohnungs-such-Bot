@@ -6040,9 +6040,96 @@
     52.57703934,
     13.50591392
    ]
+  },
+  "ibw-25755": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10236-51.html?t=ibw",
+   "title": "3-Zimmer-Wohnung (ohne WBS)",
+   "address": "Werneuchener Straße 16D, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "img/fd350e00755a/01.jpg",
+    "img/fd350e00755a/02.webp",
+    "img/fd350e00755a/03.webp",
+    "img/fd350e00755a/04.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "img/fd350e00755a/grundriss-01.webp"
+   ],
+   "rooms": 3,
+   "price": 675.12,
+   "cold": 466.05,
+   "size": 58.6,
+   "floor": 2,
+   "levels": 6,
+   "year": 1980,
+   "stars": 3,
+   "why": "58.6 m², zur Arbeit (Luftlinie) Kreuzberg ~6.7 km, Hohenschönhausen ~1.3 km, Kiez wenig los (52 Lokale/Läden), Park nah, 2,7 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1980",
+   "points": 68,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     8.4,
+     16
+    ],
+    "Lage": [
+     3.9,
+     8
+    ],
+    "Zentrum": [
+     3.9,
+     10
+    ],
+    "ÖPNV": [
+     2.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     6.7,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-28T09:55:06Z",
+   "coord": [
+    52.53869991,
+    13.49758791
+   ],
+   "requested": "unklar",
+   "confirm": "offen",
+   "requested_at": "2026-12-28T09:56:00Z",
+   "photos_kept": true
   }
  },
- "updated": "2026-12-28T09:55:06Z",
+ "updated": "2026-12-28T09:57:25Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6107,7 +6194,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-28T09:55:06Z",
+ "last_auto": "2026-12-28T09:57:25Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
