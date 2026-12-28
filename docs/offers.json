@@ -4605,93 +4605,6 @@
     }
    ]
   },
-  "ibw-25685": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-60218-0231-0803.html",
-   "title": "Platz für Zwei",
-   "address": "Alfred-Randt-Straße 50, 12559 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_fd47359a-b94d-4b06-85fa-aa64104237ba.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_39792b1e-915e-40f8-9445-f4717577f483.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_85ff0100-3974-4b0d-8e41-bf060644d1ae.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_fd1e6406-1ff8-40e8-ae09-eee5bbab4a1b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_3db7547e-d21b-4331-b468-03e6511c1b2f.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_537d24c3-880e-4489-ae4a-4af8496d6434.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_32ad59d0-7932-441e-b7b3-7a53e1729420.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7685-degewo_f3a31189-60db-497c-8032-132c1c671924.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/1/6/csm_7685-degewo_45b21a69-90b6-4715-8fca-b9cec3995991_f6af75e027.jpg"
-   ],
-   "rooms": 2,
-   "price": 570.95,
-   "cold": 401.39,
-   "size": 50.47,
-   "floor": 8,
-   "levels": 10,
-   "year": 1982,
-   "stars": 2,
-   "why": "50.47 m², zur Arbeit (Luftlinie) Kreuzberg ~14.7 km, Hohenschönhausen ~14.2 km, Kiez wenig los (6 Lokale/Läden), Park nah, 10,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 8. Etage, Baujahr 1982, Hochhaus (10 Etagen)",
-   "points": 49,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     1.5,
-     5
-    ],
-    "Größe": [
-     4.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-21T12:35:04Z",
-   "coord": [
-    52.43927717,
-    13.60415818
-   ]
-  },
   "ibw-25688": {
    "source": "ibw",
    "company": "degewo",
@@ -6333,7 +6246,7 @@
    ]
   }
  },
- "updated": "2026-12-28T12:34:16Z",
+ "updated": "2026-12-28T12:36:30Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6398,7 +6311,7 @@
    "chars": 1915
   }
  ],
- "last_auto": "2026-12-28T12:34:16Z",
+ "last_auto": "2026-12-28T12:36:30Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
