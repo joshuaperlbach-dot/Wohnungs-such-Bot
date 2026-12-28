@@ -6081,9 +6081,93 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-23T17:41:23Z",
    "photos_kept": true
+  },
+  "ibw-25749": {
+   "source": "ibw",
+   "company": "degewo",
+   "url": "https://www.degewo.de/de/properties/W1140-00637-0061-0313.html",
+   "title": "Nachmieter zum 16.01.2027 gesucht!",
+   "address": "Gutschmidtstraße 7, 12359 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7783-degewo_b9d19d36-85b0-479c-9356-c364360c6463.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/d/f/csm_7783-degewo_98f6721e-9565-4aa9-94ec-04fcdbd364b4_8938248416.webp",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7783-degewo_09dea84f-c654-4fee-adc8-f489200333e1.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7783-degewo_10a0444b-209d-4b0a-8d00-a258815dc9bb.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/0/5/csm_7783-degewo_d3e792ee-4529-4d71-b446-f1c64cf1e896_e02237125c.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/c/csm_7783-degewo_f93e9858-8756-4078-9846-b25727fa9d32_93de40b666.jpg"
+   ],
+   "rooms": 2,
+   "price": 584.92,
+   "cold": 392.66,
+   "size": 46.0,
+   "floor": 3,
+   "levels": 5,
+   "year": 1958,
+   "stars": 2,
+   "why": "46 m², zur Arbeit (Luftlinie) Kreuzberg ~7.9 km, Hohenschönhausen ~13.1 km, Kiez wenig los (26 Lokale/Läden), Park nah, 3,6 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 3. Etage, Baujahr 1958",
+   "points": 60,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.5,
+     16
+    ],
+    "Lage": [
+     0.1,
+     8
+    ],
+    "Zentrum": [
+     1.9,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     3.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-28T06:13:03Z",
+   "coord": [
+    52.43651093,
+    13.45001214
+   ]
   }
  },
- "updated": "2026-12-28T06:14:18Z",
+ "updated": "2026-12-28T06:17:04Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6148,7 +6232,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-28T06:14:18Z",
+ "last_auto": "2026-12-28T06:17:04Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
