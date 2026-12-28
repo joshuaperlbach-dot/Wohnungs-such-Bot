@@ -6126,7 +6126,16 @@
    "requested": "gesendet",
    "confirm": "bestaetigt",
    "requested_at": "2026-12-28T09:56:00Z",
-   "photos_kept": true
+   "photos_kept": true,
+   "mails": [
+    {
+     "id": "d4891702735930de",
+     "at": "2026-12-28T09:58:34Z",
+     "from": "easysquare.com",
+     "kind": "eingang",
+     "box": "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"
+    }
+   ]
   },
   "ibw-25756": {
    "source": "ibw",
@@ -6209,16 +6218,10 @@
    ]
   }
  },
- "updated": "2026-12-28T10:09:02Z",
+ "updated": "2026-12-28T10:11:16Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
-  {
-   "at": "2026-12-23T08:42:02Z",
-   "kind": "eingang",
-   "matched": true,
-   "chars": 2768
-  },
   {
    "at": "2026-12-23T08:42:02Z",
    "kind": "eingang",
@@ -6272,9 +6275,15 @@
    "kind": "bestaetigung",
    "matched": true,
    "chars": 3650
+  },
+  {
+   "at": "2026-12-28T10:09:58Z",
+   "kind": "eingang",
+   "matched": true,
+   "chars": 1932
   }
  ],
- "last_auto": "2026-12-28T10:09:02Z",
+ "last_auto": "2026-12-28T10:11:16Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
