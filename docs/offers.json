@@ -6159,7 +6159,7 @@
    ]
   }
  },
- "updated": "2026-12-28T14:42:57Z",
+ "updated": "2026-12-28T14:58:12Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6224,7 +6224,7 @@
    "chars": 1915
   }
  ],
- "last_auto": "2026-12-28T14:42:57Z",
+ "last_auto": "2026-12-28T14:58:12Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -6691,6 +6691,107 @@
    "dream": 68,
    "why_not": [
     "1517 € warm"
+   ],
+   "dream_checked": true
+  },
+  "ibw-25768": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20600-149.html?t=ibw",
+   "title": "2-Zimmer-Wohnung (ohne WBS)",
+   "address": "Gärtnerstraße 12, 13055 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1798469166-3eyL5VOqfx.webp?q=80&w=900&fm=jpg",
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/c/c/csm_86edd6a292d7a36b16a293a00ba989aa_c73d93c986.webp",
+    "https://www.howoge.de/fileadmin/_processed_/6/4/csm_9cfdefbe391b320604d02390fdde921e_2b3e90d721.webp",
+    "https://www.howoge.de/fileadmin/_processed_/9/d/csm_41e1d36332fed7f49033a260cb2bca6b_cba219e6a3.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/8/e/csm_12481576e97d6f228c155b313071a308_24b5ecd8db.webp",
+    "https://www.howoge.de/fileadmin/_processed_/e/e/csm_a780c3f20eb62b4de5a2883a1b2ffeab_237a897cfc.webp",
+    "https://www.howoge.de/fileadmin/_processed_/8/b/csm_b7f7f9830e3ad282d5bf5f4966fc7cb0_4368d1797f.webp",
+    "https://www.howoge.de/fileadmin/_processed_/3/d/csm_c6335348487dd1103916b4c246174c9a_edd09729ad.webp",
+    "https://www.howoge.de/fileadmin/_processed_/0/e/csm_35f1b3a09698643114f3a35d283c0a74_8675bcd44e.webp",
+    "https://www.howoge.de/fileadmin/_processed_/1/1/csm_e34b2ce2861c69d1975574d977315686_080ca36ad5.webp",
+    "https://www.howoge.de/fileadmin/_processed_/8/3/csm_192b7cae7392c10b149907474b9ca67e_bd7fb30f56.webp",
+    "https://www.howoge.de/fileadmin/_processed_/1/0/csm_f8bc35d8864720f93250e1b71c208f4a_babd2bcf9f.webp",
+    "https://www.howoge.de/fileadmin/_processed_/f/2/csm_3cecf80cf099e7ba1b8d5ef075a0fd1b_f870228e15.webp",
+    "https://www.howoge.de/fileadmin/_processed_/8/8/csm_11101febcb97b82f5656dc2bea8c4bda_4399c8bfbf.webp"
+   ],
+   "photos_checked": null,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/a/a/csm_012234e09c0c5928a424e6479664a973_1d57a94e87.webp"
+   ],
+   "rooms": 2,
+   "price": 1110.17,
+   "cold": 900.0,
+   "size": 60.0,
+   "floor": 2,
+   "levels": 6,
+   "year": 2016,
+   "stars": 2,
+   "why": "60 m², zur Arbeit (Luftlinie) Kreuzberg ~7.4 km, Hohenschönhausen ~0.4 km, Kiez wenig los (49 Lokale/Läden), Park nah, 3,5 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 2. Etage, Baujahr 2016",
+   "points": 52,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     8.2,
+     16
+    ],
+    "Lage": [
+     3.2,
+     8
+    ],
+    "Zentrum": [
+     2.2,
+     10
+    ],
+    "ÖPNV": [
+     3.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     5.6,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     7.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-28T14:44:10.000000Z",
+   "request_url": null,
+   "coord": [
+    52.54625371,
+    13.50147361
+   ],
+   "dream": 65,
+   "why_not": [
+    "1110 € warm"
    ],
    "dream_checked": true
   },
