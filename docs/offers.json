@@ -6127,9 +6127,89 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-28T09:56:00Z",
    "photos_kept": true
+  },
+  "ibw-25756": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1901-33015-34.html?t=ibw",
+   "title": "3-Zimmer-Wohnung (ohne WBS)",
+   "address": "Reinhardsbrunner Straße 108, 10365 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/8/a/csm_c048fbf5e133e45158b5132957f3582e_5812056930.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/6/1/csm_516df3b304ddc158e1601c4bffd00a13_10dd1d2df6.webp"
+   ],
+   "photos_checked": 9,
+   "rooms": 3,
+   "price": 897.07,
+   "cold": 586.0,
+   "size": 67.01,
+   "floor": 2,
+   "levels": 3,
+   "year": 1950,
+   "stars": 3,
+   "why": "67.01 m², zur Arbeit (Luftlinie) Kreuzberg ~6.3 km, Hohenschönhausen ~2.1 km, Kiez wenig los (29 Lokale/Läden), Park nah, 2,4 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1950",
+   "points": 57,
+   "parts": {
+    "Kosten": [
+     6.4,
+     20
+    ],
+    "Kiez": [
+     5.9,
+     16
+    ],
+    "Lage": [
+     4.1,
+     8
+    ],
+    "Zentrum": [
+     4.7,
+     10
+    ],
+    "ÖPNV": [
+     1.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     3.2,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     9.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-28T10:00:05Z",
+   "coord": [
+    52.53104658,
+    13.49905059
+   ]
   }
  },
- "updated": "2026-12-28T09:59:50Z",
+ "updated": "2026-12-28T10:02:11Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6194,7 +6274,7 @@
    "chars": 3650
   }
  ],
- "last_auto": "2026-12-28T09:59:50Z",
+ "last_auto": "2026-12-28T10:02:11Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
