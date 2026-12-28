@@ -6168,7 +6168,7 @@
    ]
   }
  },
- "updated": "2026-12-28T15:32:53Z",
+ "updated": "2026-12-28T15:35:40Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6233,11 +6233,96 @@
    "chars": 1735
   }
  ],
- "last_auto": "2026-12-28T15:32:53Z",
+ "last_auto": "2026-12-28T15:35:40Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
  "dream": {
+  "ibw-25771": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00254-0102-0014",
+   "title": "Einkommensgrenzen beachten…",
+   "address": "Greifswalder Straße 148, 10409 Berlin",
+   "bezirk": "Pankow",
+   "images": [
+    "https://www.inberlinwohnen.de/img/images/apartments/1798472044-SxjWk1JlLo.webp?q=80&w=900&fm=jpg"
+   ],
+   "photos_checked": null,
+   "plans": null,
+   "rooms": 4,
+   "price": 1141.86,
+   "cold": 781.86,
+   "size": 86.68,
+   "floor": 1,
+   "levels": 5,
+   "year": 1930,
+   "stars": 3,
+   "why": "86.68 m², zur Arbeit (Luftlinie) Kreuzberg ~4.8 km, Hohenschönhausen ~3.9 km, Kiez mittel (96 Lokale/Läden), Park nah, 0,6 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1930",
+   "points": 68,
+   "parts": {
+    "Kosten": [
+     0.0,
+     20
+    ],
+    "Kiez": [
+     11.1,
+     16
+    ],
+    "Lage": [
+     4.6,
+     8
+    ],
+    "Zentrum": [
+     8.6,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     3.0,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-28T15:34:04.000000Z",
+   "request_url": null,
+   "coord": [
+    52.54521337,
+    13.44337224
+   ],
+   "dream": 85,
+   "why_not": [
+    "1142 € warm",
+    "4 Zimmer"
+   ],
+   "dream_checked": true
+  },
   "ibw-25714": {
    "source": "ibw",
    "company": "degewo",
