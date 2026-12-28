@@ -4402,93 +4402,6 @@
    "photos_kept": true,
    "photos_checked": 9
   },
-  "ibw-25674": {
-   "source": "ibw",
-   "company": "degewo",
-   "url": "https://www.degewo.de/de/properties/W1300-72301-0010-0101.html",
-   "title": "Nur 1/2 Treppe trennt Sie von Ihrem neuen Zuhause",
-   "address": "Stillerzeile 31, 12587 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_b717f469-8881-426d-8423-7ab2870b5886.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_a6150f37-1483-4838-98ba-459d7a4de6c1.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_1a957f80-7e18-4d8e-840a-612fc8cd1390.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_f4b76ec4-73b0-45c0-8286-a51c56232632.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_b10a0da5-27ea-4216-b935-4d8009d710d8.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_8f614d74-b0b6-4ada-b88c-e0ae9a9b2dfc.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7680-degewo_0625e0e1-1afd-4794-ae61-ae91db9443af.jpg"
-   ],
-   "rooms": 2,
-   "price": 698.21,
-   "cold": 469.87,
-   "size": 53.73,
-   "floor": 1,
-   "levels": 3,
-   "year": 1957,
-   "stars": 2,
-   "why": "53.73 m², zur Arbeit (Luftlinie) Kreuzberg ~14.4 km, Hohenschönhausen ~12.9 km, Kiez wenig los (4 Lokale/Läden), Park nah, 10,9 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1957",
-   "points": 56,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     3.2,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     5.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-21T08:29:04Z",
-   "coord": [
-    52.45623837,
-    13.61346168
-   ],
-   "photo_tries": 0,
-   "photos_checked": 9,
-   "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/5/9/csm_7680-degewo_142ff189-f137-4ec2-978b-6273f4f0a966_48ca1716d7.jpg"
-   ]
-  },
   "ibw-25675": {
    "source": "ibw",
    "company": "degewo",
@@ -6250,7 +6163,7 @@
    ]
   }
  },
- "updated": "2026-12-28T08:28:48Z",
+ "updated": "2026-12-28T08:31:01Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6315,7 +6228,7 @@
    "chars": 1908
   }
  ],
- "last_auto": "2026-12-28T08:28:48Z",
+ "last_auto": "2026-12-28T08:31:01Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
