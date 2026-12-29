@@ -1,131 +1,5 @@
 {
  "offers": {
-  "ibw-24956": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10506-158.html?t=ibw",
-   "title": "Willkommen in der Genslerstraße  in 13055 Berlin.",
-   "address": "Genslerstraße 39, 13055 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/374913646c88/01.jpg",
-    "img/374913646c88/02.jpg",
-    "img/374913646c88/03.webp",
-    "img/374913646c88/04.webp",
-    "img/374913646c88/05.webp",
-    "img/374913646c88/06.webp",
-    "img/374913646c88/07.webp",
-    "img/374913646c88/08.webp",
-    "img/374913646c88/09.webp",
-    "img/374913646c88/10.webp",
-    "img/374913646c88/11.webp",
-    "img/374913646c88/12.webp"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/374913646c88/grundriss-01.webp"
-   ],
-   "rooms": 1,
-   "price": 832.5,
-   "cold": 675.0,
-   "size": 45.0,
-   "floor": 4,
-   "levels": 3,
-   "year": 1940,
-   "stars": 3,
-   "why": "45 m², ~1.7 km zur Arbeit (Luftlinie), Kiez wenig los (42 Lokale/Läden), Park nah, 2,5 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1940",
-   "points": 61,
-   "parts": {
-    "Kosten": [
-     13.4,
-     20
-    ],
-    "Kiez": [
-     7.5,
-     16
-    ],
-    "Lage": [
-     8.0,
-     8
-    ],
-    "Zentrum": [
-     4.4,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     2.9,
-     10
-    ],
-    "Zimmer": [
-     2.8,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-11-29T17:25:04Z",
-   "coord": [
-    52.53503291,
-    13.49773734
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-11-30T17:26:39Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 0,
-   "mails": [
-    {
-     "id": "ccb341e65c6c83e0",
-     "at": "2026-11-30T17:15:36Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "c28f664a6d8e6306",
-     "at": "2026-11-30T17:45:56Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "R1dPGtk72VQEHWlEQSmx4rkPosf/rGhEmbJGZBymhxCGagX8tQWyJJn3Apts1/aOUVmc/25jN2C7nanEC0WhgNmsCjQwnGGjL619yoHwVW8NE+1T1ToLa5bWNDMxoNJN4pFVuCNigX+BvY+rA2R/hPYZL/T5y1ul1D4MYhuV9msMtFYktoYskYTaXcqyzFUDEBDmeQlIw+svU/u6XoJynePk7yz+fTLukllZVFUZyFwWLQUbNWHArYNzr8xLiwqNHk/MgzQ1fX6co02ZR1lWAlmU3ZKCT8++vCwEWL+dxhK/G6eybBigmhh9cXIbJF4ZR7KJcjK4BE/OKFMiKgHAyXj6HxjvucAMFxPqRBxBiPe1sMi9gLtMLxyiBwp4m74o1MeOLQ9eGKyhcSwrzEE5cr6khOBmPkpjughUmUqDECv9ndlfV9CI7wBpxpNv8XMg5Sz4M5nEjBU4O4KkvjwVnLUX5hTdca9r4AEs0GUGRlqv1/ayy7Hge1nPM4v55BPlAvypK/oBznEP5KSro3pBvYvTSZaVBrTJVFrCn3vaxEVUI/1i35fJ+p3dp1pCeJxJgTnGPAmhBx+o1YNCt40eThuSQAd/dcmOh86oOKHwgD5SlFvdWlwAvxEKfCvzlfpYcmDmCu40AAhfq8Z8gYTho/l2odoErsG6b7t8FQCttrBeRhuiyuLGqVdwcwylLFxyPUq2RkttJHf4ZH0idmjhpRiYGMXdttgdkwJuJl+9BWBAfLJQDqITPOKHNK6LOD1GWSvDYPMN/t/KjDGB5GhRhj5nyAts0eeJohhpYCfQ9OjuthZl25Nsj6Iy2EZ/+u9iGDsslttpEzIsri7iYleRevvRlHXFO4DAWYXpWYp/xvxABMXYgOLC2MOsZKuG41U4IfaeWp1LM2yzyTohYcR54WXjnHRc3XLMboxZvpQPWGzcjACp4+LPD/CBRUNxmafQqMPgd7pbEN+M6pGuXEduf6LDtjGtlNv+7lGzcOfJhZKXQbUgjvNhi+dzxBcMLLvVjDTFQPXrhzT9XaLXXKENDqia3mE5cF2wAdOiMONPIIXjDRW1yXadzGm8jTnvNOARlUhyzsPxSv7O04d9KB61xCEdhFSW1fEpbcjdvRU7oaWIZdrWteDJAoV3dD0K3ucFnkaH7Dm+0xr8ICP0BbwLMVBxxfQjQD0mjfTxqIy5ROXtw2BGR7RzXgzsp7oHVhjBhkikP/aMzYFb6ejq/+2o+47wFg9DVAJGgFSUKc3Aq8SPMxTig8c/tF4F3DLw0DJtvN4/ZJ4XGS+Q3hFaM/PXXry0nEL4NwYQ2eTcmfmx76cSwBwGN1/QgPQxzu/p3doPepM5lrVK8LFeXpiv20ptj0sIWDDg3GOYvcELTyXmmCgS/vCraHfE/DL8NwvLzPmeKQF76onafZSOXYJuljmiOHHCyqjKIgOVjo3+pJWJDJI2T0HQrWred4NwEYHVC1TiiUn8QqM0gfINn7ddTp7K8zULKUjrIPUJU1DA1WvANNrV5Pe4usI0bWe4XQDozF6jhL21IqbgpyN1x/UIOxTvaKCOIHUp0LdwHF0ceCDLmfd7T6GDZ57+Hw0TIwvkjT/KHZrilgyQhOC3MmtBb35xwdSM62b/DD/NcSpp1JqOPgWYeJFnNJQPpGkEcIxsK/PjG+I110QFT97vIcBPYp7YIuKox093l58U3xuW+0e05UfvdMsJm0AHa4VVpOwctPINpxlWt+QxPKc1/u5lucMdlG1saIXAyH8ppAFI9FrcWW/dHu63R01D2j/Qua4zfZfFG8p6oRgDRNDCdygILcjcT9VcHFpVdC7Z746VV5Ubtw9+PChjidxMP7wbxssOgFvSdOjzHVXnK1YTF5xwNytrd4Bs0K3dG018H/mzVNsxMdSO7DRN5aJI4sluaJ0+hpJmZGVD6GKAWJmuE0ZJumXR15EDmmKbU3EBoUI3YGKbA1GJnQ1WzQJOcc4jrAU5Q0LGPKIsf6sPgZOWoBCkRjyl5LIXAOzRkG2RJPJmeKsO8G58qrLpYZe3Gtvn11B641Wu392412TEoizWp0Nqd0WoDAjmzCoctw6frHqiUm7XDM3ccZnWNRVCSzfEwebbpsdJLCwIPu/+EFXowSohTf2yz9GfXyMgiQI6G9xIGhqtvlrSrXBatIxLQcqmre9FqX/kRfUN43GlJxtZ9BnB4bQy9ofU9sgrD8m6aPmkeP2nq5R3kGtaEjvef0Tj9RxB0afrrn/e11HpcdGquqcAJQFxsucyg1zyTtjKBrQAn3hd0JNBOGxkKEH0JIlR6zTMv+jCjx3X8tgCHWmQz6EDYNMNmptKpB9YO2Z3yC5laL8fR1cgZdNNJUP0ToslUcK4Zu9JdDgrs+dvPft351s8cHJS4uMNut1YrAtUdgYXWYj7mfFvG1wgTf9XAOb996IOA/A8OAOJnQP0qQAIRl8ifXSgbjZvKPutV/seuo7l2hhw8cvouQ6mRIV6VrV+0TqJSH5STsA5ryQo3U81iuBqU4vemBq8F0aJ5cOkcJEO8c/NC4X6/QonWeSzG3pjMsqtx68v5K89TlHrK6j7A9HcE6JRvKbR6+2kEKj23zUSbpNLg6wbBPJMPXMdutPgoCb1uNXi9fucJzOm/rrfQ6bn37na7Z4O0kHBLHCYVW0Pnd3y6jM="
-    },
-    {
-     "id": "6e13e4a0ccb1e876",
-     "at": "2026-12-23T17:41:46Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "a167c51d264c9d5e",
-     "at": "2026-12-23T17:45:57Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-25016": {
    "source": "ibw",
    "company": "howoge",
@@ -6696,7 +6570,7 @@
    ]
   }
  },
- "updated": "2026-12-29T17:23:07Z",
+ "updated": "2026-12-29T17:25:18Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6761,7 +6635,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2026-12-29T17:23:07Z",
+ "last_auto": "2026-12-29T17:25:18Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
