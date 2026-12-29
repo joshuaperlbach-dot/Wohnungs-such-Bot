@@ -6528,9 +6528,92 @@
      "box": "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"
     }
    ]
+  },
+  "ibw-25785": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F5154%2F00011",
+   "title": "Seelenbinderstr. 159, 3.G MI",
+   "address": "Seelenbinderstraße 159, 12555 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_d9a261c9-7318-4537-8033-345ab629e0bc.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5154_AA01_1001_5154.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_7dd55870-d544-432d-a91d-e1e92456f801.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5154_AA02_1001_5154.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_6772463f-6fe1-4666-9bd6-be29cf3c6146.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_d4d5d42f-caa3-42e1-a94e-c60e675295aa.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_85a1a109-b885-4441-9454-502e4c2bc7ff.jpg"
+   ],
+   "photos_checked": 9,
+   "rooms": 2,
+   "price": 778.13,
+   "cold": 639.13,
+   "size": 53.04,
+   "floor": 3,
+   "levels": 5,
+   "year": 1910,
+   "stars": 2,
+   "why": "53.04 m², zur Arbeit (Luftlinie) Kreuzberg ~13.3 km, Hohenschönhausen ~12.3 km, Kiez wenig los (3 Lokale/Läden), Park nah, 9,7 km außerhalb S-Bahn-Ring (weit draußen), 3. Etage, Baujahr 1910",
+   "points": 51,
+   "parts": {
+    "Kosten": [
+     17.7,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     5.2,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-29T09:38:05Z",
+   "coord": [
+    52.45646502,
+    13.59646061
+   ]
   }
  },
- "updated": "2026-12-29T09:38:33Z",
+ "updated": "2026-12-29T09:40:59Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6595,7 +6678,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2026-12-29T09:38:33Z",
+ "last_auto": "2026-12-29T09:40:59Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
