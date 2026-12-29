@@ -6611,9 +6611,87 @@
     52.45646502,
     13.59646061
    ]
+  },
+  "ibw-25786": {
+   "source": "ibw",
+   "company": "gewobag",
+   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-77702-0107-1008",
+   "title": "Moderne Wohnung ohne Balkon mit offener Küche",
+   "address": "Am Eichenquast 52, 12353 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-77702-0107-1008/gewobag_20302f41-a5cc-4b0a-b83e-f2324f2298f2.jpg",
+    "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-77702-0107-1008/gewobag_7bd5071a-1a62-48ae-bb79-e51ce8252cfa.jpg"
+   ],
+   "photos_checked": 9,
+   "rooms": 2,
+   "price": 866.75,
+   "cold": 681.5,
+   "size": 34.09,
+   "floor": 4,
+   "levels": 4,
+   "year": 1976,
+   "stars": 1,
+   "why": "34.09 m², zur Arbeit (Luftlinie) Kreuzberg ~9.8 km, Hohenschönhausen ~15.0 km, Kiez wenig los (2 Lokale/Läden), 5,5 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 4. Etage, Baujahr 1976",
+   "points": 36,
+   "parts": {
+    "Kosten": [
+     10.0,
+     20
+    ],
+    "Kiez": [
+     0.0,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     2.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-29T09:41:05Z",
+   "coord": [
+    52.41875314,
+    13.44739783
+   ]
   }
  },
- "updated": "2026-12-29T09:40:59Z",
+ "updated": "2026-12-29T09:43:33Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6678,7 +6756,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2026-12-29T09:40:59Z",
+ "last_auto": "2026-12-29T09:43:33Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
