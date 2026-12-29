@@ -4614,92 +4614,6 @@
     }
    ]
   },
-  "ibw-25701": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F6135%2F00131",
-   "title": "Bergaustr. 51, 3.G MI",
-   "address": "Bergaustraße 51, 12437 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6135_AA06_1001_6135.jpg.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6135_AA05_1001_6135.jpg.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_0c71c468-762f-4c21-98cb-ef4f0acb543f.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_8c2f4611-2c74-46a1-9a50-2aa03df99508.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_3b420aff-fb12-45df-b622-31a7459a9501.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_c5bfd39d-487d-4de2-9c12-12e4712c204a.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_dd52cdad-5863-43c3-ba64-22b53e98557b.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6135_GE_011_MO_00131_GR01_1001_6135_00131.jpg.jpg"
-   ],
-   "rooms": 2,
-   "price": 425.37,
-   "cold": 293.37,
-   "size": 35.56,
-   "floor": 3,
-   "levels": 4,
-   "year": 1966,
-   "stars": 2,
-   "why": "35.56 m², zur Arbeit (Luftlinie) Kreuzberg ~5.5 km, Hohenschönhausen ~8.7 km, Kiez wenig los (13 Lokale/Läden), Park nah, 1,5 km außerhalb S-Bahn-Ring, 3. Etage, Baujahr 1966",
-   "points": 50,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     2.2,
-     8
-    ],
-    "Zentrum": [
-     6.6,
-     10
-    ],
-    "ÖPNV": [
-     1.8,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     0.2,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     0.0,
-     5
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-12-22T08:55:03Z",
-   "coord": [
-    52.47269276,
-    13.47823454
-   ]
-  },
   "ibw-25702": {
    "source": "ibw",
    "company": "stadtundland",
@@ -6453,7 +6367,21 @@
    "address": "Ribbecker Straße 61, 10315 Berlin",
    "bezirk": "Lichtenberg",
    "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1798534145-V4pgWh6zgZ.webp?q=80&w=900&fm=jpg"
+    "img/b695d234a485/01.jpg",
+    "img/b695d234a485/02.jpg",
+    "img/b695d234a485/03.jpg",
+    "img/b695d234a485/04.jpg",
+    "img/b695d234a485/05.jpg",
+    "img/b695d234a485/06.jpg",
+    "img/b695d234a485/07.jpg",
+    "img/b695d234a485/08.jpg",
+    "img/b695d234a485/09.jpg",
+    "img/b695d234a485/10.jpg",
+    "img/b695d234a485/11.jpg",
+    "img/b695d234a485/12.jpg",
+    "img/b695d234a485/13.jpg",
+    "img/b695d234a485/14.jpg",
+    "img/b695d234a485/15.jpg"
    ],
    "rooms": 2,
    "price": 659.0,
@@ -6520,7 +6448,14 @@
     52.50383341,
     13.50944545
    ],
-   "photo_tries": 1
+   "photo_tries": 0,
+   "requested": "gesendet",
+   "requested_at": "2026-12-29T08:53:58Z",
+   "photos_checked": 9,
+   "plans": [
+    "img/b695d234a485/grundriss-01.jpg"
+   ],
+   "photos_kept": true
   },
   "ibw-25782": {
    "source": "ibw",
@@ -6617,7 +6552,7 @@
    "photos_kept": true
   }
  },
- "updated": "2026-12-29T08:53:07Z",
+ "updated": "2026-12-29T08:56:26Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6682,7 +6617,7 @@
    "chars": 2284
   }
  ],
- "last_auto": "2026-12-29T08:53:07Z",
+ "last_auto": "2026-12-29T08:56:26Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -7434,8 +7369,5 @@
  "fix_leege": 1,
  "mail_texts": 1,
  "fix_leege2": 1,
- "fix_margareten": 1,
- "request_retry": {
-  "ibw-25783": 0
- }
+ "fix_margareten": 1
 }
