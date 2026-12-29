@@ -6261,9 +6261,92 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-28T17:17:16Z",
    "photos_kept": true
+  },
+  "ibw-25779": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20543-207.html?t=ibw",
+   "title": "Schöne 1-Zimmer-Wohnung in Lichtenberg",
+   "address": "Dolgenseestraße 22, 10319 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/a/7/csm_ff9f359e817b5cf660353dfe27681820_67e2de5763.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/2/9/csm_b04b6bf953eb3a35599cdf6b1d488524_447679a1f0.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/f/7/csm_64cd655b78e7589e62ac709f3c154a0b_bc5afcc606.webp"
+   ],
+   "rooms": 1,
+   "price": 428.04,
+   "cold": 284.54,
+   "size": 30.36,
+   "floor": 7,
+   "levels": 18,
+   "year": 1975,
+   "stars": 2,
+   "why": "30.36 m², zur Arbeit (Luftlinie) Kreuzberg ~6.2 km, Hohenschönhausen ~6.3 km, Kiez wenig los (22 Lokale/Läden), Park nah, 2,7 km außerhalb S-Bahn-Ring, Aufzug, 7. Etage, Baujahr 1975, Hochhaus (18 Etagen)",
+   "points": 42,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     4.8,
+     16
+    ],
+    "Lage": [
+     2.4,
+     8
+    ],
+    "Zentrum": [
+     4.0,
+     10
+    ],
+    "ÖPNV": [
+     1.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     0.0,
+     5
+    ],
+    "Größe": [
+     0.0,
+     10
+    ],
+    "Zimmer": [
+     2.8,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-29T07:51:06Z",
+   "coord": [
+    52.49365248,
+    13.50588332
+   ]
   }
  },
- "updated": "2026-12-29T07:51:14Z",
+ "updated": "2026-12-29T07:52:14Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6328,7 +6411,7 @@
    "chars": 3650
   }
  ],
- "last_auto": "2026-12-29T07:51:14Z",
+ "last_auto": "2026-12-29T07:52:14Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
