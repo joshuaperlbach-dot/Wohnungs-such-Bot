@@ -6461,9 +6461,92 @@
     52.56696464,
     13.49356937
    ]
+  },
+  "ibw-25796": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://stadtundland.de/wohnungssuche/1001%2F5134%2F00025",
+   "title": "*neue Mieter gesucht*",
+   "address": "Netzestraße 18, 12051 Berlin",
+   "bezirk": "Neukölln",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_3e8e0e18-7ac8-4961-bd84-6ca4c534b08e.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_85860226-0d27-4f5b-90d6-ac4e22d50e49.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_f3f6b8a0-5452-4ef9-8a2d-baa7be8ce1c0.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_df71c0bf-3475-41c8-97fa-9984c10e9e32.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_a905a1b8-4ad7-45fd-9842-3251edd26e5a.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_6e40624a-8e25-4b09-977d-5dcfafeda34e.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_99c7f7c0-d970-44bc-89cb-85cde402d47c.jpg"
+   ],
+   "photos_checked": 9,
+   "rooms": 2,
+   "price": 664.38,
+   "cold": 476.38,
+   "size": 51.5,
+   "floor": 2,
+   "levels": 5,
+   "year": 1941,
+   "stars": 4,
+   "why": "51.5 m², zur Arbeit (Luftlinie) Kreuzberg ~3.9 km, Hohenschönhausen ~10.4 km, Kiez wenig los (25 Lokale/Läden), Park nah, innerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1941",
+   "points": 74,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.3,
+     16
+    ],
+    "Lage": [
+     3.6,
+     8
+    ],
+    "Zentrum": [
+     10.0,
+     10
+    ],
+    "ÖPNV": [
+     0.4,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     8.0,
+     8
+    ],
+    "Hochhaus": [
+     5.0,
+     5
+    ],
+    "Größe": [
+     4.7,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-30T14:08:05Z",
+   "coord": [
+    52.46983712,
+    13.42169682
+   ]
   }
  },
- "updated": "2026-12-30T14:07:13Z",
+ "updated": "2026-12-30T14:09:50Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6528,7 +6611,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2026-12-30T14:07:13Z",
+ "last_auto": "2026-12-30T14:09:50Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
