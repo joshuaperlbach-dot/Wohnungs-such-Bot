@@ -6438,7 +6438,7 @@
    ]
   }
  },
- "updated": "2026-12-30T17:42:55Z",
+ "updated": "2026-12-30T17:45:07Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6503,7 +6503,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2026-12-30T17:42:55Z",
+ "last_auto": "2026-12-30T17:45:07Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
@@ -6683,101 +6683,6 @@
    "dream": 82,
    "why_not": [
     "1470 € warm"
-   ],
-   "dream_checked": true
-  },
-  "ibw-25744": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14578-225.html?t=ibw",
-   "title": "Ihr neues Wohnglück - ideal für Familien",
-   "address": "Goeckestraße 34B, 13055 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1798047845-k6onBdRaRb.webp?q=80&w=900&fm=jpg",
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/b/d/csm_3001553126a4bc42ae4c45e05d859dcc_bf3942271e.webp",
-    "https://www.howoge.de/fileadmin/_processed_/9/9/csm_2eb806073bbce92da042cef4d62bc7a5_b274cb1297.webp",
-    "https://www.howoge.de/fileadmin/_processed_/e/d/csm_810987b11ea935dedb07fa26651b71d4_296dc4c789.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/7/4/csm_85fb8b39a4be8eaf0adf1adde8af2543_c258ee77ff.webp",
-    "https://www.howoge.de/fileadmin/_processed_/3/8/csm_00203b9df196271f98b804fafb7160bb_589ed879af.webp",
-    "https://www.howoge.de/fileadmin/_processed_/8/8/csm_3051ea6a1f045756d97512979de7bcec_2c0977ea11.webp",
-    "https://www.howoge.de/fileadmin/_processed_/3/c/csm_dec0b8d199e814720a650af14b7ad12b_ed314740a4.webp"
-   ],
-   "photos_checked": null,
-   "plans": [
-    "https://www.howoge.de/fileadmin/_processed_/3/0/csm_5f93b030ac8aee38f1ae80b7c9fcddd1_b6ee67d29c.webp"
-   ],
-   "rooms": 3,
-   "price": 1426.83,
-   "cold": 1110.0,
-   "size": 74.0,
-   "floor": 4,
-   "levels": 5,
-   "year": 2020,
-   "stars": 3,
-   "why": "74 m², zur Arbeit (Luftlinie) Kreuzberg ~6.5 km, Hohenschönhausen ~1.2 km, Kiez wenig los (40 Lokale/Läden), Park nah, 2,6 km außerhalb S-Bahn-Ring, Balkon/Terrasse, Aufzug, 4. Etage, Baujahr 2020",
-   "points": 56,
-   "parts": {
-    "Kosten": [
-     0.0,
-     20
-    ],
-    "Kiez": [
-     7.3,
-     16
-    ],
-    "Lage": [
-     4.0,
-     8
-    ],
-    "Zentrum": [
-     4.2,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     5.6,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     5.0,
-     5
-    ]
-   },
-   "online_since": "2026-12-23T17:44:05.000000Z",
-   "request_url": null,
-   "coord": [
-    52.53941444,
-    13.49438008
-   ],
-   "dream": 70,
-   "why_not": [
-    "1427 € warm"
    ],
    "dream_checked": true
   },
