@@ -6484,9 +6484,92 @@
     52.46378854,
     13.52538536
    ]
+  },
+  "ibw-25794": {
+   "source": "ibw",
+   "company": "howoge",
+   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12474-47.html?t=ibw",
+   "title": "Schöne 3 Zimmerwohnung ",
+   "address": "Barther Straße 82, 13051 Berlin",
+   "bezirk": "Lichtenberg",
+   "images": [
+    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
+    "https://www.howoge.de/fileadmin/_processed_/f/2/csm_ba6a6d5351ef0c247dec061430968f7a_73c2236516.webp",
+    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
+    "https://www.howoge.de/fileadmin/_processed_/9/7/csm_642bafde0b228f62e0cc829e28f8b922_6b3ebac62b.webp"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://www.howoge.de/fileadmin/_processed_/8/a/csm_2d9a1a6c6a086fdbae3ae2471a114062_16483c25b8.webp"
+   ],
+   "rooms": 3,
+   "price": 711.35,
+   "cold": 476.03,
+   "size": 70.71,
+   "floor": 6,
+   "levels": 11,
+   "year": 1985,
+   "stars": 2,
+   "why": "70.71 m², zur Arbeit (Luftlinie) Kreuzberg ~8.7 km, Hohenschönhausen ~1.9 km, Kiez wenig los (23 Lokale/Läden), Park nah, 4,7 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, Aufzug, 6. Etage, Baujahr 1985, Hochhaus (11 Etagen)",
+   "points": 59,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     5.0,
+     16
+    ],
+    "Lage": [
+     2.7,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.2,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     0.8,
+     8
+    ],
+    "Hochhaus": [
+     1.5,
+     5
+    ],
+    "Größe": [
+     10.0,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     5.0,
+     5
+    ]
+   },
+   "online_since": "2026-12-30T10:50:05Z",
+   "coord": [
+    52.56696464,
+    13.49356937
+   ]
   }
  },
- "updated": "2026-12-30T10:50:01Z",
+ "updated": "2026-12-30T10:52:24Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6551,7 +6634,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2026-12-30T10:50:01Z",
+ "last_auto": "2026-12-30T10:52:24Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
