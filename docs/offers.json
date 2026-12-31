@@ -1,107 +1,5 @@
 {
  "offers": {
-  "ibw-25101": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1950-33549-177.html?t=ibw",
-   "title": "Wohnung in Berlin",
-   "address": "Vulkanstraße 51, 10367 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/89ebbe50b522/01.jpg",
-    "img/89ebbe50b522/02.jpg",
-    "img/89ebbe50b522/03.webp",
-    "img/89ebbe50b522/04.webp",
-    "img/89ebbe50b522/05.webp"
-   ],
-   "photos_checked": 9,
-   "rooms": 3,
-   "price": 699.25,
-   "cold": 456.63,
-   "size": 67.83,
-   "floor": 4,
-   "levels": 6,
-   "year": 1985,
-   "stars": 4,
-   "why": "67.83 m², ~3.1 km zur Arbeit (Luftlinie), Kiez wenig los (51 Lokale/Läden), Park nah, 1,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1985",
-   "points": 75,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     8.3,
-     16
-    ],
-    "Lage": [
-     6.6,
-     8
-    ],
-    "Zentrum": [
-     7.4,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     9.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-01T15:18:06Z",
-   "coord": [
-    52.52412938,
-    13.48492352
-   ],
-   "requested": "gesendet",
-   "confirm": "bestaetigt",
-   "requested_at": "2026-12-01T15:19:40Z",
-   "photos_kept": true,
-   "photo_tries": 11,
-   "mails": [
-    {
-     "id": "cb081a75aa4617fa",
-     "at": "2026-12-01T15:20:19Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "3c326ca4a9863903",
-     "at": "2026-12-01T15:30:37Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-25133": {
    "source": "ibw",
    "company": "gewobag",
@@ -6455,7 +6353,7 @@
    ]
   }
  },
- "updated": "2026-12-31T15:16:41Z",
+ "updated": "2026-12-31T15:19:01Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6520,7 +6418,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2026-12-31T15:16:41Z",
+ "last_auto": "2026-12-31T15:19:01Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
