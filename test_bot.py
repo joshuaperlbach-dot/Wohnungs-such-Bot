@@ -1,5 +1,7 @@
 import json
 import os
+
+os.environ.setdefault("SUL_SOURCE", "0")  # Tests ohne echte Stadt-und-Land-Abfrage
 import re
 import tempfile
 from pathlib import Path
@@ -1605,6 +1607,27 @@ def test_unclear_wohnungshelden_request_asks_to_do_it_by_hand():
     text = ibw_bot.describe(l, "★★★★", "", ("unklar", "abgeschickt, keine Bestätigung erkannt"))
     assert text.startswith("BITTE SELBST ANFRAGEN")
     assert not ibw_bot.describe(dict(l, company="howoge"), "★★★★", "", ("unklar", "x")).startswith("BITTE")
+
+
+def test_stadtundland_source():
+    import ibw_bot
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 31, 12, tzinfo=timezone.utc)
+    item = {"headline": "Suhler Straße 42, 1.G RE", "address": {"postal_code": "12629", "street": "Suhler Straße",
+            "house_number": "42", "precinct": "Kienberg-Viertel"},
+            "details": {"immoNumber": "1050/8119/00207", "livingSpace": "56.29", "rooms": "3.00"},
+            "costs": {"coldRent": "413,17", "totalRent": "607,17"}, "image": {"filename": "wohnungshelden/x.png"}}
+    l = ibw_bot.sul_listing(item, {"Kienberg-Viertel": "Hellersdorf"}, now)
+    assert l["id"] == "sul:1050/8119/00207" and l["url"].endswith("1050%2F8119%2F00207")
+    assert (l["rooms"], l["size"], l["price"], l["cold"], l["floor"]) == (3, 56.29, 607.17, 413.17, 1), l
+    assert l["bezirk"] == "Marzahn-Hellersdorf" and l["district"] is False and not ibw_bot.matches(l)
+    page = [{"data": [item, dict(item, details={"immoNumber": "1001/0379/00025", "livingSpace": "57", "rooms": "2"})],
+             "count": 2}]
+    resp = lambda d: mock.Mock(json=lambda: d, content=b"[]")
+    with mock.patch("wbm_bot.HTTP.post", side_effect=[resp(page[0])]), mock.patch("wbm_bot.HTTP.get", return_value=resp([])), \
+            mock.patch("rating.geocode", return_value=None), mock.patch("ibw_bot.time.sleep"):
+        got = ibw_bot.fetch_sul({"x"}, ["https://stadtundland.de/wohnungssuche/1001%2F0379%2F00025"], now)
+    assert [g["id"] for g in got] == ["sul:1050/8119/00207"]  # das zweite kommt schon über inberlinwohnen
 
 
 def test_dream_tab():
