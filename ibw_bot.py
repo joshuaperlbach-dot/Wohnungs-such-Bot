@@ -15,7 +15,7 @@ import sys
 import time
 from datetime import datetime
 from pathlib import Path
-from urllib.parse import parse_qs, urljoin, urlsplit
+from urllib.parse import parse_qs, quote, unquote, urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -131,6 +131,86 @@ def parse_item(item, text):
         "image": f"https://www.inberlinwohnen.de/img/{item['imagePath']}?q=80&w=900&fm=jpg"
                  if item.get("imagePath") else None,
     }
+
+
+# ---- Stadt und Land direkt (31.12.2026): die Tochter WoGeHe (Objektnummern 1050/...) steht nicht auf
+# inberlinwohnen. Die Wohnungssuche von stadtundland.de liest ihre Angebote aus dieser Schnittstelle.
+SUL_API = "https://d2396ha8oiavw0.cloudfront.net/sul-main/"
+SUL_PAGE = "https://www.stadtundland.de/wohnungssuche/"
+# Ortsteile der Schnittstelle -> Bezirk (wie auf inberlinwohnen)
+SUL_BEZIRK = {"hellersdorf": "Marzahn-Hellersdorf", "marzahn": "Marzahn-Hellersdorf", "köpenick": "Treptow-Köpenick",
+              "treptow": "Treptow-Köpenick", "neukölln": "Neukölln", "tempelhof": "Tempelhof-Schöneberg",
+              "schöneberg": "Tempelhof-Schöneberg", "spandau": "Spandau", "reinickendorf": "Reinickendorf",
+              "lichtenberg": "Lichtenberg", "mitte": "Mitte", "pankow": "Pankow", "friedrichshain": "Friedrichshain-Kreuzberg",
+              "kreuzberg": "Friedrichshain-Kreuzberg", "charlottenburg": "Charlottenburg-Wilmersdorf",
+              "wilmersdorf": "Charlottenburg-Wilmersdorf", "steglitz": "Steglitz-Zehlendorf", "zehlendorf": "Steglitz-Zehlendorf"}
+
+
+def dotnum(v):
+    """'56.29' / '3.00' (Punkt als Komma) -> Zahl."""
+    try:
+        return float(str(v).strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def sul_listing(item, precincts, now):
+    addr, det, costs = item.get("address") or {}, item.get("details") or {}, item.get("costs") or {}
+    immo = det.get("immoNumber") or ""
+    district = precincts.get(addr.get("precinct") or "", "")
+    bezirk = SUL_BEZIRK.get(district.lower(), "")
+    rooms = dotnum(det.get("rooms"))
+    floor = re.search(r",\s*(\d+)\.\s*G\b", item.get("headline") or "")
+    img = (item.get("image") or {}).get("filename")
+    return {
+        "id": f"sul:{immo}", "url": SUL_PAGE + quote(immo, safe=""), "title": item.get("headline") or "",
+        "company": "stadtundland", "rooms": int(rooms) if rooms is not None and rooms.is_integer() else rooms,
+        "size": dotnum(det.get("livingSpace")), "cold": num(costs.get("coldRent")),
+        "price": num(costs.get("totalRent") or costs.get("warmRent")), "wbs": None,
+        "floor": int(floor.group(1)) if floor else (0 if re.search(r"\bEG\b", item.get("headline") or "") else None),
+        "levels": None, "year": None, "coord": None,
+        "bezirk": bezirk, "plz": str(addr.get("postal_code") or ""),
+        "address": f"{addr.get('street', '')} {addr.get('house_number', '')}".strip(),
+        "district": district_ok(bezirk) if bezirk else None,
+        "text": f"{item.get('headline', '')} {addr.get('precinct', '')}",
+        "online_since": offers.iso(now),
+        "image": f"{SUL_API.split('/sul-main')[0]}/{img}" if img else None,
+    }
+
+
+def fetch_sul(seen, known_urls, now):
+    """Neue Angebote der Stadt-und-Land-Suche, die nicht schon über inberlinwohnen kommen."""
+    try:
+        raw = wbm_bot.HTTP.get(SUL_API + "districts", timeout=20).content.decode("utf-8")
+        precincts = {sub: d["district"] for d in json.loads(raw) for sub in d.get("subdistrict") or []}
+    except Exception:
+        precincts = {}
+    out, offset = [], 0
+    for _ in range(10):  # 10 Angebote pro Abruf
+        try:
+            r = wbm_bot.HTTP.post(SUL_API + "immoSearch", data=json.dumps({"offset": offset, "cat": "wohnung"}),
+                                  headers={"Content-Type": "text/plain;charset=UTF-8"}, timeout=20)
+            d = r.json()
+        except Exception as e:
+            print(f"[Stadt und Land] Suche nicht lesbar ({type(e).__name__})")
+            break
+        items = d.get("data") or []
+        for item in items:
+            l = sul_listing(item, precincts, now)
+            immo = unquote(l["url"].rsplit("/", 1)[-1])
+            if l["id"] in seen or any(immo in unquote(u) for u in known_urls):
+                continue
+            if l["address"] and l["plz"]:
+                try:
+                    l["coord"] = rating.geocode(f"{l['address']}, {l['plz']} Berlin")
+                    time.sleep(1.1)
+                except Exception:
+                    pass
+            out.append(l)
+        offset += len(items)
+        if not items or offset >= int(d.get("count") or 0):
+            break
+    return out
 
 
 def title_says_wbs(title):
@@ -559,6 +639,13 @@ def main():
             return
     elif wbm_bot.outage_over(stats, key="alert_day_ibw"):
         wbm_bot.STATS_FILE.write_text(json.dumps(stats, indent=1, ensure_ascii=False))
+    # Stadt und Land direkt dazu (nur, was inberlinwohnen nicht schon hat)
+    if not first_run and os.environ.get("SUL_SOURCE", "1") == "1":
+        known = [l["url"] for l in new] + [o.get("url") or "" for o in store["offers"].values()]
+        try:
+            new += fetch_sul(seen, known, now)
+        except Exception as e:  # zweite Quelle darf den Lauf nie stoppen
+            print(f"[Stadt und Land] übersprungen ({type(e).__name__})")
 
     # Scharf mit demselben Schalter wie der WBM-Bot (WBM_SEND=1), sonst Trockenlauf.
     # Die HOWOGE verlangt ein Haushaltsnettoeinkommen von mindestens dem Dreifachen der
@@ -592,7 +679,7 @@ def main():
             sends += 1
             # Schon VOR dem Senden merken und speichern: nie doppelt anfragen, auch nach Absturz
             seen.add(l["id"])
-            SEEN_FILE.write_text(json.dumps(sorted(seen)))
+            SEEN_FILE.write_text(json.dumps(sorted(seen, key=str)))
             request = SENDERS[l["company"]](l, person, send)
         if recent or request:  # in die Handy-Ansicht kommt jeder Treffer, egal wie viele Sterne
             entry = app_offer(l, r)
@@ -629,7 +716,7 @@ def main():
             wbm_bot.notify(text)  # "BITTE SELBST ANFRAGEN" normal, nicht dringend (Wunsch 22.12.2026)
 
     seen |= {l["id"] for l in new}
-    SEEN_FILE.write_text(json.dumps(sorted(seen)))
+    SEEN_FILE.write_text(json.dumps(sorted(seen, key=str)))
     print(f"[inberlinwohnen] {len(new)} Angebote geprüft, {len(hits)} Treffer gemeldet.")
 
 
