@@ -19,6 +19,9 @@ def on_response(r):
         except Exception:
             body = ""
         seen.append((r.request.method, r.status, r.url, ct, body))
+        if r.request.method == "POST":
+            print("POST-Daten:", r.url, (r.request.post_data or "")[:500], "| Kopf:",
+                  {k: v for k, v in r.request.headers.items() if k.lower() in ("content-type", "x-api-key", "authorization", "origin")})
 
 
 page = browser.new_page()
@@ -38,4 +41,10 @@ for m, s, u, ct, body in seen:
             print("   Schlüssel:", list(d)[:20] if isinstance(d, dict) else f"Liste mit {len(d)}")
         except Exception:
             pass
-        print("   ", body[:700].replace("\n", " "))
+        print("   ", body[:300].replace("\n", " "))
+        try:
+            d = json.loads(body)
+            if isinstance(d, dict) and "data" in d:
+                print("   Anzahl:", d.get("count"), "| Bezirke/PLZ:", sorted({(x["address"]["postal_code"], x["address"].get("precinct")) for x in d["data"]}))
+        except Exception:
+            pass
