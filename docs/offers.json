@@ -1,116 +1,5 @@
 {
  "offers": {
-  "ibw-25076": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01602-2103-0765",
-   "title": "3-Zimmer-Wohnung mit Balkon - Selbstrenovierer gesucht",
-   "address": "Heilmannring 10B, 13627 Berlin",
-   "bezirk": "Charlottenburg-Wilmersdorf",
-   "images": [
-    "img/a72e2579de2c/01.jpg",
-    "img/a72e2579de2c/02.jpg",
-    "img/a72e2579de2c/03.jpg",
-    "img/a72e2579de2c/04.jpg",
-    "img/a72e2579de2c/05.jpg",
-    "img/a72e2579de2c/06.jpg",
-    "img/a72e2579de2c/07.jpg",
-    "img/a72e2579de2c/08.jpg",
-    "img/a72e2579de2c/09.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/a72e2579de2c/grundriss-01.gif"
-   ],
-   "rooms": 3,
-   "price": 783.29,
-   "cold": 587.29,
-   "size": 74.36,
-   "floor": 2,
-   "levels": 4,
-   "year": 1958,
-   "stars": 3,
-   "why": "74.36 m², ~14.2 km zur Arbeit (Luftlinie), Kiez wenig los (8 Lokale/Läden), Park nah, 1,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1958",
-   "points": 66,
-   "parts": {
-    "Kosten": [
-     17.3,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     7.4,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     3.2,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-01T12:59:04Z",
-   "coord": [
-    52.53935378,
-    13.29003719
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-12-01T14:03:40Z",
-   "via": "mail",
-   "photos_kept": true,
-   "reply": "absage",
-   "reply_at": "2026-12-02T09:36:56Z",
-   "photo_tries": 0,
-   "mails": [
-    {
-     "id": "a08371c0dbbe89bc",
-     "at": "2026-12-01T13:58:41Z",
-     "from": "gewobag.de",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "97cb363de4ffb5cf",
-     "at": "2026-12-02T09:35:26Z",
-     "from": "gewobag.de",
-     "kind": "absage",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-25101": {
    "source": "ibw",
    "company": "howoge",
@@ -6566,7 +6455,7 @@
    ]
   }
  },
- "updated": "2026-12-31T12:58:05Z",
+ "updated": "2026-12-31T13:00:08Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6631,7 +6520,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2026-12-31T12:58:05Z",
+ "last_auto": "2026-12-31T13:00:08Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
