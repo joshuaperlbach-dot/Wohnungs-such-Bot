@@ -6436,9 +6436,247 @@
     52.46983712,
     13.42169682
    ]
+  },
+  "ibw-sul:1001/5128/00145": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://www.stadtundland.de/wohnungssuche/1001%2F5128%2F00145",
+   "title": "2 Zimmer Wohnung in Niederschöneweide",
+   "address": "Bruno-Bürgel-Weg 33, 12439 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5106_5106_b-b-weg_23-37_visualisierung.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_8b232190-8a96-4447-a5ec-3f515451470d.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_8ad27aea-2976-46a9-b447-ff9cbb405fb9.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_ef51356a-53b1-4302-a7c2-9e262c497eec.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5128_GE_06_MO_00145_GK01_1001_5128_00145.jpg.jpg"
+   ],
+   "photos_checked": 9,
+   "rooms": 2,
+   "price": 838.36,
+   "cold": 705.36,
+   "size": 45.1,
+   "stars": 1,
+   "why": "45.1 m², zur Arbeit (Luftlinie) Kreuzberg ~10.0 km, Hohenschönhausen ~11.1 km, Kiez wenig los (9 Lokale/Läden), 5,9 km außerhalb S-Bahn-Ring (weit draußen)",
+   "points": 35,
+   "parts": {
+    "Kosten": [
+     12.9,
+     20
+    ],
+    "Kiez": [
+     1.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     4.0,
+     8
+    ],
+    "Hochhaus": [
+     2.5,
+     5
+    ],
+    "Größe": [
+     2.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-31T07:37:14Z",
+   "coord": [
+    52.4528975,
+    13.5364541
+   ]
+  },
+  "ibw-sul:1001/5239/00119": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://www.stadtundland.de/wohnungssuche/1001%2F5239%2F00119",
+   "title": "2-Zimmer mit Balkon in Altglienicke",
+   "address": "Hassoweg 29, 12524 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_mit_Dusche_Fotos_2-Zimmer_5239-5_1OGMI_Hassoweg_15_1_G_mitte_WZ_und_Kueche.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_mit_Dusche_Fotos_2-Zimmer_5239-5_1OGMI_Hassoweg_15_1_G_mitte_SZ_mit_Fenster.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_mit_Dusche_Fotos_2-Zimmer_5239-5_1OGMI_Hassoweg_15_1_G_mitte_Dusche.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_mit_Dusche_Fotos_2-Zimmer_5239-5_1OGMI_Hassoweg_15_1_G_mitte_Balkon_Blick_zum_WZ.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_Hassoweg_Aussenansicht_Hassoweg_Aussen_grosse_Haeuser_Blick_zum_Spielplatz.jpg.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_GE_008_MO_00119_GR01_1001_5239_00119.jpg.jpg"
+   ],
+   "rooms": 2,
+   "price": 946.6,
+   "cold": 792.6,
+   "size": 52.84,
+   "stars": 1,
+   "why": "52.84 m², zur Arbeit (Luftlinie) Kreuzberg ~13.4 km, Hohenschönhausen ~15.8 km, Kiez wenig los (0 Lokale/Läden), Park nah, 9,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse",
+   "points": 31,
+   "parts": {
+    "Kosten": [
+     0.4,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     0.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     4.0,
+     8
+    ],
+    "Hochhaus": [
+     2.5,
+     5
+    ],
+    "Größe": [
+     5.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-31T07:37:14Z",
+   "coord": [
+    52.4098149,
+    13.5389396
+   ]
+  },
+  "ibw-sul:1050/6617/00005": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://www.stadtundland.de/wohnungssuche/1050%2F6617%2F00005",
+   "title": "Küche und Bad mit Fenster - Am Falkenberg 68, 1.G MI",
+   "address": "Am Falkenberg 68, 12524 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_67bd9ce5-d556-4140-94ac-ca70b95305ba.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_ae26d92c-5eec-4b96-a71e-c2b29b3110f2.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_deeb1631-a447-4961-ad38-080318e4faf8.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_c92e4c82-d624-4dff-a7bc-96e6a5f222ef.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_ff5708cc-0a77-49af-be45-e0de6683e4c8.jpg"
+   ],
+   "photos_checked": 9,
+   "rooms": 2,
+   "price": 490.7,
+   "cold": 355.7,
+   "size": 47.3,
+   "floor": 1,
+   "stars": 2,
+   "why": "47.3 m², zur Arbeit (Luftlinie) Kreuzberg ~13.2 km, Hohenschönhausen ~15.0 km, Kiez wenig los (5 Lokale/Läden), Park nah, 8,8 km außerhalb S-Bahn-Ring (weit draußen), 1. Etage",
+   "points": 47,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     4.0,
+     8
+    ],
+    "Hochhaus": [
+     2.5,
+     5
+    ],
+    "Größe": [
+     3.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-31T07:37:14Z",
+   "coord": [
+    52.4181413,
+    13.550071
+   ]
   }
  },
- "updated": "2026-12-31T07:36:14Z",
+ "updated": "2026-12-31T07:39:22Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6503,7 +6741,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2026-12-31T07:36:14Z",
+ "last_auto": "2026-12-31T07:39:22Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
