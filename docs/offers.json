@@ -1,110 +1,5 @@
 {
  "offers": {
-  "ibw-25163": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-13440-2.html?t=ibw",
-   "title": "Wohnen am Rand von Berlin",
-   "address": "Seehausener Straße 2, 13057 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/dc101bdfaf38/01.jpg",
-    "img/dc101bdfaf38/02.jpg",
-    "img/dc101bdfaf38/03.webp",
-    "img/dc101bdfaf38/04.webp",
-    "img/dc101bdfaf38/05.webp"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/dc101bdfaf38/grundriss-01.webp"
-   ],
-   "rooms": 3,
-   "price": 716.29,
-   "cold": 477.05,
-   "size": 69.5,
-   "floor": 1,
-   "levels": 5,
-   "year": 1989,
-   "stars": 2,
-   "why": "69.5 m², ~2.3 km zur Arbeit (Luftlinie), Kiez wenig los (14 Lokale/Läden), Park nah, 6,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1989",
-   "points": 65,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     7.6,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.2,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     9.9,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-02T14:20:07Z",
-   "coord": [
-    52.56303986,
-    13.52574425
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-12-02T16:23:16Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 11,
-   "mails": [
-    {
-     "id": "b3afd221c3144a68",
-     "at": "2026-12-02T16:12:54Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "78f4b4087cfcdbd2",
-     "at": "2026-12-02T16:15:59Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-25194": {
    "source": "ibw",
    "company": "gewobag",
@@ -6033,7 +5928,7 @@
    ]
   }
  },
- "updated": "2027-01-01T14:19:58Z",
+ "updated": "2027-01-01T14:22:14Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6098,7 +5993,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-01T14:19:58Z",
+ "last_auto": "2027-01-01T14:22:14Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
