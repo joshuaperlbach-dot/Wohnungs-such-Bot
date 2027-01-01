@@ -1,109 +1,5 @@
 {
  "offers": {
-  "ibw-25137": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12703-27.html?t=ibw",
-   "title": "3- Zimmerwohnung ohne WBS ",
-   "address": "Egon-Erwin-Kisch-Straße 91, 13059 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/7d1fbc173569/01.jpg",
-    "img/7d1fbc173569/02.jpg",
-    "img/7d1fbc173569/03.webp",
-    "img/7d1fbc173569/04.webp"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/7d1fbc173569/grundriss-01.webp"
-   ],
-   "rooms": 3,
-   "price": 670.41,
-   "cold": 459.6,
-   "size": 57.79,
-   "floor": 4,
-   "levels": 5,
-   "year": 1987,
-   "stars": 2,
-   "why": "57.79 m², ~2.2 km zur Arbeit (Luftlinie), Kiez wenig los (34 Lokale/Läden), Park nah, 5,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 4. Etage, Baujahr 1987",
-   "points": 63,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     6.6,
-     16
-    ],
-    "Lage": [
-     7.7,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.5,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-02T10:30:05Z",
-   "coord": [
-    52.5687428,
-    13.5119092
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-12-02T16:34:12Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 11,
-   "mails": [
-    {
-     "id": "6abee47a0cb1f4b5",
-     "at": "2026-12-02T16:23:25Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "72c3b688689772b6",
-     "at": "2026-12-02T17:00:46Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-25144": {
    "source": "ibw",
    "company": "gewobag",
@@ -6243,7 +6139,7 @@
    ]
   }
  },
- "updated": "2027-01-01T10:27:52Z",
+ "updated": "2027-01-01T10:30:09Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6308,7 +6204,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-01T10:27:52Z",
+ "last_auto": "2027-01-01T10:30:09Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
