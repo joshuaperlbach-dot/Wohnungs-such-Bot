@@ -5,5 +5,6 @@
  "unclear": 0,
  "summary_day": "2027-01-01",
  "mail_checked_at": "2027-01-02T13:46:52Z",
- "alert_day_mail": "2027-01-02"
+ "alert_day_mail": "2027-01-02",
+ "alert_day_ibw_since": "2027-01-02T13:54:12Z"
 }
