@@ -1585,7 +1585,7 @@
     "img/1cf3533e6cd4/04.jpg",
     "img/1cf3533e6cd4/05.jpg"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "img/1cf3533e6cd4/grundriss-01.jpg"
    ],
@@ -1657,7 +1657,7 @@
    "requested": "unklar",
    "requested_at": "2026-12-09T15:09:20Z",
    "photos_kept": true,
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25472": {
    "source": "ibw",
@@ -1863,7 +1863,7 @@
    "requested": "unklar",
    "requested_at": "2026-12-10T13:43:16Z",
    "photos_kept": true,
-   "photo_tries": 8
+   "photo_tries": 9
   },
   "ibw-25498": {
    "source": "ibw",
@@ -1943,7 +1943,7 @@
     13.3950192
    ],
    "photo_tries": 0,
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "img/6d5f9e70fc19/grundriss-01.jpg"
    ],
@@ -2067,7 +2067,8 @@
    ],
    "requested": "unklar",
    "requested_at": "2026-12-10T15:47:57Z",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 1
   },
   "ibw-25505": {
    "source": "ibw",
@@ -2156,7 +2157,8 @@
    ],
    "requested": "unklar",
    "requested_at": "2026-12-10T16:06:34Z",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 1
   },
   "ibw-25506": {
    "source": "ibw",
@@ -5927,7 +5929,7 @@
    ]
   }
  },
- "updated": "2027-01-02T03:55:27Z",
+ "updated": "2027-01-02T03:57:50Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5992,7 +5994,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T03:55:27Z",
+ "last_auto": "2027-01-02T03:57:50Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
