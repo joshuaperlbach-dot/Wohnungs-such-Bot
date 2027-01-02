@@ -487,6 +487,14 @@ def main():
                 o.setdefault("reply_at", "2026-12-11T12:00:00Z")
         store["fix_leege"] = 1
         offers.save(store, now)
+    if store.get("fix_wern_fotos") != 1:
+        # 2.1.2027: bei der Werneuchener Str. 16D waren Panorama, Karte und Provisions-Werbung mitgesichert
+        for key in ("ibw-25755", "ibw-25774"):
+            o = store["offers"].get(key)
+            if o:
+                o["images"] = [u for u in o.get("images") or [] if u.endswith("/02.webp")] or o.get("images")
+        store["fix_wern_fotos"] = 1
+        offers.save(store, now)
     if store.get("fix_margareten") != 1:
         # 17.12.2026: HOWOGE-Anfrage kam an (Bestätigungslink und Eingang per Mail), der Bot meldete "fehler"
         for o in store["offers"].values():
