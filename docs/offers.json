@@ -79,8 +79,8 @@
     52.55683602,
     13.41375873
    ],
-   "photo_tries": 9,
-   "photos_checked": 9,
+   "photo_tries": 10,
+   "photos_checked": 10,
    "plans": [
     "img/f83f524ffd44/grundriss-01.gif"
    ],
@@ -185,8 +185,8 @@
     52.53220139,
     13.43761874
    ],
-   "photo_tries": 9,
-   "photos_checked": 9,
+   "photo_tries": 10,
+   "photos_checked": 10,
    "plans": [
     "img/737af7c56d25/grundriss-01.gif"
    ],
@@ -331,7 +331,7 @@
     "img/0f23fd421dc0/05.webp",
     "img/0f23fd421dc0/06.webp"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "img/0f23fd421dc0/grundriss-01.webp"
    ],
@@ -404,7 +404,7 @@
    "confirm": "bestaetigt",
    "requested_at": "2026-12-03T17:43:35Z",
    "photos_kept": true,
-   "photo_tries": 9,
+   "photo_tries": 10,
    "mails": [
     {
      "id": "2167842643831dd5",
@@ -501,8 +501,8 @@
     52.54319632,
     13.4353993
    ],
-   "photo_tries": 9,
-   "photos_checked": 9,
+   "photo_tries": 10,
+   "photos_checked": 10,
    "plans": [
     "img/a15e4fa3a412/grundriss-01.gif"
    ],
@@ -619,7 +619,7 @@
    "requested_at": "2026-12-07T11:46:34Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 8,
+   "photo_tries": 9,
    "reply": "absage",
    "reply_at": "2026-12-10T20:47:00Z",
    "mails": [
@@ -5922,7 +5922,7 @@
    ]
   }
  },
- "updated": "2027-01-02T03:01:34Z",
+ "updated": "2027-01-02T03:04:07Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5987,7 +5987,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T03:01:34Z",
+ "last_auto": "2027-01-02T03:04:07Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
