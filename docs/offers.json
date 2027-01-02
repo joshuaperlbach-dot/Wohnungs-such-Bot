@@ -4848,7 +4848,7 @@
     52.49365248,
     13.50588332
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25781": {
    "source": "ibw",
@@ -5051,7 +5051,7 @@
    "photo_tries": 0,
    "requested": "gesendet",
    "requested_at": "2026-12-29T08:53:58Z",
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "img/b695d234a485/grundriss-01.jpg"
    ],
@@ -5095,7 +5095,7 @@
     "img/b155826422bd/11.jpg",
     "img/b155826422bd/12.jpg"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "img/b155826422bd/grundriss-01.jpg"
    ],
@@ -5197,7 +5197,8 @@
      "kind": "eingang",
      "box": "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"
     }
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25785": {
    "source": "ibw",
@@ -5215,7 +5216,7 @@
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_d4d5d42f-caa3-42e1-a94e-c60e675295aa.jpg",
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_85a1a109-b885-4441-9454-502e4c2bc7ff.jpg"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "rooms": 2,
    "price": 778.13,
    "cold": 639.13,
@@ -5280,7 +5281,8 @@
    "coord": [
     52.45646502,
     13.59646061
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25786": {
    "source": "ibw",
@@ -5293,7 +5295,7 @@
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-77702-0107-1008/gewobag_20302f41-a5cc-4b0a-b83e-f2324f2298f2.jpg",
     "https://www.gewobag.de/wp-content/uploads/gewo-immo-media/7100-77702-0107-1008/gewobag_7bd5071a-1a62-48ae-bb79-e51ce8252cfa.jpg"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "rooms": 2,
    "price": 866.75,
    "cold": 681.5,
@@ -5358,7 +5360,8 @@
    "coord": [
     52.41875314,
     13.44739783
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25790": {
    "source": "ibw",
@@ -5936,7 +5939,7 @@
    ]
   }
  },
- "updated": "2027-01-02T05:41:24Z",
+ "updated": "2027-01-02T05:43:53Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6001,7 +6004,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T05:41:24Z",
+ "last_auto": "2027-01-02T05:43:53Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
