@@ -5503,7 +5503,7 @@
    "photo_tries": 0
   }
  },
- "updated": "2027-01-02T18:01:17Z",
+ "updated": "2027-01-02T18:03:23Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5568,7 +5568,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T18:01:17Z",
+ "last_auto": "2027-01-02T18:03:23Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
