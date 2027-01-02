@@ -2068,7 +2068,7 @@
    "requested": "unklar",
    "requested_at": "2026-12-10T15:47:57Z",
    "photos_kept": true,
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-25505": {
    "source": "ibw",
@@ -2158,7 +2158,7 @@
    "requested": "unklar",
    "requested_at": "2026-12-10T16:06:34Z",
    "photos_kept": true,
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-25506": {
    "source": "ibw",
@@ -2240,7 +2240,7 @@
     52.53721216,
     13.29000172
    ],
-   "photo_tries": 2,
+   "photo_tries": 3,
    "requested": "unklar",
    "requested_at": "2026-12-10T16:36:42Z",
    "photos_checked": 9,
@@ -2327,7 +2327,7 @@
     52.5508759,
     13.419176
    ],
-   "photo_tries": 2,
+   "photo_tries": 3,
    "requested": "unklar",
    "requested_at": "2026-12-14T09:16:24Z",
    "photos_checked": 9,
@@ -2530,7 +2530,8 @@
    ],
    "requested": "unklar",
    "requested_at": "2026-12-15T09:37:33Z",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 1
   },
   "ibw-25596": {
    "source": "ibw",
@@ -5930,7 +5931,7 @@
    ]
   }
  },
- "updated": "2027-01-02T04:03:04Z",
+ "updated": "2027-01-02T04:05:35Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5995,7 +5996,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T04:03:04Z",
+ "last_auto": "2027-01-02T04:05:35Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
