@@ -1,753 +1,5 @@
 {
  "offers": {
-  "ibw-25046": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00101-0106-0109",
-   "title": "Vorfristig zum 16.12.2026... 2 Zimmer ohne WBS...",
-   "address": "Wisbyer Straße 10A, 10439 Berlin",
-   "bezirk": "Pankow",
-   "images": [
-    "img/df743396d4a4/01.jpg",
-    "img/df743396d4a4/02.jpg",
-    "img/df743396d4a4/03.jpg",
-    "img/df743396d4a4/04.jpg",
-    "img/df743396d4a4/05.jpg",
-    "img/df743396d4a4/06.jpg",
-    "img/df743396d4a4/07.jpg",
-    "img/df743396d4a4/08.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/df743396d4a4/grundriss-01.gif"
-   ],
-   "rooms": 2,
-   "price": 929.87,
-   "cold": 685.87,
-   "size": 58.99,
-   "floor": 1,
-   "levels": 5,
-   "year": 1930,
-   "stars": 4,
-   "why": "58.99 m², ~5.6 km zur Arbeit (Luftlinie), Kiez lebendig (226 Lokale/Läden), innerhalb S-Bahn-Ring, Balkon/Terrasse, 1. Etage, Baujahr 1930",
-   "points": 71,
-   "parts": {
-    "Kosten": [
-     2.4,
-     20
-    ],
-    "Kiez": [
-     13.2,
-     16
-    ],
-    "Lage": [
-     3.3,
-     8
-    ],
-    "Zentrum": [
-     10.0,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     3.0,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.9,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-01T08:35:05Z",
-   "coord": [
-    52.55285681,
-    13.41790506
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-12-01T12:39:50Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 0,
-   "reply": "absage",
-   "reply_at": "2026-12-07T09:45:50Z",
-   "mails": [
-    {
-     "id": "3846a3b40a0f7dbb",
-     "at": "2026-12-01T12:29:59Z",
-     "from": "gewobag.de",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "fe848bedb62abf68",
-     "at": "2026-12-07T09:37:31Z",
-     "from": "gewobag.de",
-     "kind": "absage",
-     "box": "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"
-    }
-   ]
-  },
-  "ibw-25076": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01602-2103-0765",
-   "title": "3-Zimmer-Wohnung mit Balkon - Selbstrenovierer gesucht",
-   "address": "Heilmannring 10B, 13627 Berlin",
-   "bezirk": "Charlottenburg-Wilmersdorf",
-   "images": [
-    "img/a72e2579de2c/01.jpg",
-    "img/a72e2579de2c/02.jpg",
-    "img/a72e2579de2c/03.jpg",
-    "img/a72e2579de2c/04.jpg",
-    "img/a72e2579de2c/05.jpg",
-    "img/a72e2579de2c/06.jpg",
-    "img/a72e2579de2c/07.jpg",
-    "img/a72e2579de2c/08.jpg",
-    "img/a72e2579de2c/09.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/a72e2579de2c/grundriss-01.gif"
-   ],
-   "rooms": 3,
-   "price": 783.29,
-   "cold": 587.29,
-   "size": 74.36,
-   "floor": 2,
-   "levels": 4,
-   "year": 1958,
-   "stars": 3,
-   "why": "74.36 m², ~14.2 km zur Arbeit (Luftlinie), Kiez wenig los (8 Lokale/Läden), Park nah, 1,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 2. Etage, Baujahr 1958",
-   "points": 66,
-   "parts": {
-    "Kosten": [
-     17.3,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     7.4,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     3.2,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-01T12:59:04Z",
-   "coord": [
-    52.53935378,
-    13.29003719
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-12-01T14:03:40Z",
-   "via": "mail",
-   "photos_kept": true,
-   "reply": "absage",
-   "reply_at": "2026-12-02T09:36:56Z",
-   "photo_tries": 0,
-   "mails": [
-    {
-     "id": "a08371c0dbbe89bc",
-     "at": "2026-12-01T13:58:41Z",
-     "from": "gewobag.de",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "97cb363de4ffb5cf",
-     "at": "2026-12-02T09:35:26Z",
-     "from": "gewobag.de",
-     "kind": "absage",
-     "box": "YYdbawfpNgR+N/AaA+UJUlpSyYbJHyP3bExmWqwdAd8D5Ylw3JXthWNTMeppHAJTiemQnsfOVXAz4fbjJjgTXe+tmiIFtgBUeEPVUjbdCiKnzA2rq+Zi8pgVsuAMzWL/Nl78Brm2fYyc63aaOYecRd5am+R2cod2zrUfupEBTzIrSt3KXWCPs7oiNo1olvGKX4QAhMcNiUlz9Y7QqVkot03jF0ld/CHBzqWgMuaS+3hgNo/Sa5Gt2Tjrjin0j4yp2xmPWKElqf9H6LqBWztZEeScyZy+fo0Y4NDPA6Oq52Su0OO71Dwsg8Fzu+YuTgCj4rPr4Kn38326Ne98meHAKfYwH4S4dCvCpSpC7dDnFlttAKSqbggj3ECot3cZhqfDVAOgdTqT/wdbALNbLIjjqNmCj8xQo+euQ5SFiJ6fjsIWkP8tUDB/zVNVlQ5qM/sFyFclz6VALE1gptlAeRPWfpT8190oJYZHQ5JxoH/6/e0Z57MTIfpEdu09bQz2AXl94Fa7JlhiTUIBkxfPjzo0KYy+5Emh4zTsqAdoCVbPBjs+AJ9V9feEyZPTZjvhS0bmCItZWgrjjXybFpqk8D8cioePSTk6LkVYRzB9HneyN99//cfBHceREpvYjBYV2uYktWfeyoEqijspWmWVA7DeSfEBVhnFHD6zmbe2GXgCONrJAFSVJOvY+TwvwA6F2gjojJMKxWbqLzXVXj7W+Y0qflWLEbbMX8fI+JE0v4SQW68yn9IG9cdOwn6VHnQ7OLGIl5GU5vSLlj+SmsCoCaw09mAntFaBv+Ayr2zV1aP2Y05K2mczD76A/cYvx106NIKdvsf2tIbTKMe9HHWnva/K7CBEjrr9NYz9xdaLPDeiiCeCFT7kdikhTxDOaSSdajwmYEF+OPv1wIWSzfRhmb0z9x0vM8jNQm12qrkVBvMHMAQwLFIuKx67hb2TNZt3q3KTgDfAyoDByTm93qbOnZfuxUD6OFFUvj6OTOiUN1Nb5Tdev/ho8iXksFTbySAdfhDOwbc0K4izXHmZFRU/btjG7HZKd6dfuKjnPYIGj5gPLr/gJep8oipf0jAAXnZ3DIfTbyduDzJaspOi3cgVqHkSGRMxdvQfDwg3u6ik4vB0PDmA2h5a/xPBLYMGj82pmpXCfth6BG3F5+M3MtPYWgrHwGHiwLDjNA6x3Wk+sDW1A9wiaHDdWYiPlRugqYzquhC2Nd8QA2gNk05WmNujF+rQHSnHwAMhdCzye961QZ1XFUZrLwzMJ2qBFEOSMHhgAumniCwmtm8mYGu6t/mCcSswpZ2q2PeT2euhFnD7FZVWjGKXsvishL8RBuYvkVBYZ1ku0CGL4O6DxrO/gRuN7Cx0lEsaTolyxej+2xX9MOnY5FToQ+iltX5kf4p/yIwAD8LgB0W44Nk2KtEiU1JBmN2pSv+P8vSRq98QtVYpA7VZ8X8hSgtt8n2GmXOJCtAKVkTTNfMhMc747SvNwJ74z7al+0zcwujtPrn9pSKI6fKYJiuEKRkCfU8g6SbrACp077u4FIalsHKtpJdgdyo2MaIKdg0HIJC7KG4y7/Bza0ocW9aC7XR2yTwTsrgqXiBhO1EiuHXIydGypkykyFk692ojYCQ2oChKRAy/5Qt4xDdVx//G8kVQvMTM0UgxfF2+QPwSuBDmLyRffs6Om6Rl0GZMfs6j/WjjHA/5DeaRSWXSHYKurcLfaTxxrnKr/mz2Z094vsx4dw73l0a0QhdhQP99XaR2ROGbsNZkgfDUUM5oB0W9lras+63rhGPbotyUsYVVqz4JFmiQg7sJCeJ4BQtNegxaATzXpxrlDPZVNuLuPpumMdBFq77Ztk/CYWPdRki94sZZfnwsDjVbmIK8kNg3o+nGfqXfE5RG/IcVKbrf4mbxFAPk3gVmqsU4aQy7PoSDkh0lkbrAMf4D41OA0YlJJ87EKc2D1lWPK6o6kjlLJWL433ZotZ8dsQ5sMrUsTr1MsV+C7SSb50+qzeOuvOxm9R1MlCjBBrm+LQseNzsKZydwLBZpcQNpTt/orkvAZ3Ae+28mWt5k6AVr7iC6d/a/RJLzrakvcl0Ic7apUEYNsWqIR86Cd+h99r2pNWP7gm0gJhHdmgNvb4OngB0VLVFz25KnLEryvk2pPFfLYHinJu2NkG7HSRFGd/hvivv6u9QB3v5MLWhmtSy1aE6K4Lj2zcCREKdwomOXMShe1le2A7rIRB2kNZwxxJEBKDFmVYJQqsA/lp0yuSOMxUXGeuh51l/OvH/tuXbP9rD1Oz/Wyqo/7EKsVGCkAATmpXO4n7gKoLqt3yyXwNzS6ieq"
-    }
-   ]
-  },
-  "ibw-25101": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1950-33549-177.html?t=ibw",
-   "title": "Wohnung in Berlin",
-   "address": "Vulkanstraße 51, 10367 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/89ebbe50b522/01.jpg",
-    "img/89ebbe50b522/02.jpg",
-    "img/89ebbe50b522/03.webp",
-    "img/89ebbe50b522/04.webp",
-    "img/89ebbe50b522/05.webp"
-   ],
-   "photos_checked": 9,
-   "rooms": 3,
-   "price": 699.25,
-   "cold": 456.63,
-   "size": 67.83,
-   "floor": 4,
-   "levels": 6,
-   "year": 1985,
-   "stars": 4,
-   "why": "67.83 m², ~3.1 km zur Arbeit (Luftlinie), Kiez wenig los (51 Lokale/Läden), Park nah, 1,2 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 4. Etage, Baujahr 1985",
-   "points": 75,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     8.3,
-     16
-    ],
-    "Lage": [
-     6.6,
-     8
-    ],
-    "Zentrum": [
-     7.4,
-     10
-    ],
-    "ÖPNV": [
-     3.0,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     9.4,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-01T15:18:06Z",
-   "coord": [
-    52.52412938,
-    13.48492352
-   ],
-   "requested": "gesendet",
-   "confirm": "bestaetigt",
-   "requested_at": "2026-12-01T15:19:40Z",
-   "photos_kept": true,
-   "photo_tries": 11,
-   "mails": [
-    {
-     "id": "cb081a75aa4617fa",
-     "at": "2026-12-01T15:20:19Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "3c326ca4a9863903",
-     "at": "2026-12-01T15:30:37Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    }
-   ]
-  },
-  "ibw-25133": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01704-0301-0044",
-   "title": "Wohnung im Erdgeschoss sucht Mieter ab dem 16.12.26",
-   "address": "Marienfelder Chaussee 46, 12349 Berlin",
-   "bezirk": "Neukölln",
-   "images": [
-    "img/a180f8589c33/01.jpg",
-    "img/a180f8589c33/02.jpg",
-    "img/a180f8589c33/03.jpg",
-    "img/a180f8589c33/04.jpg",
-    "img/a180f8589c33/05.jpg",
-    "img/a180f8589c33/06.jpg",
-    "img/a180f8589c33/07.jpg",
-    "img/a180f8589c33/08.jpg"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/a180f8589c33/grundriss-01.gif"
-   ],
-   "rooms": 2,
-   "price": 764.18,
-   "cold": 532.18,
-   "size": 64.08,
-   "floor": 0,
-   "levels": 4,
-   "year": 1965,
-   "stars": 2,
-   "why": "64.08 m², ~15.5 km zur Arbeit (Luftlinie), Kiez wenig los (5 Lokale/Läden), 5,4 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, EG, Baujahr 1965",
-   "points": 54,
-   "parts": {
-    "Kosten": [
-     18.9,
-     20
-    ],
-    "Kiez": [
-     1.6,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.2,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     8.3,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-02T10:26:04Z",
-   "coord": [
-    52.41914762,
-    13.41943131
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-12-02T16:23:16Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 0,
-   "reply": "absage",
-   "reply_at": "2026-12-07T15:23:11Z",
-   "mails": [
-    {
-     "id": "f5cb078f65e5653d",
-     "at": "2026-12-02T16:16:44Z",
-     "from": "gewobag.de",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "5e161ea7f782cb6a",
-     "at": "2026-12-07T15:22:12Z",
-     "from": "gewobag.de",
-     "kind": "absage",
-     "box": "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"
-    }
-   ]
-  },
-  "ibw-25137": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-12703-27.html?t=ibw",
-   "title": "3- Zimmerwohnung ohne WBS ",
-   "address": "Egon-Erwin-Kisch-Straße 91, 13059 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/7d1fbc173569/01.jpg",
-    "img/7d1fbc173569/02.jpg",
-    "img/7d1fbc173569/03.webp",
-    "img/7d1fbc173569/04.webp"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/7d1fbc173569/grundriss-01.webp"
-   ],
-   "rooms": 3,
-   "price": 670.41,
-   "cold": 459.6,
-   "size": 57.79,
-   "floor": 4,
-   "levels": 5,
-   "year": 1987,
-   "stars": 2,
-   "why": "57.79 m², ~2.2 km zur Arbeit (Luftlinie), Kiez wenig los (34 Lokale/Läden), Park nah, 5,8 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 4. Etage, Baujahr 1987",
-   "points": 63,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     6.6,
-     16
-    ],
-    "Lage": [
-     7.7,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     2.4,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     6.5,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     1.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-02T10:30:05Z",
-   "coord": [
-    52.5687428,
-    13.5119092
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-12-02T16:34:12Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 11,
-   "mails": [
-    {
-     "id": "6abee47a0cb1f4b5",
-     "at": "2026-12-02T16:23:25Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "72c3b688689772b6",
-     "at": "2026-12-02T17:00:46Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    }
-   ]
-  },
-  "ibw-25144": {
-   "source": "ibw",
-   "company": "gewobag",
-   "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01734-1204-0428",
-   "title": "Wohnung mit Essplatz und großem Balkon in ruhiger Lage",
-   "address": "Möwenweg 32, 12359 Berlin",
-   "bezirk": "Neukölln",
-   "images": [
-    "img/aa4984abf22c/01.jpg",
-    "img/aa4984abf22c/02.jpg",
-    "img/aa4984abf22c/03.jpg",
-    "img/aa4984abf22c/04.jpg",
-    "img/aa4984abf22c/05.jpg",
-    "img/aa4984abf22c/06.jpg",
-    "img/aa4984abf22c/07.jpg"
-   ],
-   "photos_checked": 9,
-   "rooms": 2,
-   "price": 848.54,
-   "cold": 683.54,
-   "size": 75.78,
-   "floor": 1,
-   "levels": 3,
-   "year": 1976,
-   "stars": 2,
-   "why": "75.78 m², ~12.3 km zur Arbeit (Luftlinie), Kiez wenig los (39 Lokale/Läden), Park nah, 3,3 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1976",
-   "points": 57,
-   "parts": {
-    "Kosten": [
-     12.1,
-     20
-    ],
-    "Kiez": [
-     7.2,
-     16
-    ],
-    "Lage": [
-     0.0,
-     8
-    ],
-    "Zentrum": [
-     2.6,
-     10
-    ],
-    "ÖPNV": [
-     2.2,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     10.0,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-02T11:25:06Z",
-   "coord": [
-    52.44160159,
-    13.46097768
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-12-02T16:23:16Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 0,
-   "reply": "absage",
-   "reply_at": "2026-12-09T09:27:48Z",
-   "mails": [
-    {
-     "id": "62433df882631280",
-     "at": "2026-12-02T16:13:41Z",
-     "from": "gewobag.de",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "ed55a230487963e9",
-     "at": "2026-12-09T09:27:41Z",
-     "from": "gewobag.de",
-     "kind": "absage",
-     "box": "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"
-    }
-   ]
-  },
-  "ibw-25163": {
-   "source": "ibw",
-   "company": "howoge",
-   "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-13440-2.html?t=ibw",
-   "title": "Wohnen am Rand von Berlin",
-   "address": "Seehausener Straße 2, 13057 Berlin",
-   "bezirk": "Lichtenberg",
-   "images": [
-    "img/dc101bdfaf38/01.jpg",
-    "img/dc101bdfaf38/02.jpg",
-    "img/dc101bdfaf38/03.webp",
-    "img/dc101bdfaf38/04.webp",
-    "img/dc101bdfaf38/05.webp"
-   ],
-   "photos_checked": 9,
-   "plans": [
-    "img/dc101bdfaf38/grundriss-01.webp"
-   ],
-   "rooms": 3,
-   "price": 716.29,
-   "cold": 477.05,
-   "size": 69.5,
-   "floor": 1,
-   "levels": 5,
-   "year": 1989,
-   "stars": 2,
-   "why": "69.5 m², ~2.3 km zur Arbeit (Luftlinie), Kiez wenig los (14 Lokale/Läden), Park nah, 6,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse, 1. Etage, Baujahr 1989",
-   "points": 65,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     7.6,
-     8
-    ],
-    "Zentrum": [
-     0.0,
-     10
-    ],
-    "ÖPNV": [
-     1.2,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     0.8,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     9.9,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     4.2,
-     5
-    ]
-   },
-   "online_since": "2026-12-02T14:20:07Z",
-   "coord": [
-    52.56303986,
-    13.52574425
-   ],
-   "requested": "gesendet",
-   "requested_at": "2026-12-02T16:23:16Z",
-   "via": "mail",
-   "photos_kept": true,
-   "photo_tries": 11,
-   "mails": [
-    {
-     "id": "b3afd221c3144a68",
-     "at": "2026-12-02T16:12:54Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    },
-    {
-     "id": "78f4b4087cfcdbd2",
-     "at": "2026-12-02T16:15:59Z",
-     "from": "easysquare.com",
-     "kind": "eingang",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-25194": {
    "source": "ibw",
    "company": "gewobag",
@@ -6436,9 +5688,247 @@
     52.46983712,
     13.42169682
    ]
+  },
+  "ibw-sul:1001/5128/00145": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://www.stadtundland.de/wohnungssuche/1001%2F5128%2F00145",
+   "title": "2 Zimmer Wohnung in Niederschöneweide",
+   "address": "Bruno-Bürgel-Weg 33, 12439 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5106_5106_b-b-weg_23-37_visualisierung.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_8b232190-8a96-4447-a5ec-3f515451470d.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_8ad27aea-2976-46a9-b447-ff9cbb405fb9.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_ef51356a-53b1-4302-a7c2-9e262c497eec.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5128_GE_06_MO_00145_GK01_1001_5128_00145.jpg.jpg"
+   ],
+   "photos_checked": 9,
+   "rooms": 2,
+   "price": 838.36,
+   "cold": 705.36,
+   "size": 45.1,
+   "stars": 1,
+   "why": "45.1 m², zur Arbeit (Luftlinie) Kreuzberg ~10.0 km, Hohenschönhausen ~11.1 km, Kiez wenig los (9 Lokale/Läden), 5,9 km außerhalb S-Bahn-Ring (weit draußen)",
+   "points": 35,
+   "parts": {
+    "Kosten": [
+     12.9,
+     20
+    ],
+    "Kiez": [
+     1.6,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.0,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     4.0,
+     8
+    ],
+    "Hochhaus": [
+     2.5,
+     5
+    ],
+    "Größe": [
+     2.9,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-31T07:37:14Z",
+   "coord": [
+    52.4528975,
+    13.5364541
+   ]
+  },
+  "ibw-sul:1001/5239/00119": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://www.stadtundland.de/wohnungssuche/1001%2F5239%2F00119",
+   "title": "2-Zimmer mit Balkon in Altglienicke",
+   "address": "Hassoweg 29, 12524 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_mit_Dusche_Fotos_2-Zimmer_5239-5_1OGMI_Hassoweg_15_1_G_mitte_WZ_und_Kueche.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_mit_Dusche_Fotos_2-Zimmer_5239-5_1OGMI_Hassoweg_15_1_G_mitte_SZ_mit_Fenster.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_mit_Dusche_Fotos_2-Zimmer_5239-5_1OGMI_Hassoweg_15_1_G_mitte_Dusche.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_mit_Dusche_Fotos_2-Zimmer_5239-5_1OGMI_Hassoweg_15_1_G_mitte_Balkon_Blick_zum_WZ.jpg.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_Hassoweg_Aussenansicht_Hassoweg_Aussen_grosse_Haeuser_Blick_zum_Spielplatz.jpg.jpg"
+   ],
+   "photos_checked": 9,
+   "plans": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_GE_008_MO_00119_GR01_1001_5239_00119.jpg.jpg"
+   ],
+   "rooms": 2,
+   "price": 946.6,
+   "cold": 792.6,
+   "size": 52.84,
+   "stars": 1,
+   "why": "52.84 m², zur Arbeit (Luftlinie) Kreuzberg ~13.4 km, Hohenschönhausen ~15.8 km, Kiez wenig los (0 Lokale/Läden), Park nah, 9,0 km außerhalb S-Bahn-Ring (weit draußen), Balkon/Terrasse",
+   "points": 31,
+   "parts": {
+    "Kosten": [
+     0.4,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     0.8,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     4.0,
+     8
+    ],
+    "Hochhaus": [
+     2.5,
+     5
+    ],
+    "Größe": [
+     5.1,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     5.0,
+     5
+    ],
+    "Aufzug": [
+     2.5,
+     5
+    ]
+   },
+   "online_since": "2026-12-31T07:37:14Z",
+   "coord": [
+    52.4098149,
+    13.5389396
+   ]
+  },
+  "ibw-sul:1050/6617/00005": {
+   "source": "ibw",
+   "company": "stadtundland",
+   "url": "https://www.stadtundland.de/wohnungssuche/1050%2F6617%2F00005",
+   "title": "Küche und Bad mit Fenster - Am Falkenberg 68, 1.G MI",
+   "address": "Am Falkenberg 68, 12524 Berlin",
+   "bezirk": "Treptow-Köpenick",
+   "images": [
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_67bd9ce5-d556-4140-94ac-ca70b95305ba.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_ae26d92c-5eec-4b96-a71e-c2b29b3110f2.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_deeb1631-a447-4961-ad38-080318e4faf8.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_c92e4c82-d624-4dff-a7bc-96e6a5f222ef.jpg",
+    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_ff5708cc-0a77-49af-be45-e0de6683e4c8.jpg"
+   ],
+   "photos_checked": 9,
+   "rooms": 2,
+   "price": 490.7,
+   "cold": 355.7,
+   "size": 47.3,
+   "floor": 1,
+   "stars": 2,
+   "why": "47.3 m², zur Arbeit (Luftlinie) Kreuzberg ~13.2 km, Hohenschönhausen ~15.0 km, Kiez wenig los (5 Lokale/Läden), Park nah, 8,8 km außerhalb S-Bahn-Ring (weit draußen), 1. Etage",
+   "points": 47,
+   "parts": {
+    "Kosten": [
+     20.0,
+     20
+    ],
+    "Kiez": [
+     3.2,
+     16
+    ],
+    "Lage": [
+     0.0,
+     8
+    ],
+    "Zentrum": [
+     0.0,
+     10
+    ],
+    "ÖPNV": [
+     1.6,
+     3
+    ],
+    "Bezirk": [
+     0.9,
+     3
+    ],
+    "Baujahr": [
+     4.0,
+     8
+    ],
+    "Hochhaus": [
+     2.5,
+     5
+    ],
+    "Größe": [
+     3.5,
+     10
+    ],
+    "Zimmer": [
+     7.0,
+     7
+    ],
+    "Außenbereich": [
+     0.0,
+     5
+    ],
+    "Aufzug": [
+     4.2,
+     5
+    ]
+   },
+   "online_since": "2026-12-31T07:37:14Z",
+   "coord": [
+    52.4181413,
+    13.550071
+   ]
   }
  },
- "updated": "2026-12-31T07:33:53Z",
+ "updated": "2027-01-02T02:32:00Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6503,7 +5993,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2026-12-31T07:33:53Z",
+ "last_auto": "2027-01-02T02:32:00Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
