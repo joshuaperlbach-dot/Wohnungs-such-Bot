@@ -546,7 +546,7 @@
     "img/f59029ec5b72/07.jpg",
     "img/f59029ec5b72/08.jpg"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "img/f59029ec5b72/grundriss-01.gif"
    ],
@@ -619,7 +619,7 @@
    "requested_at": "2026-12-07T11:46:34Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 9,
+   "photo_tries": 10,
    "reply": "absage",
    "reply_at": "2026-12-10T20:47:00Z",
    "mails": [
@@ -658,7 +658,7 @@
     "img/d449577e7c8d/09.jpg",
     "img/d449577e7c8d/10.jpg"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "img/d449577e7c8d/grundriss-01.jpg"
    ],
@@ -837,7 +837,7 @@
    "requested_at": "2026-12-07T16:30:36Z",
    "via": "mail",
    "photos_kept": true,
-   "photo_tries": 0,
+   "photo_tries": 1,
    "reply": "absage",
    "reply_at": "2026-12-09T12:18:53Z",
    "mails": [
@@ -938,7 +938,7 @@
     52.54275622,
     13.43568725
    ],
-   "photo_tries": 0,
+   "photo_tries": 1,
    "photos_checked": 9,
    "plans": [
     "img/cf3da4a4b2be/grundriss-01.gif"
@@ -1068,7 +1068,8 @@
      "kind": "eingang",
      "box": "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"
     }
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-25418": {
    "source": "ibw",
@@ -5922,7 +5923,7 @@
    ]
   }
  },
- "updated": "2027-01-02T03:04:07Z",
+ "updated": "2027-01-02T03:06:32Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5987,7 +5988,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T03:04:07Z",
+ "last_auto": "2027-01-02T03:06:32Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
