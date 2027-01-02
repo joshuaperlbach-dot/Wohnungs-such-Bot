@@ -321,6 +321,8 @@ def can_request(l, r):
 # Bilder, die nicht zur Wohnung gehören (Logos, Symbole, WBS-Etiketten ...)
 IMG_SKIP = re.compile(r"logo|icon|sprite|favicon|avatar|placeholder|banner|badge|siegel|teaser|/404/"
                       r"|flyout|og_image|stadtkarte"
+                      # HOWOGE: Panorama-Banner, Kartenhintergrund, Teaser (auf jeder Angebotsseite gleich)
+                      r"|Expose-WBS|map-background|Wohnungssuche-teaser"
                       r"|\.svg|\.gif|\.png", re.I)
 IMG_FILE = re.compile(r"\.(jpe?g|webp)(\?|$)", re.I)
 MAX_IMAGES = 20
@@ -329,7 +331,7 @@ PHOTO_TRIES = 10  # so oft (einmal pro Lauf) nach Fotos sehen, bevor wir aufgebe
 OWN_FOLDER_ONLY = ("gewobag.de",)
 # Seiten, deren Wohnungsfotos immer in einem festen Ordner liegen (Berlinovo seit 12/2026: davor 20 Menübilder)
 PHOTO_FOLDER = {"berlinovo.de": "/images/wohnungen/"}
-PHOTOS_VERSION = 9  # erhöhen, wenn sich das Foto-Sammeln ändert: dann werden alle Angebote neu geprüft
+PHOTOS_VERSION = 10  # erhöhen, wenn sich das Foto-Sammeln ändert: dann werden alle Angebote neu geprüft
 
 
 PLAN_HINT = re.compile(r"grundriss|floor.?plan", re.I)
@@ -351,7 +353,7 @@ PLAN_NAME = re.compile(r"_GR\d{2}[_.]", re.I)
 
 
 NOT_PHOTO = re.compile(r"lageplan|stadtkarte|stadtplan|\bkarte\b|umgebungskarte|kontakt|anfrage|interesse|"
-                       r"hinweis|logo|werbung|banner|grundriss", re.I)
+                       r"hinweis|logo|werbung|banner|grundriss|provision|bestechung|piktogramm|icon", re.I)
 
 
 def floor_plans(html, base):
