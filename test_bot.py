@@ -1630,6 +1630,17 @@ def test_stadtundland_source():
     assert [g["id"] for g in got] == ["sul:1050/8119/00207"]  # das zweite kommt schon über inberlinwohnen
 
 
+def test_howoge_skips_banner_and_map():
+    import ibw_bot
+    base = "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10236-51.html"
+    html = ('<img src="/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg">'
+            '<img src="/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp">'
+            '<img src="/fileadmin/_processed_/9/b/csm_haus_e9e82f3438.webp" alt="Hausansicht">'
+            '<img src="/fileadmin/_processed_/1/2/csm_ad_1234567890.webp" alt="Bei uns zahlen Sie niemals Provision">')
+    got = [u.rsplit("/", 1)[-1] for u in ibw_bot.page_images(html, base)]
+    assert got == ["csm_haus_e9e82f3438.webp"], got
+
+
 def test_dream_tab():
     import ibw_bot
     from datetime import datetime, timezone
