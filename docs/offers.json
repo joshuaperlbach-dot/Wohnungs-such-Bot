@@ -4848,7 +4848,7 @@
     52.49365248,
     13.50588332
    ],
-   "photo_tries": 4
+   "photo_tries": 5
   },
   "ibw-25781": {
    "source": "ibw",
@@ -5529,7 +5529,7 @@
     52.56696464,
     13.49356937
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-25796": {
    "source": "ibw",
@@ -5605,7 +5605,7 @@
     52.46983712,
     13.42169682
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-25797": {
    "source": "ibw",
@@ -5681,7 +5681,7 @@
     52.46983712,
     13.42169682
    ],
-   "photo_tries": 1
+   "photo_tries": 2
   },
   "ibw-sul:1001/5128/00145": {
    "source": "ibw",
@@ -5697,7 +5697,7 @@
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_ef51356a-53b1-4302-a7c2-9e262c497eec.jpg",
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5128_GE_06_MO_00145_GK01_1001_5128_00145.jpg.jpg"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "rooms": 2,
    "price": 838.36,
    "cold": 705.36,
@@ -5759,7 +5759,8 @@
    "coord": [
     52.4528975,
     13.5364541
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-sul:1001/5239/00119": {
    "source": "ibw",
@@ -5922,7 +5923,7 @@
    ]
   }
  },
- "updated": "2027-01-02T05:46:31Z",
+ "updated": "2027-01-02T05:49:29Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5987,7 +5988,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T05:46:31Z",
+ "last_auto": "2027-01-02T05:49:29Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
