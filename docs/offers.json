@@ -4848,7 +4848,7 @@
     52.49365248,
     13.50588332
    ],
-   "photo_tries": 5
+   "photo_tries": 6
   },
   "ibw-25781": {
    "source": "ibw",
@@ -5529,7 +5529,7 @@
     52.56696464,
     13.49356937
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25796": {
    "source": "ibw",
@@ -5605,7 +5605,7 @@
     52.46983712,
     13.42169682
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-25797": {
    "source": "ibw",
@@ -5681,7 +5681,7 @@
     52.46983712,
     13.42169682
    ],
-   "photo_tries": 2
+   "photo_tries": 3
   },
   "ibw-sul:1001/5128/00145": {
    "source": "ibw",
@@ -5776,7 +5776,7 @@
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_mit_Dusche_Fotos_2-Zimmer_5239-5_1OGMI_Hassoweg_15_1_G_mitte_Balkon_Blick_zum_WZ.jpg.jpg",
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_Hassoweg_Aussenansicht_Hassoweg_Aussen_grosse_Haeuser_Blick_zum_Spielplatz.jpg.jpg"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_5239_GE_008_MO_00119_GR01_1001_5239_00119.jpg.jpg"
    ],
@@ -5841,7 +5841,8 @@
    "coord": [
     52.4098149,
     13.5389396
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-sul:1050/6617/00005": {
    "source": "ibw",
@@ -5923,7 +5924,7 @@
    ]
   }
  },
- "updated": "2027-01-02T05:49:29Z",
+ "updated": "2027-01-02T05:51:57Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5988,7 +5989,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T05:49:29Z",
+ "last_auto": "2027-01-02T05:51:57Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
