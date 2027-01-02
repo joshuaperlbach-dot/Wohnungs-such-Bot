@@ -4779,7 +4779,7 @@
    "address": "Dolgenseestraße 22, 10319 Berlin",
    "bezirk": "Lichtenberg",
    "images": [],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/f/7/csm_64cd655b78e7589e62ac709f3c154a0b_bc5afcc606.webp"
    ],
@@ -4848,7 +4848,7 @@
     52.49365248,
     13.50588332
    ],
-   "photo_tries": 9
+   "photo_tries": 10
   },
   "ibw-25781": {
    "source": "ibw",
@@ -5529,7 +5529,7 @@
     52.56696464,
     13.49356937
    ],
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-25796": {
    "source": "ibw",
@@ -5605,7 +5605,7 @@
     52.46983712,
     13.42169682
    ],
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-25797": {
    "source": "ibw",
@@ -5681,7 +5681,7 @@
     52.46983712,
     13.42169682
    ],
-   "photo_tries": 6
+   "photo_tries": 7
   },
   "ibw-sul:1001/5128/00145": {
    "source": "ibw",
@@ -5925,7 +5925,7 @@
    "photo_tries": 0
   }
  },
- "updated": "2027-01-02T05:59:21Z",
+ "updated": "2027-01-02T06:01:46Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5990,7 +5990,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T05:59:21Z",
+ "last_auto": "2027-01-02T06:01:46Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
