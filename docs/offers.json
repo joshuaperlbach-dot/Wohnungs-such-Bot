@@ -2240,10 +2240,10 @@
     52.53721216,
     13.29000172
    ],
-   "photo_tries": 9,
+   "photo_tries": 10,
    "requested": "unklar",
    "requested_at": "2026-12-10T16:36:42Z",
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "img/110be5b90b4d/grundriss-01.gif"
    ],
@@ -2327,10 +2327,10 @@
     52.5508759,
     13.419176
    ],
-   "photo_tries": 9,
+   "photo_tries": 10,
    "requested": "unklar",
    "requested_at": "2026-12-14T09:16:24Z",
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "img/9511ad375b15/grundriss-01.gif"
    ],
@@ -2531,7 +2531,7 @@
    "requested": "unklar",
    "requested_at": "2026-12-15T09:37:33Z",
    "photos_kept": true,
-   "photo_tries": 7
+   "photo_tries": 8
   },
   "ibw-25596": {
    "source": "ibw",
@@ -2557,7 +2557,7 @@
     "img/ed0504d8df65/14.jpg",
     "img/ed0504d8df65/15.jpg"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
     "img/ed0504d8df65/grundriss-01.jpg"
    ],
@@ -2647,7 +2647,8 @@
     }
    ],
    "reply": "absage",
-   "reply_at": "2026-12-17T10:21:52Z"
+   "reply_at": "2026-12-17T10:21:52Z",
+   "photo_tries": 0
   },
   "ibw-25627": {
    "source": "ibw",
@@ -2731,7 +2732,8 @@
    "requested": "gesendet",
    "requested_at": "2026-12-17T09:52:00Z",
    "confirm": "bestaetigt",
-   "photos_kept": true
+   "photos_kept": true,
+   "photo_tries": 1
   },
   "gewobag-0100-02520-0501-0265": {
    "source": "mail",
@@ -5931,7 +5933,7 @@
    ]
   }
  },
- "updated": "2027-01-02T04:21:05Z",
+ "updated": "2027-01-02T04:23:40Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5996,7 +5998,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T04:21:05Z",
+ "last_auto": "2027-01-02T04:23:40Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
