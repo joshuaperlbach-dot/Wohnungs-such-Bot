@@ -1,108 +1,5 @@
 {
  "offers": {
-  "ibw-25212": {
-   "source": "ibw",
-   "company": "stadtundland",
-   "url": "https://stadtundland.de/wohnungssuche/1001%2F6140%2F00010",
-   "title": "Eichbuschallee 1, 3.G LI",
-   "address": "Eichbuschallee 1, 12437 Berlin",
-   "bezirk": "Treptow-Köpenick",
-   "images": [
-    "https://www.inberlinwohnen.de/img/images/apartments/1796298725-0MrjYvaILR.webp?q=80&w=900&fm=jpg"
-   ],
-   "rooms": 2,
-   "price": 674.78,
-   "cold": 489.78,
-   "size": 63.69,
-   "floor": 3,
-   "levels": 4,
-   "year": 1931,
-   "stars": 3,
-   "why": "63.69 m², zur Arbeit (Luftlinie) Kreuzberg ~5.8 km, Hohenschönhausen ~8.3 km, Kiez wenig los (4 Lokale/Läden), Park nah, 2,1 km außerhalb S-Bahn-Ring, Balkon/Terrasse, 3. Etage, Baujahr 1931",
-   "points": 69,
-   "parts": {
-    "Kosten": [
-     20.0,
-     20
-    ],
-    "Kiez": [
-     3.2,
-     16
-    ],
-    "Lage": [
-     1.9,
-     8
-    ],
-    "Zentrum": [
-     5.4,
-     10
-    ],
-    "ÖPNV": [
-     1.6,
-     3
-    ],
-    "Bezirk": [
-     0.9,
-     3
-    ],
-    "Baujahr": [
-     8.0,
-     8
-    ],
-    "Hochhaus": [
-     5.0,
-     5
-    ],
-    "Größe": [
-     8.2,
-     10
-    ],
-    "Zimmer": [
-     7.0,
-     7
-    ],
-    "Außenbereich": [
-     5.0,
-     5
-    ],
-    "Aufzug": [
-     2.5,
-     5
-    ]
-   },
-   "online_since": "2026-12-03T11:52:05Z",
-   "coord": [
-    52.47538438,
-    13.4872298
-   ],
-   "photo_tries": 11,
-   "photos_checked": 10,
-   "requested": "gesendet",
-   "requested_at": "2026-12-03T14:46:07Z",
-   "via": "mail",
-   "photos_kept": true,
-   "plans": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_Bildimport1-2024-06-07_STADTUNDLAND_1001_WE_6140_GE_001_MO_00010_GR01_1001_6140_00010.jpg.jpg"
-   ],
-   "reply": "absage",
-   "reply_at": "2026-12-04T06:24:20Z",
-   "mails": [
-    {
-     "id": "aa72beeb54897611",
-     "at": "2026-12-03T14:38:54Z",
-     "from": "wohnungshelden.de",
-     "kind": "eingang",
-     "box": "z+3FB0DGu5RGxfH5ILY2+XE1AuBC6YIARA2RWsGljoazx9DApWCgAjFB+wJzXBMxVNN9WmvYy2o3eP6sparHD0KhuZDGh6pjtTzkBx4y7wkPAYrjQ+X1G9j4R6u3zkjS3V8VltVL+SCEzKbiiWvvguAoKevppzru97SNu5DRhTX6anxNrXgWn9ryHRYV02dqv3CQpNZ7lj4qpq8rAAHZ00i/jyR8sCA8AbDW167Wz5D+PjJeSZgg0l2pJJeIQzMjeMD0KtVKZ4cFLTRBR4obIRhHf4128DndW5xkNcYSCbmF5BrDCLUs9OyN6WMUuv9PcdObshofT1D2ZnrY011dlWedDSb95UNE8TohyR3EpAtR92pDBR8ZiD9LLqm/H0iH+mEmeyt0bYskleSu8pVng+4GxbjPP32xdmrOCCLUsfcDt4twJoFWv6fonbcicsYJQPxqFYMjts7k0I778PVlEWWN4XVMzSaIqzU5iC00PVEq40lIg8IatFYRHJaMBpS3wSrMQRR24yCXR8LLX9vw2m1gl4QDb/utPcPC/+Tb9wpXCBIcC1hDwGwdOtVBfV60YWFc8aFGmTj8Z8ivNegeAe9Qs0hpsyUMhMIWYUHlo0QLxKdcISIg/wZD4Xe/TMqod8UKHsAesp3o7/Fn8Hq6kB/FphfBynccd/5iIe5W9d2mmWOT9lu7xwX1j8YN0idessu8TYrpkfM5WjQqehBpKg92beMcDAY9h+q5WUDTgA7FGHbcGzz514MecRDsQSe2iNY7A4Jl1uVcPrNcuNdWSHxYP3A/6effWourOscQw6AUxHLT2GPgsv52p/ncw2sEXmACfbnZLlhwTIdmT4Qc8CQXk01zrQKgJUO0Ad6mUV0+BukpCkdFuYmpdDzR4noZcvacuSXHAj++euiqV8lHk4ZXJVmpUc5BGOxh8VHqdSG4qNX/hbwxXxWztCBM1lTx/HAdYotCGcG4Lu5H0+d+aHERWKvGOLk4yqJ9OtIqGUrxEax3XFzPSEsNHzlG0XgeNq79XTc51AAuA8A888aQheL8mdj/j0rHLdpeMzHlOGNcGCsxlcGPCvzo/ahtHoNB501NHROwgm7PbcNWW1g1M7o9/SLvXKpBlJH6qj7GMSB5AWzLK3Hp+hyGxz5dFGWHTNheQ5uQ+J6At1q93Vlni4pwM0efPCMR8vLenU+Y5y/i4prIN7E+qAWOgFXtNQgmKFzHSNiqEldSOFkhQEP5Tj2Oih728FImttn9bQnhRx3A28AgVRGv6df/1IODtQv5gvpvJoekwaeLcyRfr/bbg7XMOSzzrbSFxDiLDwxe7sPAvqk9jIkv5woBcJsQRdSGYGg33ZOwvALBzdbo+5E2G7WCHan/3rsejx4UlJhKdhEw/VH8Fs3smyGSqHzpNAlnHbz9hoGqyn3+xK1Y8eNEqezZLg85ZuIxzPp0aZ0Zq6onBIT8VbfIltFYU4b6PBp+uAl86HD/djL2Zpdcxsn/+ZeZtBxyRF3Yrvc8G3eZ02omt8l8idwOK1zAs3Ure8YX1iyOxpTkkIBK6GpjIRTC0ihHv7yZUIXC/XyjhV9lALcMBYPt21Zq54ODA7ray3dNUlW/QTLzzz+qLmTK7F+QQwxb9/qJRXi6lFriTxaI2b+AKqpIKtbxfokkOdobK+FVH3ojSZok3TqjDlOAYBdskLc/V4K4wvxi/pOQxGZ3rKtTDnBbXROUwkKu8gGFS3BazmuAnqAR7seGY+8wascFsgJWxRv02ecRESmD1nDEMNOoAL/V02ZdvCWpZ3+eLGWdRi20SfKD/QzqvXP8Eb49Mu/VDYeFOz0XbH1WB8l0wjAN7b7ASbeBV4T2QleGan4+hShxqXDKCFLqITxXvE6Yz1A47q+ihnwCn6LWhtb3fkyskxcJNAID7MXslOGngxl7cd9mG1DD1DG29WvdxzlYyMiaPyOrQ0IX/JRycSpgGEfHwvTAU0jrxqujFcceC+7+tVWgthOM5yvGlUAyFghbjdaDLG7HSnKMX5icfosRFnfWzkG+BM3kEF/TMDFoPssK7IF6u1/2Rzuot8YYpMIZSYM/YX3975BCcUUlZvDgr3kl7ouk+sFOEbn+Oad3Tegd7ehaW7Cg0LwGb6PkklISmGfGIuVTjheBkrN7V1HlhF7qHO5zNLKKO0BkRpM0OB+QfzQ6vqMFQLdG1wCaWMGYBss8WKBf+b4Gg7sPYhinuzk6iEs5UCV5mWTv20j02+tRol3eYefwV/Z0xEv/ICe7PASDTjHqkTUUybDQMgfuAjuAlqYMQgFLNGo0YL/xN3Myu3BDx8fEBqh0fvQU2jW+jPyvcojgpfxhuOyTmyeCOvIrWGV+a9sI3EfFE6+lsGHxtftb4umoAvhrzNk9Woo49pXkXO7gdb2BJtwGi6PX"
-    },
-    {
-     "id": "ef8dc44dcf62de28",
-     "at": "2026-12-04T06:13:19Z",
-     "from": "wohnungshelden.de",
-     "kind": "absage",
-     "box": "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"
-    }
-   ]
-  },
   "ibw-25239": {
    "source": "ibw",
    "company": "howoge",
@@ -5712,7 +5609,7 @@
    "photo_tries": 0
   }
  },
- "updated": "2027-01-02T11:51:22Z",
+ "updated": "2027-01-02T11:53:24Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -5777,7 +5674,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T11:51:22Z",
+ "last_auto": "2027-01-02T11:53:24Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
