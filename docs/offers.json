@@ -4848,7 +4848,7 @@
     52.49365248,
     13.50588332
    ],
-   "photo_tries": 3
+   "photo_tries": 4
   },
   "ibw-25781": {
    "source": "ibw",
@@ -5371,19 +5371,19 @@
    "address": "Firlstraße 7B, 12459 Berlin",
    "bezirk": "Treptow-Köpenick",
    "images": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_8b65d371-e3c6-4bc1-9a2e-3506c3f28b30.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_b64219a5-f1e1-4955-b45c-15636c91ad95.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_bc6d6db2-95a0-4175-881a-9bdf8d5b6c1b.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_57be4ae1-9933-4e06-8f61-1320db7bde35.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_27c37be4-65af-417e-b067-971d6886cc10.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_55c251c5-7a32-4439-b25b-af5bad0d601e.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_cabad3f1-b591-42c4-b137-e2a6d7314de4.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_89ecc2b7-effb-4616-bef0-782d4a192625.jpg",
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7130-degewo_d384b7e0-bdd5-4d20-9e4c-5f99780008f3.jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7798-degewo_7d1eb50a-37f0-4457-9533-6d731b6e0124.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7798-degewo_6a3bc67f-67a1-4e3c-b2cb-58918b85b4ff.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7798-degewo_bc6d6db2-95a0-4175-881a-9bdf8d5b6c1b.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7798-degewo_57be4ae1-9933-4e06-8f61-1320db7bde35.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7798-degewo_27c37be4-65af-417e-b067-971d6886cc10.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7798-degewo_55c251c5-7a32-4439-b25b-af5bad0d601e.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7798-degewo_cabad3f1-b591-42c4-b137-e2a6d7314de4.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7798-degewo_89ecc2b7-effb-4616-bef0-782d4a192625.jpg",
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/connection-1/images/7798-degewo_d384b7e0-bdd5-4d20-9e4c-5f99780008f3.jpg"
    ],
-   "photos_checked": 9,
+   "photos_checked": 10,
    "plans": [
-    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/8/7/csm_7130-degewo_63469448-5c42-49d5-a88b-ad8fd3a28409_d8714a4ba5.jpg"
+    "https://www.degewo.de/fileadmin/user_upload/tx_openimmo/_processed_/c/d/csm_7798-degewo_a512f1cf-1312-4893-b9d8-a993efd0d00f_0178756559.jpg"
    ],
    "rooms": 3,
    "price": 722.46,
@@ -5449,7 +5449,8 @@
    "coord": [
     52.46378854,
     13.52538536
-   ]
+   ],
+   "photo_tries": 0
   },
   "ibw-25794": {
    "source": "ibw",
@@ -5458,12 +5459,7 @@
    "title": "Schöne 3 Zimmerwohnung ",
    "address": "Barther Straße 82, 13051 Berlin",
    "bezirk": "Lichtenberg",
-   "images": [
-    "https://www.howoge.de/fileadmin/user_upload/Wohnungen-und-Gewerbe/Wohnugsexpose/HOWOGE-Expose-WBS-xl.jpg",
-    "https://www.howoge.de/fileadmin/_processed_/f/2/csm_ba6a6d5351ef0c247dec061430968f7a_73c2236516.webp",
-    "https://www.howoge.de/typo3temp/assets/_processed_/b/2/csm_map-background_16c14e3882.webp",
-    "https://www.howoge.de/fileadmin/_processed_/9/7/csm_642bafde0b228f62e0cc829e28f8b922_6b3ebac62b.webp"
-   ],
+   "images": [],
    "photos_checked": 9,
    "plans": [
     "https://www.howoge.de/fileadmin/_processed_/8/a/csm_2d9a1a6c6a086fdbae3ae2471a114062_16483c25b8.webp"
@@ -5532,7 +5528,8 @@
    "coord": [
     52.56696464,
     13.49356937
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-25796": {
    "source": "ibw",
@@ -5541,15 +5538,7 @@
    "title": "*neue Mieter gesucht*",
    "address": "Netzestraße 18, 12051 Berlin",
    "bezirk": "Neukölln",
-   "images": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_3e8e0e18-7ac8-4961-bd84-6ca4c534b08e.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_85860226-0d27-4f5b-90d6-ac4e22d50e49.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_f3f6b8a0-5452-4ef9-8a2d-baa7be8ce1c0.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_df71c0bf-3475-41c8-97fa-9984c10e9e32.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_a905a1b8-4ad7-45fd-9842-3251edd26e5a.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_6e40624a-8e25-4b09-977d-5dcfafeda34e.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_99c7f7c0-d970-44bc-89cb-85cde402d47c.jpg"
-   ],
+   "images": [],
    "photos_checked": 9,
    "rooms": 2,
    "price": 664.38,
@@ -5615,7 +5604,8 @@
    "coord": [
     52.46983712,
     13.42169682
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-25797": {
    "source": "ibw",
@@ -5624,15 +5614,7 @@
    "title": "*neue Mieter gesucht*",
    "address": "Netzestraße 18, 12051 Berlin",
    "bezirk": "Neukölln",
-   "images": [
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_3e8e0e18-7ac8-4961-bd84-6ca4c534b08e.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_85860226-0d27-4f5b-90d6-ac4e22d50e49.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_f3f6b8a0-5452-4ef9-8a2d-baa7be8ce1c0.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_df71c0bf-3475-41c8-97fa-9984c10e9e32.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_a905a1b8-4ad7-45fd-9842-3251edd26e5a.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_6e40624a-8e25-4b09-977d-5dcfafeda34e.jpg",
-    "https://d2396ha8oiavw0.cloudfront.net/wohnungshelden/stadt_und_land_99c7f7c0-d970-44bc-89cb-85cde402d47c.jpg"
-   ],
+   "images": [],
    "photos_checked": 9,
    "rooms": 2,
    "price": 664.38,
@@ -5698,7 +5680,8 @@
    "coord": [
     52.46983712,
     13.42169682
-   ]
+   ],
+   "photo_tries": 1
   },
   "ibw-sul:1001/5128/00145": {
    "source": "ibw",
@@ -5939,7 +5922,7 @@
    ]
   }
  },
- "updated": "2027-01-02T05:43:53Z",
+ "updated": "2027-01-02T05:46:31Z",
  "last_manual": "2026-10-15T10:26:17Z",
  "ibw_seeded": true,
  "mail_log": [
@@ -6004,7 +5987,7 @@
    "chars": 3464
   }
  ],
- "last_auto": "2027-01-02T05:43:53Z",
+ "last_auto": "2027-01-02T05:46:31Z",
  "fix_selbstauskunft": 1,
  "fix_termin": 1,
  "fix_kma": 1,
